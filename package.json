@@ -1,0 +1,8 @@
+{
+  "name": "claude-marketing",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server --bind 127.0.0.1 --directory dist 8000",
+    "dev": "npm start"
+  }
+}
