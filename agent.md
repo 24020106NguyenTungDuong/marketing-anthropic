@@ -1,25 +1,25 @@
-# Hướng dẫn cho agent dựng website trình chiếu
+# Agent guide to building a web presentation
 
-Đọc [design.md](design.md) trước khi sửa. Giữ nhịp do người thuyết trình điều khiển và một Claude xuyên suốt các trang. Chủ đề, số slide và nội dung có thể thay đổi.
+Read [design.md](design.md) before editing. Let the presenter control the pace and keep one Claude character throughout the deck. The topic, slide count, and content can change.
 
-**Lệnh mẫu để dùng cho dự án mới**
+**Sample prompt for a new project**
 
-> Đọc agent.md và design.md. Tạo bài trình chiếu web tiếng Việt về [chủ đề] cho [người nghe] trong [thời lượng]. Tái sử dụng Claude và bộ chuyển động đính kèm. Đồng bộ từng điểm đáp với lời thoại, hình ảnh, số liệu và nguồn. Kiểm tra trên laptop ngang.
+> Read agent.md and design.md. Create a Vietnamese web presentation about [topic] for [audience] lasting [duration]. Reuse the included Claude sprite and animation code. Match each landing spot to the speaker notes, visuals, figures, and sources. Test on a laptop in landscape orientation.
 
-## Chọn cách bắt đầu
+## Getting started
 
-Nếu đã có dự án, sửa trực tiếp các tệp liên quan. Không ghi đè mã hiện có bằng bản đính kèm.
+For an existing project, edit the relevant files directly. Preserve the existing code when working with the embedded examples.
 
-| Tệp trong dự án mẫu | Trách nhiệm |
+| Project file | Responsibility |
 |---|---|
-| `dist/index.html` | Khung trang, nút Claude duy nhất, hộp thoại, điều hướng. Nạp content.js, art.js rồi deck.js theo thứ tự. |
-| `dist/content.js` | `slides` chứa section, title, lead, refs và beats. `sources` chứa các bộ ba tên, mô tả, URL. Chỉ mục bắt đầu từ 0. |
-| `dist/deck.js` | Dựng slide, xử lý phím, câu dẫn, lớp nổi bật, video, nguồn và lời thoại. |
-| `dist/art.js` | Cắt sprite, vẽ Canvas, tính điểm đáp, điều khiển cú nhảy và hành động. |
-| `dist/deck.css` | Bố cục, màu, cỡ điểm đáp, hiệu ứng từng dạng nội dung. |
-| `dist/loi-thoai.html` | Bản đọc và in độc lập. Cập nhật cùng lúc với beats, gồm cả dấu chuyển ý và nguồn. |
+| `dist/index.html` | Defines the page structure, single Claude button, dialogs, and navigation. Loads `content.js`, `art.js`, and `deck.js` in that order. |
+| `dist/content.js` | Each entry in `slides` contains `section`, `title`, `lead`, `refs`, and `beats`. Each entry in `sources` contains a name, description, and URL. Indices start at zero. |
+| `dist/deck.js` | Renders slides and handles keyboard input, prompts, highlights, videos, sources, and speaker notes. |
+| `dist/art.js` | Crops the sprite, draws on the canvas, calculates landing spots, and controls jumps and gestures. |
+| `dist/deck.css` | Defines layouts, colors, landing spot sizes, and effects for each content type. |
+| `dist/loi-thoai.html` | Provides a standalone script for reading and printing. Update it alongside `beats`, including transition cues and sources. |
 
-Nếu chỉ có hai tệp Markdown, đặt chúng cạnh nhau trong thư mục mới. Chạy đoạn sau tại đó bằng Python 3 để lấy lại ảnh và bộ chuyển động. Đoạn này chỉ tạo hai tài nguyên, không tạo nguyên website.
+If you have only `agent.md` and `design.md`, put them together in a new directory. Run the following Python 3 script there to extract the sprite and animation code. It creates only these two assets. The embedded JavaScript uses English button labels for the demo.
 
 ```python
 from pathlib import Path
@@ -36,20 +36,20 @@ files = {
     Path("dist/art.js"): (block("agent.md", "javascript") + "\n").encode(),
 }
 if any(path.exists() for path in files):
-    raise FileExistsError("Đã có tài nguyên đích. Hãy giữ bản hiện có hoặc dùng thư mục mới.")
+    raise FileExistsError("A target file already exists. Keep the existing files or use a new directory.")
 for path, content in files.items():
     path.write_bytes(content)
 ```
 
-## Chạy thử Claude độc lập
+## Test Claude on its own
 
-Lưu khối dưới đây thành `dist/index.html` trong dự án mới. Mở trang và bấm → hai lần, rồi bấm ←. Bản thử này minh họa cách kết nối ba điểm đáp. Nó chưa bao gồm giao diện và dữ liệu của bài thuyết trình đầy đủ.
+Save the following example as `dist/index.html` in the new project. Open the page, press → twice, then press ←. This demo connects three landing spots. It omits the full presentation interface and data.
 
 ```html
 <!doctype html>
-<html lang="vi">
+<html lang="en">
 <meta charset="utf-8">
-<title>Thử chuyển động Claude</title>
+<title>Claude motion demo</title>
 <style>
  body{margin:0;font:clamp(20px,3vw,48px) system-ui;background:#f7f3e9;color:#25251f}
  #deck{position:relative;min-height:100vh;display:grid;align-items:center}
@@ -62,11 +62,11 @@ Lưu khối dưới đây thành `dist/index.html` trong dự án mới. Mở tr
  canvas{width:100%;height:100%;display:block;image-rendering:pixelated}
 </style>
 <div id="deck">
- <button id="model" aria-label="Ý tiếp theo"><canvas id="art" aria-hidden="true"></canvas></button>
+ <button id="model" aria-label="Next beat"><canvas id="art" aria-hidden="true"></canvas></button>
  <main>
-  <p><span data-step="0"></span>Quan sát</p>
-  <p><span data-step="1"></span>So sánh</p>
-  <p><span data-step="2"></span>Kết luận</p>
+  <p><span data-step="0"></span>Observe</p>
+  <p><span data-step="1"></span>Compare</p>
+  <p><span data-step="2"></span>Conclude</p>
  </main>
 </div>
 <script src="art.js"></script>
@@ -75,7 +75,7 @@ Lưu khối dưới đây thành `dist/index.html` trong dự án mới. Mở tr
  let generation = 0
  function syncBeat(i,total) {
    generation++
-   document.title = "Ý " + (i+1) + " / " + total
+   document.title = "Beat " + (i+1) + " / " + total
  }
  function playBeatMedia() {}
  function go() { claudeModel.reset() }
@@ -90,38 +90,38 @@ Lưu khối dưới đây thành `dist/index.html` trong dự án mới. Mở tr
 </html>
 ```
 
-Trong bản thử, `slides` có ba phần tử giả để thử riêng các tư thế. Đổi đối số của `setSlide(0)` thành 2 để thử gõ máy. Khi tích hợp thật, dùng đúng danh sách slide và viết lại các hàm mẫu theo hướng dẫn dưới đây.
+The demo uses three placeholder entries in `slides` to test individual poses. Change `setSlide(0)` to `setSlide(2)` to test the typing pose. For the full presentation, use the actual slide list and implement the example functions as described below.
 
-## Ghép chuyển động với nội dung
+## Connecting animation to slide content
 
-1. Giữ `#model` bên ngoài `main` để nút và canvas tồn tại khi thay nội dung. Đặt `#deck` ở position relative. Chỉ hoạt họa transform của nút bằng Web Animations API. Tránh transition cho left, top, width hoặc height vì sẽ làm điểm đáp trượt.
-2. Trong mỗi slide tạo một phần tử giữ chỗ `data-step="0"` cho ý đầu, rồi 1, 2… Mỗi ý có đúng một điểm đáp, một đoạn lời thoại và một nhãn ngắn. Dùng `visibility:hidden` cho phần chưa hiện để giữ kích thước. Không đặt điểm đáp lên chữ hoặc nút phát.
-3. Sau khi dựng DOM, gọi `claudeModel.setSlide(pos, last)`. Đặt last bằng true khi lùi từ đầu trang sau về cuối trang trước. `move(dir)` trả về false nếu đã đến biên. Chỉ khi đó mới gọi `go(pos+dir,dir<0)`. Kiểm tra giới hạn trang trước khi đổi DOM.
-4. `syncBeat(i,total)` dừng video cũ, tăng generation, cập nhật chỉ số hiện tại, nhãn, lời thoại và các khối có data-reveal ≤ i. Hủy hiệu ứng gõ cũ khi generation thay đổi hoặc phần tử bị gỡ. Chỉ gõ lại phản hồi hiện tại. Đặt câu đã qua ở dạng hoàn chỉnh.
-5. Bộ chuyển động tự gắn `.active-stop` trước khi gọi syncBeat. Dùng CSS như `tr:has(.active-stop)` để nhấn đúng hàng. Cho phép bấm vào hàng bằng `claudeModel.select(i)`. Bỏ qua liên kết và nút điều khiển video khi xử lý bấm vào nội dung.
-6. Bộ chuyển động gọi `playBeatMedia()` sau khi đáp nếu generation vẫn khớp. Với video cục bộ, đặt muted, playsInline và currentTime = 0 rồi gọi play(). Nếu trình duyệt chặn, hiện nút phát. Với YouTube, tạo iframe khi đáp và gỡ khi rời ý. Giữ ảnh dự phòng cùng liên kết gốc.
-7. Phím ←/→ chuyển ý, R về ý đầu trang, N mở lời thoại, F toàn màn hình. Tạm ngưng phím chuyển ý khi đang mở hộp thoại hoặc nhập liệu. Số trang mở mục lục. Dùng hash bắt đầu từ #1 cho liên kết chia sẻ.
+1. Keep `#model` outside `main` so the button and canvas survive content changes. Set `position: relative` on `#deck`. Use the Web Animations API to animate only the button’s `transform`. Transitions on `left`, `top`, `width`, or `height` can cause landing spots to drift.
+2. Create a placeholder with `data-step="0"` for the first point on each slide, then number the rest sequentially. Each point, or beat, has exactly one landing spot, one speaker note, and one short label. Use `visibility: hidden` to reserve space for unrevealed content. Keep landing spots clear of text and play buttons.
+3. After building the DOM, call `claudeModel.setSlide(pos, last)`. Set `last` to `true` when moving back from the first beat of one slide to the last beat of the previous slide. Only call `go(pos+dir,dir<0)` when `move(dir)` returns `false` at a slide boundary. Check the slide index before changing the DOM.
+4. In `syncBeat(i,total)`, stop the previous video, increment `generation`, and update the current index, label, notes, and blocks with `data-reveal ≤ i`. Cancel the old typing effect when `generation` changes or the element is removed. Replay typing only for the current response. Show earlier responses in full.
+5. The animation code adds `.active-stop` before calling `syncBeat`. Use a selector such as `tr:has(.active-stop)` to highlight the current row. Handle row clicks with `claudeModel.select(i)`. Ignore clicks on links and video controls when handling content clicks.
+6. After landing, the animation code calls `playBeatMedia()` if `generation` still matches. For local videos, set `muted` and `playsInline` to `true`, set `currentTime = 0`, and call `play()`. Show a play button if the browser blocks playback. For YouTube, create the iframe on landing and remove it when leaving the beat. Keep a fallback image and a link to the original video.
+7. Use ← and → to move between beats, R to return to the first beat on the slide, N to open speaker notes, and F to toggle full screen. Suspend beat navigation while a dialog is open or the user is typing. Clicking the slide number opens the table of contents. Use URL fragments starting at `#1` for shareable links.
 
-## Khi thay chủ đề hoặc thêm slide
+## Changing the topic or adding slides
 
-Bản mã bên dưới là ảnh chụp mã nguồn của bài 15 slide. Các chỉ mục trong mã bắt đầu từ 0. Khi đổi thứ tự, kiểm tra cả `toolsBySlide`, `panels`, `sections`, `prompts`, `focusLabels`, `matrices`, `takeaways`, `keyReadings`, các nhánh theo pos và mã chọn video trong deck.js.
+The embedded code is based on the 15-slide presentation and uses zero-based indices. When reordering slides, review `toolsBySlide`, `panels`, `sections`, `prompts`, `focusLabels`, `matrices`, `takeaways`, `keyReadings`, branches that depend on `pos`, and video selection in `deck.js`.
 
-Trong art.js, tìm `typing` (2, 8), `pointing`, `gaze` (4), `waving` (14), `shapes` và `showcase`. Với bài mới, nên cho từng slide khai báo hành động theo ý, chẳng hạn `actions: ['idle','type','point']`. Đọc `slides[slide]?.actions?.[active]` trong paint và thay các điều kiện theo số trang bằng tên hành động. Vẫn ưu tiên trạng thái đang bay. Dùng `slides.length-1` cho trang cuối. Không thêm vòng tròn sau nhân vật.
+In `art.js`, check `typing` (2 and 8), `pointing`, `gaze` (4), `waving` (14), `shapes`, and `showcase`. For new decks, consider declaring an action for each beat on the slide, such as `actions: ['idle','type','point']`. Read `slides[slide]?.actions?.[active]` in `paint` and replace slide-index conditions with action names. Give flight priority over other actions. Use `slides.length - 1` for the final slide. Keep the area behind Claude free of circles.
 
-Tách ví dụ mô phỏng khỏi hoạt động thực tế. Mỗi con số có đơn vị, phạm vi, kỳ đo và nguồn ngay tại trang. Tính tỷ lệ từ dữ liệu thật, tránh giữ chiều rộng 75,68% của bộ số cũ. Khi đổi nội dung, thay cả các liên kết cũ và lời thoại bản in. Không sao chép cấu hình triển khai hay thông tin tài khoản sang dự án mới.
+Clearly distinguish simulations from real activities. Show each figure’s unit, scope, measurement period, and source on the slide. Calculate proportions from the actual data and replace the old dataset’s 75.68% bar width. Update links and printable notes whenever the content changes. Leave deployment settings and account information out of new projects.
 
-## Kiểm tra trước khi bàn giao
+## Checks before handoff
 
-- Thử 1280 × 640, 1280 × 720, 1366 × 768, 1440 × 900, 1536 × 864 và 1920 × 1080. Kiểm tra từng ý khi chuyển cả hai chiều. Không cuộn để thấy nguồn hoặc nút.
-- So sánh số điểm đáp với độ dài beats. Kiểm tra dãy 0…n−1, chỉ có một active-stop, không hiện kết quả sớm. Kiểm tra lại sau khi đổi kích thước và bật toàn màn hình.
-- Bấm liên tiếp → → ← giữa cú nhảy. Claude phải đến đúng ý cuối, không phát nhầm phim hay gõ đè câu cũ. Thử lại khi bật giảm chuyển động.
-- Kiểm tra đường dẫn ảnh, video, liên kết nguồn và từng đoạn lời thoại. Mở bản in và đối chiếu thứ tự với mục lục.
-- Khi sửa chuyển động hoặc ảnh gốc trong dự án mẫu, cập nhật cả hai khối nhúng và đối chiếu từng byte sau khi trích.
+- Test at 1280 × 640, 1280 × 720, 1366 × 768, 1440 × 900, 1536 × 864, and 1920 × 1080. Visit every beat in both directions. Sources and controls should be visible without scrolling.
+- Check that the landing spot count matches `beats.length`, indices run from 0 through n−1, exactly one spot has `.active-stop`, and results appear only when due. Repeat after resizing and entering full screen.
+- Press → → ← rapidly during a jump. Claude should reach the final selected beat without playing the wrong video or typing over earlier text. Repeat with reduced motion enabled.
+- Check image and video paths, source links, and every speaker note. Open the printable script and compare its order with the table of contents.
+- When changing the sprite or animation in the template, update both embedded assets. Extract them and compare the bytes with the intended versions, accounting for the demo’s English button labels.
 
-## Bộ chuyển động gốc
+## Claude animation code
 
 <details>
-<summary>dist/art.js · Canvas 2D và Web Animations API</summary>
+<summary>dist/art.js · Canvas 2D and Web Animations API</summary>
 
 ```javascript
 // Pose the original transparent sprite by drawing its body, arms and feet separately.
@@ -228,7 +228,7 @@ const claudeModel = (() => {
   button.onclick=e=>{if(!suppressClick||e.detail===0){if(slide===slides.length-1)go(0);else advance(1)}suppressClick=false};
   return {setSlide(i,last=false){
     slide=i;resize.disconnect();resize.observe(deck);stops=Array.from(deck.querySelectorAll('main [data-step]')).sort((a,b)=>a.dataset.step-b.dataset.step);
-    stops.forEach(s=>resize.observe(s));button.title=i===slides.length-1?'Bấm để về trang đầu':'Claude · Bấm để sang ý tiếp theo';button.setAttribute('aria-label',button.title);
+    stops.forEach(s=>resize.observe(s));button.title=i===slides.length-1?'Click to return to the first slide':'Claude · Click to advance to the next beat';button.setAttribute('aria-label',button.title);
     visit(last?stops.length-1:0)
   },select(i){if(Number.isInteger(i)&&i>=0&&i<stops.length&&i!==active)visit(i)},move(dir){const next=active+dir;if(next<0||next>=stops.length)return false;visit(next);return true},reset(){visit(0)}};
 })();
