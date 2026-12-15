@@ -2,34 +2,6 @@ const $=id=>document.getElementById(id);
 const stage=$('stage'),panel=$('panel');
 const hashIndex=()=>Math.max(0,Math.min(slides.length-1,(parseInt(location.hash.slice(1),10)||1)-1));
 let pos=hashIndex(),currentBeat=0;
-const toolsBySlide={
-  3:['film','Quảng cáo','Keep Thinking · 2025 → Super Bowl · 2026','keep-thinking','Khung hình phim Keep Thinking của Anthropic.','Mở phim gốc trên YouTube'],
-  5:['pr','Quan hệ công chúng','Chính sách an toàn · RSP','rsp-policy','Trích trang Responsible Scaling Policy của Anthropic.'],
-  6:['promo','Kích thích tiêu thụ','Claude for Startups','startup-benefits','Ảnh từ bài công bố mở rộng chương trình Claude Startups.'],
-  7:['sales','Bán hàng cá nhân','Anthropic × Accenture · 12/2025','partners','Julie Sweet, CEO Accenture, nói về hợp tác trên Bloomberg The Close.'],
-  8:['online','Marketing trực tiếp và trực tuyến','Claude for Work · Webinar','','Scott White và Hannah Moran, hai diễn giả của webinar về Google Workspace.']
-};
-const panels={
-  2:[['Người dùng cá nhân','Một tác vụ thực tế để tự đánh giá.'],['Lập trình viên','Hướng dẫn kỹ thuật để thử ngay.'],['Khách hàng doanh nghiệp','Chi phí, quyền truy cập và lợi ích khi triển khai.']],
-  9:[['Kéo','Quảng cáo và PR'],['Dùng thử','Demo và tín dụng API'],['Đẩy','Tư vấn qua đối tác']],
-};
-const sections=['Nghiên cứu tình huống','Năm công cụ xúc tiến','Khách hàng mục tiêu','Quảng cáo','Hiệu quả quảng cáo','Quan hệ công chúng','Kích thích tiêu thụ','Bán hàng cá nhân','Marketing trực tiếp và trực tuyến','Phối hợp công cụ','Đánh giá','Đo lường','Thảo luận','Tài liệu','Kết thúc'];
-// Empty slots reserve space for the model without obscuring the evidence.
-function cue(order,extra=''){return '<span aria-hidden="true" class="cue '+extra+'" data-step="'+order+'"></span>'}
-const prompts=['','Xúc tiến hỗn hợp là gì?','Ai sẽ dùng Claude?','Vì sao đem Claude lên sóng Super Bowl?','Lượt tải thay đổi thế nào?','Có thể kiểm chứng cam kết an toàn bằng cách nào?','Vì sao khách hàng nên thử ngay?','Ai giúp doanh nghiệp ra quyết định?','Học cách dùng Claude ở đâu?','Các công cụ nối tiếp nhau thế nào?','Kênh nào giữ vai trò chủ đạo?','Nên đo kết quả bằng gì?','Nên ưu tiên hỗ trợ khách hàng ở bước nào?'];
-const focusLabels={
- 1:mat=>matrices[1][1][mat][0],
- 2:i=>['Người dùng cá nhân','Lập trình viên','Khách hàng doanh nghiệp'][i],
- 3:i=>['Keep Thinking · 2025','Super Bowl · 2026'][i],
- 4:i=>['Kỳ đầu · 112.000 lượt','Kỳ sau · 148.000 lượt','Mức tăng · 32%'][i],
- 5:i=>['Chính sách an toàn','Cơ chế giám sát','Lập trường của lãnh đạo'][i],
- 6:i=>['Một năm dùng Claude Team','Hai cách nhận tín dụng API','Ưu đãi từ đối tác'][i],
- 7:i=>['Đào tạo đội ngũ tư vấn','Tư vấn theo nhu cầu từng công ty'][i],
- 8:i=>['Bản tin cho lập trình viên','Buổi hướng dẫn Claude for Work','Claude for Nonprofits'][i],
- 9:i=>panels[9][i][0],10:i=>matrices[10][1][i][0],11:i=>matrices[11][1][i][0],
- 12:i=>['Đổi nhà cung cấp · 11%','Nâng cấp cùng nhà cung cấp · 66%','Giữ nguyên · 23%'][i]
-};
-function promptLine(){return '<div class="chat-prompt" aria-label="'+prompts[pos]+'"><code>claude</code><span aria-hidden="true">❯</span><span id="focusLabel"></span></div>'}
 function loopTyping(element,message,token){
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
  let count=0,deleting=false;
@@ -45,180 +17,244 @@ function loopTyping(element,message,token){
  }
  tick()
 }
-function image(file,alt){return '<img src="media/'+file+'.webp" alt="'+alt+'">'}
-function media(t){
- let visual;
- if(t[0]==='online')visual=['scott','hannah'].map((f,i)=>'<div class="person">'+image(f,['Scott White','Hannah Moran'][i])+'<span>'+['Scott White','Hannah Moran'][i]+'</span></div>').join('');
- else visual=image(t[3],t[4]);
- const clip={film:10,sales:11,pr:25}[t[0]];
- const first=pos===5||pos===6;
- const label=t[0]==='pr'?t[4]+' · <a href="'+sources[25][2]+'" target="_blank" rel="noopener">Daniela tại Stanford ↗</a>':t[0]==='film'?'<a target="_blank" rel="noopener" id="filmLink" href="'+sources[13][2]+'">Xem phim Keep Thinking ↗</a>':clip===undefined?t[4]:'<a target="_blank" rel="noopener" href="'+sources[clip][2]+'">Mở '+(clip===10?'phim quảng cáo':'phỏng vấn Bloomberg')+' trên YouTube ↗</a>';
- return '<figure class="'+t[0]+'"><div class="well" '+(clip===undefined?'':'data-clip="'+clip+'"')+'>'+visual+'</div><figcaption>'+cue(first?0:1)+'<span>'+label+'</span></figcaption></figure>'
+let generation=0;
+const spot=i=>`<span data-step="${i}" aria-hidden="true"></span>`;
+const row=(i,label,text='',due=i)=>`<div class="row" data-reveal="${due}">${spot(i)}<div><b>${label}</b>${text?`<p>${text}</p>`:''}</div></div>`;
+const split=(left,right)=>`<div class="split"><div>${left}</div><div>${right}</div></div>`;
+const caption=(file,text)=>`<button class="photo" data-photo="${file}"><img src="media/${file}" alt="${text}"><small>${text} ↗</small></button>`;
+const videoUrl=sources.V1[2][0];
+const movie=()=>`<figure class="film"><div class="screen" id="movie"><img src="media/film.webp" alt="Cảnh tập thể dục ngoài trời"><button id="playFilm" aria-label="Phát phim với phụ đề tiếng Việt">▶</button></div><div id="filmCue" lang="vi"></div><button id="exitFilm" aria-label="Trở lại bài trình chiếu">×</button></figure>`;
+const grid=(rows)=>`<div class="matrix">${rows.map(([label,text,n],i)=>`<div data-select="${n}" data-reveal="${n}">${rows.findIndex(r=>r[2]===n)===i?spot(n):'<span></span>'}<b>${label}</b><span>${text}</span></div>`).join('')}</div>`;
+const terminal=(lines,start=0)=>`<div class="terminal"><small>Hội thoại giả định</small>${lines.map(([who,words],i)=>`<div class="turn" data-reveal="${i+start}">${spot(i+start)}<div><b>${who}</b><p><span class="ghost">${words}</span><span class="reply" data-text="${words}"></span></p></div></div>`).join('')}</div>`;
+const groups=[
+ ['Bài giảng','T1 T2','3, 4, 8, 12','Chương 9 và năm quyết định quảng cáo.'],
+ ['Phim và cam kết','V1 A1 A2 A3','1, 4, 7, 13','Câu chuyện đôi lót giày và phản hồi của báo chí.'],
+ ['Khảo sát và lượt tải','A4 A5 A6','5, 6, 15','Ipsos đo ghi nhớ. Appfigures ước tính lượt tải.'],
+ ['Ưu đãi nghiên cứu','A7','8, 13','Giá, giới hạn và điều khoản gia hạn.'],
+ ['Khách hàng tổ chức','A8 A9 A12 A13 A14 V2','9, 10, 14','Tư vấn riêng và trường hợp Money Forward.'],
+ ['Website và email','A10 A11','11, 12','Hội thảo và bản tin cho lập trình viên.']
+];
+const num=x=>x.toLocaleString('vi-VN');
+function plot(g){
+ const data=charts[g],max=Math.max(...data.map(d=>d.value));
+ const diff=g?data[1].value-data[0].value:data[0].value-data[3].value;
+ const bars=data.map((d,i)=>{
+   const n=i;
+   const label=g?d.start.slice(8)+'–'+d.end.slice(8)+'/02':d.label;
+   const marker=spot(n);
+   return `<div class="barrow" data-select="${n}" data-reveal="${n}"><div class="barhead"><b>${label}</b><strong>${num(d.value)}${g?' lượt':'%'}</strong></div><div class="track"><div style="width:${100*d.value/max}%">${marker}</div></div></div>`
+ }).join('');
+ return split(`<div class="bars">${bars}</div>`,`<div class="result" data-reveal="${data.length}">${spot(data.length)}<div class="number">${g?'+'+Math.round(100*diff/data[0].value)+'%':diff}</div><b>${g?'Tăng khoảng '+num(diff)+' lượt tải':'điểm phần trăm giữa Gemini và Claude'}</b><p>${g?'Opus 4.6 ra mắt ngày 05/02. Chưa thể tách riêng tác động của quảng cáo.':'Người xem có nhớ đúng lời hứa của Claude không?'}</p></div>`)
 }
-function evidence(){
- if(pos===8)return '<div class="metrics" data-reveal="2"><div>'+cue(2)+'<strong>Giảm tới 75%</strong><span>Gói Team và Enterprise cho tổ chức phi lợi nhuận đủ điều kiện</span></div></div>';
- if(pos===5)return '<div class="metrics proof"><div data-reveal="1">'+cue(1)+'<strong>PBC</strong><span>Quản trị vì lợi ích công cộng</span></div><div data-reveal="2">'+cue(2)+'<strong>2 giới hạn</strong><span>Cam kết mà CEO công khai bảo vệ vào tháng 2/2026</span></div></div>';
- if(pos===6)return '<div class="metrics proof"><div data-reveal="1">'+cue(1)+'<strong>1.000 USD</strong><span>Tín dụng API ban đầu. Có thể nhận thêm tới 100.000 USD qua quỹ đối tác.</span></div><div data-reveal="2">'+cue(2)+'<strong>45.000 USD</strong><span>Giá trị ưu đãi tối đa từ các đối tác Startup Stack</span></div></div>';
- if(pos===7)return '<div class="metrics"><div>'+cue(0)+'<strong>≈ 30.000</strong><span>Chuyên gia Accenture dự kiến được đào tạo</span></div></div>';
- return ''
+function body(){
+ switch(pos){
+ case 0:return split(`<div class="intro"><h1 id="openingTitle">Bạn nhớ gì sau đoạn phim?</h1><div data-reveal="1">${row(1,'Bạn nhớ nhất chi tiết nào?','Thương hiệu trong phim hứa điều gì?')}</div><div data-reveal="2">${row(2,'Anthropic và trợ lý AI Claude')}</div></div>`,`<div class="cover">${spot(0)}<div data-reveal="1">${movie()}</div></div>`);
+ case 1:return split('<h1>Bạn có rủ nhóm đồ án dùng Claude?</h1><p class="lead">Bạn vừa sửa được lỗi trong bài lập trình nhờ Claude. Cả nhóm cũng muốn thử.</p>',terminal([['Sinh viên','Vì sao bài của mình vẫn sai một bộ kiểm thử?'],['Nhóm nghiên cứu','Nếu cả nhóm cùng dùng thì ai trả tiền?'],['Nhà trường','Ai quản lý tài khoản cho từng khoa?']]));
+ case 2:return grid([['Quan hệ công chúng (PR)','Giải thích cam kết, xây dựng niềm tin.',0],['Marketing trực tiếp và trực tuyến','Tiếp cận người quan tâm và nhận phản hồi.',0],['Kích thích tiêu thụ','Cho khách hàng lý do hành động sớm.',0],['Quảng cáo','Đưa lời hứa đến đông người.',1],['Bán hàng cá nhân','Giải đáp yêu cầu riêng của người mua.',1]])+row(2,'Truyền thông marketing tích hợp (IMC)','Dù xem phim hay đọc bài viết, người dùng vẫn nhận được cùng một thông điệp.');
+ case 3:return split(row(0,'Mục tiêu','Người xem nhớ điểm khác biệt của Claude.')+row(1,'Ngân sách','Tiếp cận nhiều người hay nhắc lại nhiều lần?')+row(2,'Thông điệp và phương tiện','Ai chi phối lời khuyên của AI? Phim xuất hiện tại Super Bowl và trên YouTube.')+row(3,'Đo lường','Người xem nhớ gì? Doanh số và lợi nhuận thay đổi ra sao?'),movie());
+ case 4:case 5:return plot(pos-4);
+ case 6:return split(row(0,'Cam kết của Anthropic','Không đặt liên kết tài trợ cạnh cuộc trò chuyện. Nhà quảng cáo không chi phối câu trả lời.')+row(1,'Truyền thông doanh nghiệp','Người dùng và báo chí có căn cứ để kiểm chứng.')+row(2,'Người xem có thể hiểu nhầm điều gì?','Phim châm biếm có thể khiến người xem hiểu sai cách đối thủ đặt quảng cáo.'),caption('cam-ket.webp','Minh họa của Anthropic cho bài công bố ngày 04/02/2026'));
+ case 7:return split(row(0,'Mục tiêu dự kiến','Khuyến khích các phòng nghiên cứu nộp đơn sớm.')+row(1,'Hình thức','Ưu đãi phí tài khoản Standard cho nhóm đủ điều kiện.')+row(2,'Giới hạn ban đầu','10.000 nhà khoa học qua xác minh. Chương trình có thể đóng sớm.')+row(3,'Đo lường đề xuất','Tỷ lệ nộp đơn trong 14 ngày từ khi nhận lời mời.'),`<div class="offer"><div class="number">0 USD</div><b>mỗi tháng cho một tài khoản Standard</b><p data-reveal="2">Được hưởng giá trong 12 tháng</p><button class="doc" data-photo="dieu-khoan.png">Xem điều khoản ngày 27/08/2026 ↗</button></div>`);
+ case 8:return split('<h1>Giảng viên chuyển khoa, ai đổi quyền truy cập?</h1>'+row(0,'Bán hàng cá nhân','Trường dự định mua 600 tài khoản và muốn dùng thử ở một khoa.')+'<button class="doc" data-photo="tu-van.png">Trang liên hệ của Claude ↗</button>',terminal([['Trường','Giảng viên chuyển khoa thì ai đổi quyền truy cập?'],['Nhân viên','Từng khoa hay phòng công nghệ cấp tài khoản?'],['Trường','Trường cấp tài khoản, khoa quyết định quyền vào nhóm.'],['Nhân viên','Mời cả hai bên thử với một tài khoản mẫu trước khi báo giá.']],1));
+ case 9:return split(row(0,'Đồng nghiệp chia sẻ','Một nhóm nhỏ thử Claude Code để rà soát mã.')+row(1,'Hơn 200 kỹ sư khác xin dùng','Họ đã xem đồng nghiệp chia sẻ kết quả trên kênh nội bộ.')+row(2,'Tháng 7 triển khai rộng','Tháng 8 mới tập huấn cùng Anthropic.')+row(3,'Truyền miệng trong tổ chức','Người dùng có thể ảnh hưởng tới quyết định mua.'),`<figure><div class="screen"><img src="media/demo-preview.webp" alt="Minh họa cách dùng Claude Code"><video muted playsinline controls hidden src="media/claude-code-demo.mp4"></video></div><figcaption>Minh họa Claude Code · <button data-photo="ky-su.png">Xem bài gốc ↗</button></figcaption></figure>`);
+ case 10:return split(row(0,'Marketing trực tuyến','Khách truy cập trang hội thảo và điền biểu mẫu để xem bản ghi.')+row(1,'Marketing trực tiếp','Lập trình viên đăng ký nhận bản tin hằng tháng qua email.')+row(2,'Vì sao email thuộc cả hai nhóm?','Email được gửi qua Internet đến từng người đã đăng ký. Hãng có thể theo dõi phản hồi của họ.'),'<div class="swap">'+caption('hoi-thao.png','Hội thảo về triển khai Claude')+caption('ban-tin.png','Bản tin dành cho lập trình viên')+'</div>');
+ case 11:return split(`<div class="mail"><small>Hai tiêu đề cho cùng một lời mời</small>${row(0,'A','Mời trường trao đổi về Claude')}<p><b>B</b> Giảng viên chuyển khoa, ai đổi quyền truy cập Claude?</p></div>`,row(1,'Đối tượng và mục tiêu','Mời cán bộ công nghệ đã đồng ý nhận thư đặt lịch tư vấn cho trường.')+row(2,'Thử nghiệm','Chia ngẫu nhiên theo trường. Chỉ thay tiêu đề.')+row(3,'Đánh giá','Đo tỷ lệ đặt lịch trong 14 ngày, rồi theo dõi số trường tham dự và ký hợp đồng.')+'<button class="doc" data-photo="quy-trinh.png">Bốn bước trong bài giảng ↗</button>');
+ case 12:return row(0,'Thư mời và buổi gặp','Nếu thư mời nói về quyền truy cập mà buổi tư vấn chỉ bàn về giá, bạn sẽ nghĩ sao?')+split(`<div data-reveal="1">${row(1,'Quảng cáo và PR','Phim đặt vấn đề. Bài công bố giải thích cam kết về lời khuyên của Claude.')}</div>`,`<div data-reveal="2">${row(2,'Ưu đãi và email','Thư xác nhận nhắc lại giá. Hết 12 tháng, gói tự gia hạn theo giá lúc đó nếu không hủy.')}</div>`);
+ case 13:return row(0,'Bạn ưu tiên mục tiêu nào?','Mười trường hỏi về quyền truy cập. Một trường sắp quyết định mua 600 tài khoản.')+split(row(1,'A. Hướng dẫn chung','Tổ chức một buổi trực tuyến cho cả mười trường.',0),row(2,'B. Tư vấn riêng','Cùng trường sắp mua 600 tài khoản lên kế hoạch dùng thử.',0))+row(3,'So sánh thế nào?','Mười trường tham dự hay một trường đồng ý thử?');
+ case 14:return grid([['Bán hàng cá nhân','Tỷ lệ ký hợp đồng sau tư vấn.',0],['Trực tiếp và trực tuyến','Tỷ lệ đặt hẹn và tham dự.',0],['Quảng cáo','Tỷ lệ nhớ đúng thương hiệu và lời hứa.',1],['Quan hệ công chúng','Tỷ lệ hiểu đúng cam kết trước và sau truyền thông.',1],['Kích thích tiêu thụ','Tỷ lệ nộp đơn trong 14 ngày từ khi nhận lời mời.',1]])+split(row(2,'Thử hai bản phim','Chỉ thay thời điểm tên Claude xuất hiện.'),row(3,'Đo lợi nhuận tăng thêm','So với nhóm đối chứng và trừ chi phí.'));
+ case 15:return split('<h1>Tối nay, bạn sẽ kể gì với nhóm đồ án?</h1>'+row(0,'“Có một quảng cáo về đôi lót giày buồn cười lắm.”')+row(1,'Hay bạn sẽ kể mình đã thử Claude ra sao?','Khi bạn bè tự kiểm chứng được điều bạn kể, họ có thêm lý do để tin Claude.'),`<div class="bye">${spot(2)}<h2 data-reveal="2">Cảm ơn cô và các bạn!</h2></div>`);
+ case 16:return `<div class="library">${groups.map(([name,ids,pages,desc],i)=>`<button data-group="${i}"><small>Trang ${pages}</small><b>${name}</b><p>${desc}</p><u>Xem nguồn ↗</u></button>`).join('')}</div>`;
+ case 17:return row(0,'33% − 11% = 22 điểm phần trăm','Chênh lệch giữa Gemini và Claude trong khảo sát của Ipsos về tỷ lệ nhớ quảng cáo khi có gợi ý sau Super Bowl LX.')+row(1,'(148.000 − 112.000) / 112.000 ≈ 32%','Lượt tải Claude trên iOS và Android tại Mỹ từ 08–10/02 so với 05–07/02/2026, theo ước tính của Appfigures.')+row(2,'Hai con số trả lời hai câu hỏi khác nhau','Khảo sát đo mức độ ghi nhớ. Lượt tải cho thấy hành vi thay đổi, nhưng chưa xác định được nguyên nhân.');
+ }
+}
+const headings=[
+ null,null,['Năm nhóm công cụ xúc tiến','Cùng một website có thể phục vụ nhiều mục tiêu.'],
+ ['Vì sao chọn Super Bowl?','Phân tích chiến dịch tại Mỹ tháng 2/2026 theo năm quyết định quảng cáo.'],
+ ['Bao nhiêu người nhớ đã xem quảng cáo Claude?','Ipsos · Tỷ lệ nhớ quảng cáo khi có gợi ý tên thương hiệu, ngày 09/02/2026 sau Super Bowl LX.'],
+ ['Lượt tải thay đổi thế nào?','Appfigures · Lượt tải Claude ước tính trên iOS và Android tại Mỹ, tháng 2/2026. Super Bowl diễn ra ngày 08/02.'],
+ ['Quảng cáo cho Claude hay trong Claude?',''],
+ ['Giá 0 đô, vì sao cần đăng ký sớm?','Claude Team dành cho các nhóm nghiên cứu đủ điều kiện.'],
+ null,['Vì sao các kỹ sư muốn thử Claude Code?','Theo nghiên cứu tình huống Money Forward do Anthropic công bố.'],
+ ['Đọc trang web hay đăng ký nhận thư?',''],
+ ['Bạn sẽ mở thư nào?','Thử nghiệm do nhóm đề xuất cho người phụ trách công nghệ của trường.'],
+ ['Lời hứa có nhất quán không?','Truyền thông marketing tích hợp (IMC) qua những lần tiếp xúc với cùng một nhóm khách hàng.'],
+ ['Hướng dẫn chung hay tư vấn riêng?','Tình huống giả định · Đội bán hàng chỉ đủ thời gian thực hiện một phương án.'],
+ ['Mười trường tham dự hay một trường dùng thử?','Chỉ số nhóm đề xuất cho từng mục tiêu.'],
+ null,['Tài liệu tham khảo',''],['Cách đọc số liệu','']
+];
+function showFilmContext(){
+ $('filmCue').textContent='Quảng cáo của Claude tại Super Bowl 2026';
 }
 function stopMedia(){
- stage.querySelectorAll('.well iframe').forEach(frame=>frame.remove());
- const video=stage.querySelector('video');
- if(video){video.pause();video.currentTime=0;video.hidden=true}
- stage.querySelector('[data-play-manually]')?.remove()
+ stage.querySelector('iframe')?.remove();
+ const box=$('movie')?.parentElement;
+ if(box){
+   box.classList.remove('playing');
+   $('filmCue').textContent='';
+   $('audioStart')?.remove();
+ }
+ const v=stage.querySelector('video');
+ if(v){v.pause();v.currentTime=0;v.hidden=true}
 }
+let playerStarted=false;
+function film(){
+ if(!navigator.onLine)return transcript();
+ if(stage.querySelector('iframe'))return;
+ playerStarted=false;
+ const frame=document.createElement('iframe');
+ frame.title='Phim quảng cáo tại Super Bowl có phụ đề tiếng Việt';
+ frame.allow='autoplay; encrypted-media';
+ frame.src=videoUrl+'?autoplay=1&muted=0&playsinline=1&dnt=1&title=0&byline=0&portrait=0&fullscreen=0&pip=0';
+ frame.onload=()=>subscribeFilm(frame.contentWindow);
+ $('filmCue').textContent='';
+ $('movie').append(frame);
+ $('movie').parentElement.classList.add('playing');
+
+ $('exitFilm').focus({preventScroll:true,focusVisible:false});
+}
+function transcript(){
+ const player=$('movie').querySelector('iframe');
+ player?.contentWindow.postMessage({method:'pause'},'https://player.vimeo.com');
+ const lines=filmCues.map(([start,end,who,line])=>
+  `<p><small>00:${String(Math.floor(start)).padStart(2,'0')} · ${who}</small><br>${line}</p>`).join('');
+ show('Lời thoại phim · Bản dịch tiếng Việt',lines);
+}
+function subtitle(time){
+ const line=filmCues.find(([start,end])=>time>=start&&time<end);
+ const text=line?line[3]:'';
+ if($('filmCue').textContent!==text)$('filmCue').textContent=text;
+}
+function startWithSound(target){
+ for(const [method,value] of [['setVolume',1],['setMuted',false],['play']]){
+  target.postMessage({method,value},'https://player.vimeo.com');
+ }
+}
+function offerSound(){
+ if($('audioStart')||!$('movie')?.querySelector('iframe'))return;
+ const b=document.createElement('button');
+ b.id='audioStart';b.textContent='Phát có tiếng';
+ b.onclick=()=>startWithSound($('movie').querySelector('iframe').contentWindow);
+ $('movie').append(b);
+}
+function subscribeFilm(target){
+ for(const value of ['timeupdate','ended','playing'])target?.postMessage({method:'addEventListener',value},'https://player.vimeo.com');
+}
+window.addEventListener('message',e=>{
+ if(e.origin!=='https://player.vimeo.com'||e.source!==$('movie')?.querySelector('iframe')?.contentWindow)return;
+ let msg;
+ try{msg=typeof e.data==='string'?JSON.parse(e.data):e.data}catch{return}
+ if(msg?.method==='getPaused')e.source.postMessage({method:msg.value?'play':'pause'},e.origin);
+ if(msg?.event==='ready'){
+  const player=e.source;
+  subscribeFilm(player);
+  startWithSound(player);
+  setTimeout(()=>{
+   if(player!==$('movie')?.querySelector('iframe')?.contentWindow)return;
+   if(!playerStarted)offerSound();
+   else player.postMessage({method:'getMuted'},e.origin);
+  },2300);
+ }
+ if(msg?.event==='error'&&msg.data?.method==='play')offerSound();
+ if(msg?.event==='playing'){
+  playerStarted=true;
+  $('audioStart')?.remove();
+  e.source.postMessage({method:'getMuted'},e.origin);
+ }
+ if(msg?.method==='getMuted'){
+  if(msg.value)offerSound();else if(playerStarted)$('audioStart')?.remove();
+ }
+ if(msg?.event==='ended'){
+  stopMedia();
+  if(pos===0)showFilmContext();
+  return;
+ }
+ if(msg?.event!=='timeupdate')return;
+ subtitle(msg.data.seconds);
+});
 function playBeatMedia(){
- const box=stage.querySelector('[data-clip]');
- if(box&&currentBeat===(pos===5?2:1)){
-   const url=new URL(sources[+box.dataset.clip][2]);
-   const frame=document.createElement('iframe');
-   frame.title=sources[+box.dataset.clip][0];
-   frame.allow='autoplay; encrypted-media; fullscreen';frame.tabIndex=-1;
-   frame.src='https://www.youtube-nocookie.com/embed/'+url.searchParams.get('v')+'?autoplay=1&mute=1&start=0&playsinline=1&rel=0';
-   box.append(frame)
- }
- const video=stage.querySelector('video');
- if(video&&currentBeat===1){
-   video.hidden=false;video.muted=true;video.currentTime=0;
-   video.play().catch(()=>{if(!video.isConnected||video.hidden)return;
-     const button=document.createElement('button');button.dataset.playManually='';button.textContent='Phát demo';button.onclick=()=>video.play().then(()=>button.remove()).catch(()=>{});video.after(button)})
+ if(pos===0&&currentBeat===1&&navigator.onLine)film();
+ if(pos===9&&currentBeat===1){
+   const v=stage.querySelector('video');
+   v.hidden=false;v.muted=true;v.playsInline=true;v.currentTime=0;
+   v.play().catch(()=>{v.controls=true});
  }
 }
-const matrices={
- 1:[['Mục tiêu','Công cụ','Vai trò'],[['Thông tin','Quảng cáo · PR','Nhận biết thương hiệu, hiểu cam kết'],['Thuyết phục','Ưu đãi · Bán hàng cá nhân','Dùng thử và được tư vấn'],['Duy trì','Marketing trực tiếp và trực tuyến','Học thêm cách dùng']]],
- 10:[['Đánh giá','Quan sát của nhóm','Ý nghĩa'],[['Điểm mạnh','Bản tin và bài học theo nhu cầu','Người dùng có thể tự thử và học thêm'],['Hạn chế','Phim nhấn vào lời hứa không quảng cáo','Người xem khó hình dung cách dùng Claude'],['Thử nghiệm','A · Giới thiệu chung<br>B · Cho thử ngay một việc','So sánh tỷ lệ hoàn thành và quay lại sau 7 ngày']]],
- 11:[['Công cụ','Mục tiêu','Chỉ số đề xuất'],[['Quảng cáo','Ghi nhớ thương hiệu','Chênh lệch tỷ lệ nhớ đúng giữa hai nhóm'],['PR','Tăng niềm tin','Điểm tin tưởng trước và sau khi đọc chính sách'],['Ưu đãi','Duy trì sử dụng','Tỷ lệ trả phí sau khi hết tín dụng 30 ngày'],['Bán hàng cá nhân','Ký hợp đồng','Tỷ lệ khách dùng thử ký hợp đồng trong 90 ngày'],['Kênh số','Tự thực hành','Tỷ lệ người dự hoàn thành tác vụ trong 7 ngày']]]
-};
-function matrix([headers,rows]){
- return '<table class="matrix '+(pos===11?'kpis':'')+'"><thead><tr>'+headers.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(([name,tool,goal],i)=>'<tr><th scope="row"><div>'+cue(i)+name+'</div></th><td>'+tool+'</td><td>'+goal+'</td></tr>').join('')+'</tbody></table>'
-}
-function title(s,kicker){return (kicker?'<div class="eyebrow">'+kicker+'</div>':'')+'<h1>'+s.title+'</h1><p class="lead">'+s.lead+'</p>'}
-function cards(rows){
- const pictures=[image('film','Khung hình phim quảng cáo Super Bowl'),image('demo-preview','Khung hình trích từ demo Claude Code của Anthropic')+'<video hidden muted playsinline controls preload="metadata" src="media/claude-code-demo.mp4" aria-label="Demo chính thức Claude Code"></video>',image('partners','Julie Sweet trao đổi về hợp tác Anthropic và Accenture')];
- return '<div class="cards">'+rows.map(([a,b],i)=>'<div class="card" style="--i:'+i+'"><div class="journey-media">'+pictures[i]+'</div><div class="card-heading">'+cue(i)+'<b>'+a+'</b></div><p>'+b+'</p></div>').join('')+'</div>'
-}
-const terminalLines=[
- ['Góp ý cho tiêu đề “Giới thiệu Claude”.','Thử đặt câu hỏi “Claude giúp gì cho công việc của bạn?”'],
- ['Giải thích cấu trúc dự án này.','Trang trình chiếu nằm trong index.html. deck.js điều khiển các bước.'],
- ['Cần hỏi gì trước khi mua cho cả nhóm?','Ai được xem dữ liệu? Chi phí tăng thế nào khi thêm người dùng?']
-];
-let generation=0;
-function terminal(){
- return '<figure class="terminalbox"><div class="terminalhead"><span>● ● ●</span> Claude Code <small>Phiên mô phỏng</small></div><div class="terminalbody">'+terminalLines.map((row,i)=>'<div class="turn" data-reveal="'+i+'">'+cue(i)+'<div><code>❯ '+row[0]+'</code><p class="reply"></p></div></div>').join('')+'</div><figcaption>Ví dụ hội thoại tự soạn · <a href="'+sources[12][2]+'" target="_blank" rel="noopener">Xem demo gốc</a></figcaption></figure>'
-}
-function syncBeat(step,total){
- stage.dataset.beat=step;
- if(pos===4)stage.querySelector('.compare-note').textContent=['Ba ngày trước trận đấu','Ngày thi đấu và hai ngày sau đó',''][step];
- stage.querySelectorAll('.track .bar, .survey em, .big').forEach(el=>{
-   const row=el.closest('.track,.survey>div,.big');
-   el.classList.toggle('animate-value',!!row?.querySelector('.active-stop'))
- });
- const insight=stage.querySelector('.speaker-insight');
- if(pos===9&&insight){
-   const [name,detail]=[
-    ['Nhu cầu từ người dùng','Sau khi xem phim, ai sẽ chủ động tìm hiểu Claude và đề xuất dùng thử?'],
-    ['Tự kiểm chứng','Bản demo cho thấy cách làm. Tín dụng API giúp nhóm thử trên chính sản phẩm của mình.'],
-    ['Claude Partner Network','']
-   ][step];
-   insight.innerHTML='<b>'+name+'</b><span>'+detail+'</span>';
-   if(step===2)insight.innerHTML='<b>'+name+'</b><span class="partner-data"><span>03/2026 · Cam kết <strong>100 triệu USD</strong></span><span>03/06/2026 · <strong>Hơn 10.000</strong> chuyên gia có chứng chỉ</span></span>'
+function syncBeat(i,total){
+ stopMedia();currentBeat=i;syncPresenter();
+ const s=slides[pos],token=++generation;
+ if(pos===0&&i===2)showFilmContext();
+ const blind=pos===0&&i<2;
+ $('brand').textContent=blind?'UET':'Anthropic';
+ $('chapter').textContent=s.section;
+ $('deck').dataset.beat=i;
+ if(pos===0)$('openingTitle').textContent=i===2?'Chính sách xúc tiến hỗn hợp':'Bạn nhớ gì sau đoạn phim?';
+ $('speech').href='loi-thoai.html#'+(pos+1);
+ $('beat').textContent='Ý '+(i+1)+' / '+total;
+ $('prev').disabled=!pos&&!i;
+ $('next').disabled=pos===slides.length-1&&i===total-1;
+ $('progress').style.width=(pos+(i+1)/total)*100/slides.length+'%';
+ for(const el of stage.querySelectorAll('[data-reveal]'))el.style.visibility=+el.dataset.reveal<=i?'visible':'hidden';
+ for(const el of stage.querySelectorAll('[data-select]'))el.classList.toggle('selected',+el.dataset.select===i);
+ if($('focusLabel'))loopTyping($('focusLabel'),s.labels[i],token);
+ for(const p of stage.querySelectorAll('.reply')){
+  const n=+p.closest('.turn').dataset.reveal;
+  p.textContent=n<i?p.dataset.text:'';
+  if(n===i)loopTyping(p,p.dataset.text,token);
  }
- if(pos===8){
-   stage.querySelector('.toolcue span:last-child').textContent=['Bản tin và Claude Academy','Claude for Work · Webinar','Claude for Nonprofits'][step];
-   const well=stage.querySelector('.online .well');
-   if(!well.querySelector('.course'))well.insertAdjacentHTML('beforeend','<div class="course"><small>Claude Academy × GivingTuesday</small><strong>AI Fluency<br>for Nonprofits</strong><span>Khóa học miễn phí</span><b>Viết hồ sơ xin tài trợ</b><b>Đánh giá chương trình</b></div>');
-   well.classList.toggle('show-course',step===2);
-   stage.querySelector('figcaption span:last-child').textContent=step===2?'Nội dung khóa học dành cho tổ chức phi lợi nhuận.':toolsBySlide[8][4]
- }
- stopMedia();
- currentBeat=step;
- if(pos===3){
-   const poster=stage.querySelector('.film img'),link=$('filmLink');
-   poster.src='media/'+(step?'film':'keep-thinking')+'.webp';
-   poster.alt=step?'Khung hình phim Super Bowl':'Khung hình phim Keep Thinking';
-   link.href=sources[step?10:13][2];link.textContent=step?'Xem phim Super Bowl ↗':'Xem phim Keep Thinking ↗'
- }
- const token=++generation;
- const label=$('focusLabel');
- if(label)loopTyping(label,focusLabels[pos](step),token);
- stage.querySelectorAll('[data-reveal]').forEach(el=>{el.style.visibility=+el.dataset.reveal<=step?'visible':'hidden'});
- $('beat').textContent=total>1?'Ý '+(step+1)+' / '+total:'';
- if(pos!==2)return;
- stage.querySelectorAll('.reply').forEach((p,i)=>{
-   const line=terminalLines[i][1];
-   p.textContent=i<step?line:'';
-   if(i===step)loopTyping(p,line,token)
- })
+ const swap=stage.querySelector('.swap');
+ if(swap)swap.classList.toggle('second',i>0);
 }
 function advance(dir){if(!claudeModel.move(dir))go(pos+dir,dir<0)}
 function render(last=false){
- const s=slides[pos],tool=toolsBySlide[pos];let body;
- $('chapter').textContent=sections[pos];$('count').textContent=String(pos+1).padStart(2,'0')+' / '+slides.length;$('prev').disabled=pos===0;$('next').disabled=pos===slides.length-1;
- $('deck').className=({0:'rose',3:'dark',4:'rose',5:'green',7:'dark',8:'lilac',10:'green',12:'dark',14:'dark'})[pos]||'';
- $('progress').style.width=(pos+1)/slides.length*100+'%';
- $('refs').innerHTML=(s.refs.length?'Nguồn · ':'')+s.refs.map(i=>'<button data-id="'+i+'">'+sources[i][0]+'</button>').join(' · ');
- if(!pos)body='<div class="hero split"><div>'+title(s,'Anthropic · Claude')+'<small>Phân tích tình huống 2025–2026</small></div><div class="figure" data-step="0" aria-hidden="true"></div></div>';
- else if(pos===2)body='<div class="split audience"><div>'+title(s,'')+'<dl>'+panels[2].map(([k,v])=>'<dt>'+k+'</dt><dd>'+v+'</dd>').join('')+'</dl></div>'+terminal()+'</div>';
- else if(tool)body='<div class="split tool"><div>'+'<div class="toolcue">'+(pos>=5&&pos<=7?'':cue(0))+'<span>'+tool[2]+'</span></div>'+title(s,'')+evidence()+'</div>'+media(tool)+'</div>';
- else if(pos===4)body=title(s,'Lựa chọn của nhóm · Quảng cáo nổi bật nhất về lượt tải')+'<div class="chartgrid chart3d"><div class="result"><div class="compare-note"></div><div class="big" data-reveal="2">+32%'+cue(2)+'</div></div><div><div class="barlabel"><span>05–07/02</span><b>≈ 112.000 lượt</b></div><div class="track oldtrack"><div class="bar old"></div>'+cue(0)+'</div><div class="barlabel" data-reveal="1"><span>08–10/02</span><b>≈ 148.000 lượt</b></div><div class="track" data-reveal="1"><div class="bar"></div>'+cue(1)+'</div></div></div><p class="small" data-reveal="2"><b>(148.000 − 112.000) / 112.000 ≈ 32%.</b> Opus 4.6 ra mắt cùng tuần. Chưa thể tách tác động riêng của quảng cáo.</p>';
- else if(pos===12)body=title(s,'Bài học lựa chọn và phối hợp')+'<div class="survey">'+[['Đổi nhà cung cấp',11],['Nâng cấp, giữ nhà cung cấp',66],['Giữ nguyên mô hình',23]].map(([label,value],i)=>'<div data-reveal="'+i+'">'+cue(i)+'<span>'+label+'</span><i><em style="width:'+value+'%"></em></i><b>'+value+'%</b></div>').join('')+'</div><p class="small" data-reveal="2"><b>Bài học</b> · Xác định điều khiến khách do dự, rồi kết hợp ưu đãi, hướng dẫn hoặc tư vấn để giải quyết đúng vấn đề.</p>';
- else if(pos===13)body='<div class="bibliography"><div class="bibtitle">'+cue(0)+'<h1>'+s.title+'</h1></div><div class="reading-grid">'+sourceGroups.map(([topic,ids],i)=>{
-   const [id,claim,slide,context]=keyReadings[i];
-   return '<article><small>'+topic+' · '+slide+'</small><button data-source="'+id+'">'+sources[id][0]+'</button><p>'+claim+'</p><p class="source-context">'+context+'</p><button class="more-reading" data-group="'+i+'">Xem nhóm nguồn ('+ids.length+')</button></article>'
- }).join('')+'</div></div>';
- else if(pos===14)body='<div class="farewell">'+cue(0)+'<h1 lang="en">'+s.title+'</h1><p class="lead">'+s.lead+'</p><span class="cursor" aria-hidden="true">▍</span></div>';
- else if(matrices[pos])body=title(s,'')+matrix(matrices[pos]);
- else body=title(s,'')+cards(panels[pos]);
- const takeaway=takeaways[pos];
- if(takeaway)body+='<aside class="speaker-insight"><b>'+takeaway[0]+'</b><span>'+takeaway[1]+'</span></aside>';
- stage.innerHTML='<section class="scene">'+(pos>0&&pos<13?promptLine():'')+body+'</section>';window.scrollTo(0,0);claudeModel.setSlide(pos,last)
+ stopMedia();
+ const s=slides[pos],h=headings[pos];
+ $('count').textContent=String(pos+1).padStart(2,'0')+' / '+slides.length;
+ $('deck').className=s.theme;
+ $('deck').dataset.page=pos+1;
+ stage.innerHTML=`<section>${pos&&pos!==15?'<div class="prompt">claude ❯ <span id="focusLabel"></span>▍</div>':''}${h?`<div class="heading">${pos===16?spot(0):''}<h1>${h[0]}</h1></div>${h[1]?'<p class="lead">'+h[1]+'</p>':''}`:''}<div class="main">${body()}</div></section>`;
+ if($('playFilm')){ $('playFilm').onclick=film; $('exitFilm').onclick=stopMedia; }
+ claudeModel.setSlide(pos,last)
 }
-const keyReadings=[
- [1,'Anthropic giải thích vì sao hãng chọn giữ quảng cáo ngoài các cuộc trò chuyện với Claude.','Slide 4','Đọc cùng phim Super Bowl để thấy cách hãng chuyển một quyết định sản phẩm thành thông điệp quảng cáo.'],
- [2,'Ước tính lượt tải tại Mỹ trong hai kỳ ba ngày. Cơ sở tính mức tăng 32%.','Slide 5','Opus 4.6 cũng ra mắt cùng tuần. Hai kỳ quan sát chưa tách được tác động riêng của quảng cáo.'],
- [15,'Tuyên bố của CEO nêu hai giới hạn sử dụng AI mà Anthropic bảo vệ.','Slide 6','Đọc như lời giải thích lập trường của doanh nghiệp khi phân tích hoạt động PR.'],
- [5,'Điều kiện nhận tín dụng API trực tiếp và khoản bổ sung qua quỹ đầu tư.','Slide 7','Khoản bổ sung do quỹ đối tác cấp. Mức thực nhận phụ thuộc vào điều kiện của từng công ty.'],
- [27,'Hơn 10.000 chuyên gia tư vấn đã nhận chứng chỉ tính đến ngày 03/06/2026.','Slide 8, 10','Phân biệt với kế hoạch đào tạo 30.000 chuyên gia của riêng Accenture. Hai số liệu có phạm vi khác nhau.'],
- [28,'Ưu đãi tối đa 75% đi kèm khóa học miễn phí cho tổ chức phi lợi nhuận đủ điều kiện.','Slide 9','Khóa học do Anthropic và GivingTuesday xây dựng, có ví dụ về viết hồ sơ xin tài trợ.']
-];
-const takeaways={
- 1:['Câu hỏi xuyên suốt','Sau mỗi lần tiếp xúc, khách hàng có lý do gì để đi tiếp?'],
- 2:['Tiêu chí mua','Người dùng đánh giá kết quả của một tác vụ. Người mua cho cả tổ chức còn xét quyền truy cập và chi phí mở rộng.'],
- 3:['Đo độ ghi nhớ','Người xem có nhớ Claude đã cam kết điều gì trong phim không?'],
- 5:['Góc nhìn PR','Cam kết an toàn thuyết phục hơn khi công chúng có thể đọc chính sách và đối chiếu với quyết định của lãnh đạo.'],
- 6:['Đo sau ưu đãi','Bao nhiêu startup tiếp tục dùng API trả phí khi đã dùng hết tín dụng?'],
- 7:['Tín hiệu mua','Hai bên đã thống nhất được quy trình thử nghiệm và tiêu chí để mở rộng chưa?'],
- 8:['Đo hành vi','Bao nhiêu người tự hoàn thành công việc sau khi học? Trong số đó, bao nhiêu người quay lại dùng Claude?'],
- 9:['Kéo','Nhu cầu từ người dùng'],
- 10:['Câu hỏi thảo luận','Nếu lượt tải tăng nhưng ít người quay lại, nhóm nên mua thêm quảng cáo hay cải thiện bài hướng dẫn đầu tiên?'],
- 11:['Hiệu quả tài chính','So sánh lợi nhuận tăng thêm với chi phí xúc tiến. Mỗi hợp đồng chỉ được tính một lần.']
-};
-const sourceGroups=[
- ['Định vị và đo lường',[0,1,20,29]],['Quảng cáo và lượt tải',[13,21,22,10,2,3,23]],
- ['PR và quản trị',[4,14,15,25]],['Ưu đãi và tài trợ',[5,16,17,24]],
- ['Bán hàng và đối tác',[6,9,11,18,26,27]],['Kênh số và trải nghiệm',[7,8,12,19,28]]
-];
 function go(i,last=false){if(i<0||i>=slides.length)return;pos=i;history.replaceState(null,'','#'+(i+1));render(last)}
-function show(title,html){$('body').innerHTML='<h2>'+title+'</h2>'+html;if(!panel.open)panel.showModal()}
-function showSource(i){const [name,desc,url]=sources[i];show(name,'<p>'+desc+'</p>'+(url?'<a href="'+url+'" target="_blank" rel="noopener">Xem tài liệu gốc</a>':''))};
-$('refs').onclick=e=>{const b=e.target.closest('[data-id]');if(b)showSource(+b.dataset.id)};
-stage.onclick=e=>{const group=e.target.closest('[data-group]');
- if(group){const [label,ids]=sourceGroups[+group.dataset.group];show(label,ids.map(i=>{const [name,desc,url]=sources[i];return '<p><b>'+name+'</b><br>'+desc+(url?' <a href="'+url+'" target="_blank" rel="noopener">Xem tài liệu gốc ↗</a>':'')+'</p>'}).join(''));return}
- const b=e.target.closest('[data-source]');if(b){showSource(+b.dataset.source);return}
- if(e.target.closest('a,button,video'))return;
- const target=e.target.closest('.matrix tbody tr,.card,.turn,.barlabel,.big,figure .well,.metrics>div,.ratio b,.survey>div,.track');
- if(!target)return;
- let anchor=target.querySelector('[data-step]');
- if(target.classList.contains('barlabel'))anchor=target.nextElementSibling?.querySelector('[data-step]');
- if(target.classList.contains('well'))anchor=target.closest('figure').querySelector('[data-step]');
- if(anchor)claudeModel.select(Number(anchor.dataset.step))
+function show(title,html){$('body').innerHTML='<h2>'+title+'</h2>'+html;if(!panel.open)panel.showModal();panel.scrollTop=0}
+function source(id){
+ const [name,desc,links]=sources[id];
+ return '<article><b>'+name+'</b><p>'+desc+'</p>'+links.map((url,i)=>`<a href="${url}" target="_blank" rel="noopener">Xem tài liệu ${i+1} ↗</a> `).join('')+'</article>'
+}
+stage.onclick=e=>{
+ const b=e.target.closest('button')?.dataset;
+ if(b?.group){const [name,ids]=groups[b.group];return show(name,ids.split(' ').map(source).join(''))}
+ if(b?.photo)return show('Tư liệu gốc','<img class="original" src="media/'+b.photo+'" alt="Hình tư liệu gốc">');
+
+ if(e.target.closest('a,button,video,iframe'))return;
+ const target=e.target.closest('.row,.turn,[data-select],.result');
+ if(target)claudeModel.select(Number(target.dataset.select??target.querySelector('[data-step]').dataset.step));
 };
+// Chỉ gửi số trang và vị trí hiện tại, không nạp lời thoại vào cửa sổ trình chiếu.
+let presenter;
+const localPresentation=location.protocol==='file:'||['localhost','127.0.0.1'].includes(location.hostname);
+function syncPresenter(){
+ if(presenter&&!presenter.closed)presenter.postMessage({type:'slide',slide:pos+1,beat:currentBeat},location.protocol==='file:'?'*':location.origin)
+}
+function openPresenter(){
+ if(!localPresentation){$('speech').click();return}
+ if(presenter&&!presenter.closed){syncPresenter();return}
+ const path=location.protocol==='file:'?'../content/loi-thoai.html':'loi-thoai.html';
+ presenter=window.open(path+'#'+(pos+1)+'.'+currentBeat,'_blank','popup,width=780,height=850');
+}
+window.addEventListener('message',e=>{
+ if(!presenter||e.source!==presenter||e.origin!==location.origin)return;
+ if(e.data?.type==='advance'&&[1,-1].includes(e.data.direction)&&!panel.open)advance(e.data.direction)
+});
 $('prev').onclick=()=>advance(-1);$('next').onclick=()=>advance(1);
 $('count').onclick=()=>show('Mục lục',slides.map((s,i)=>'<button class="jump" data-go="'+i+'">'+String(i+1).padStart(2,'0')+' · '+s.title+'</button>').join(''));
 $('body').onclick=e=>{const b=e.target.closest('[data-go]');if(b){panel.close();go(+b.dataset.go)}};
-$('notes').onclick=()=>show('Lời thoại · '+(pos+1),slides[pos].beats.map((line,i)=>'<div class="note-beat '+(i===currentBeat?'now':'')+'"><small>'+(i===0?'Khi mở slide':'Bấm → · Ý '+(i+1))+'</small><p>'+line+'</p></div>').join('')+'<a target="_blank" href="loi-thoai.html">Đọc hoặc in toàn bộ kịch bản</a>');
 $('close').onclick=()=>panel.close();$('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{show('Toàn màn hình','<p>Chọn chế độ toàn màn hình trong trình đơn của trình duyệt.</p>')}};
-document.onkeydown=e=>{if(panel.open||e.altKey||e.metaKey||e.ctrlKey)return;const key=e.key.toLowerCase();if(['arrowright','pagedown'].includes(key)||(key===' '&&!e.target.closest('button,a'))){e.preventDefault();if(!e.repeat)advance(1)}else if(['arrowleft','pageup'].includes(key)){e.preventDefault();if(!e.repeat)advance(-1)}else if(key==='r')claudeModel.reset();else if(key==='f')$('full').click();else if(key==='n')$('notes').click()};
+document.onkeydown=e=>{if(panel.open||e.target.closest?.("input,textarea,select,[contenteditable]")||e.altKey||e.metaKey||e.ctrlKey)return;const key=e.key.toLowerCase();
+ if(stage.querySelector('#movie iframe')){
+  if(key==='escape'){stopMedia();return}
+  if(key===' '){e.preventDefault();const w=$('movie').querySelector('iframe').contentWindow;w.postMessage({method:'getPaused'},'https://player.vimeo.com');return}
+ }
+ if(['arrowright','pagedown'].includes(key)||(key===' '&&!e.target.closest('button,a'))){e.preventDefault();if(!e.repeat)advance(1)}else if(['arrowleft','pageup'].includes(key)){e.preventDefault();if(!e.repeat)advance(-1)}else if(key==='r')claudeModel.reset();else if(key==='f')$('full').click();else if(key==='n'&&!e.repeat)openPresenter()};
 let touch;stage.ontouchstart=e=>{touch=e.touches.length===1?e.touches[0]:null};stage.ontouchend=e=>{if(!touch)return;const dx=e.changedTouches[0].clientX-touch.clientX,dy=e.changedTouches[0].clientY-touch.clientY;if(Math.abs(dx)>65&&Math.abs(dx)>Math.abs(dy)*1.6)advance(dx<0?1:-1);touch=null};
 window.onhashchange=()=>{pos=hashIndex();render()};render();

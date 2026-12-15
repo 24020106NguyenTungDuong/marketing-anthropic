@@ -1,0 +1,43 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lời thoại riêng · UET</title>
+<style>
+body{background:#faf7ef;color:#25251f;font:19px/1.5 system-ui;margin:auto;max-width:820px;padding:0 4vw 6vh}
+section{border-top:1px solid #c8c0af;margin:2em 0;padding:1em 0}h1,h2{line-height:1.24}a,h3,small{color:#99472f}p{white-space:pre-line;margin:.5em 0 1em}aside,details{font-size:.88em;color:#58564c}summary{cursor:pointer}h3{margin-bottom:0;font-size:.9em}button{font:inherit;cursor:pointer;padding:.4em .8em;background:#252923;color:white;border:0;border-radius:5px}article{break-inside:avoid}
+#lock{margin-top:20vh}header{position:sticky;top:0;background:#faf7ef;padding:12px 0;display:flex;gap:10px;align-items:center;border-bottom:1px solid #c8c0af;font-size:16px}header b{margin-right:auto}
+body.live main> :not(section.active),body.live section:not(.active),body.live section>a{display:none}
+.live section{border:none;margin:0}article.current{border-left:4px solid #a54832;padding:1px 1em;background:#f4e6da;scroll-margin:5em}
+@media print{body{font-size:12pt;padding:0;background:white}section{break-before:page;margin:0}button,nav,header,#lock{display:none}main:not([hidden])>*:not(button,nav){display:block!important}a{text-decoration:none}article.current{border:none;background:none;padding:0}details>div{display:block}}
+</style>
+<div id="lock"><h1>Cửa sổ của người trình bày</h1><p>Hãy chuyển cửa sổ này sang màn hình riêng trước khi mở lời thoại. Nếu máy chiếu đang phản chiếu toàn màn hình, cả lớp cũng sẽ thấy nội dung.</p><button id="openNotes">Hiện lời thoại</button></div>
+<div id="private" hidden><header><b id="status">Kịch bản</b><button id="mode">Toàn bộ</button><button onclick="window.print()">In</button><button id="hideNotes">Ẩn</button></header><main>%%SCRIPT%%</main></div>
+<script>
+const byId=id=>document.getElementById(id);
+let [slide,beat]=location.hash.slice(1).split('.').map(Number);
+slide=slide||1;beat=beat||0;
+const live=()=>document.body.classList.contains('live');
+document.body.classList.toggle('live',!!window.opener);
+function follow(){
+ if(byId('private').hidden)return;
+ const section=byId(String(slide));
+ if(!section)return;
+ document.querySelector('.active')?.classList.remove('active');
+ document.querySelector('.current')?.classList.remove('current');
+ section.classList.add('active');
+ const note=section.querySelectorAll('article')[beat];
+ byId('status').textContent=live()?'Trang '+slide+' · Ý '+(beat+1):'Kịch bản';
+ byId('mode').textContent=live()?'Toàn bộ':'Theo trang';
+ if(live()&&note){note.classList.add('current');if(!beat)window.scrollTo(0,0);else note.scrollIntoView({block:'start'})}
+}
+byId('openNotes').onclick=()=>{byId('private').hidden=false;byId('lock').hidden=true;follow();if(!live())byId(String(slide))?.scrollIntoView()};
+byId('hideNotes').onclick=()=>{byId('private').hidden=true;byId('lock').hidden=false};
+byId('mode').onclick=()=>{document.body.classList.toggle('live');follow();if(!live())byId(String(slide))?.scrollIntoView()};
+window.addEventListener('message',e=>{
+ if(!window.opener||e.source!==window.opener||e.origin!==location.origin||e.data?.type!=='slide')return;
+ slide=e.data.slide;beat=e.data.beat;follow()
+});
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape')byId('hideNotes').click();
+ if(live()&&!byId('private').hidden&&['ArrowLeft','ArrowRight'].includes(e.key)&&window.opener){
+  e.preventDefault();window.opener.postMessage({type:'advance',direction:e.key==='ArrowRight'?1:-1},location.protocol==='file:'?'*':location.origin)
+ }
+});
+</script></html>

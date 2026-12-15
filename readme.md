@@ -1,29 +1,33 @@
-# Run the Claude marketing presentation locally
+# Chính sách xúc tiến hỗn hợp của Anthropic đối với Claude
 
-You need [Python 3.8 or later](https://www.python.org/downloads/) and a web browser. No build or dependency installation is required.
+Bài trình bày gồm 16 trang chính trong 23 phút và hai trang phụ lục. Dành thêm 2 phút để trả lời câu hỏi.
 
-## Start the server
+## Mở bài trình chiếu
 
-Open a terminal in the project root (the folder containing `dist/` and `package.json`). Run the command for your operating system.
-
-**macOS or Linux**
+Trong thư mục dự án, chạy lệnh sau với Python 3.8 trở lên.
 
 ```sh
-python3 -m http.server --bind 127.0.0.1 --directory dist 8000
+python3 serve.py
 ```
 
-**Windows PowerShell**
+Trên Windows có thể thay `python3` bằng `py`. Nếu đã có npm, có thể chạy `npm start`.
 
-```powershell
-py -3 -m http.server --bind 127.0.0.1 --directory dist 8000
-```
+Mở [bài trình chiếu](http://127.0.0.1:8000/) và [kịch bản để đọc hoặc in](http://127.0.0.1:8000/loi-thoai.html). Nhấn Ctrl+C trong cửa sổ dòng lệnh để dừng máy chủ.
 
-If both `npm` and `python3` are available, you can also run `npm start` or `npm run dev` to start the same server.
+## Điều khiển
 
-## Open the presentation
+- Dùng ← và → để lùi hoặc tiến từng ý. Nhấn R để về đầu trang hiện tại.
+- Nhấn N trên máy trình bày để mở cửa sổ riêng. Dùng chế độ mở rộng màn hình, chuyển cửa sổ này sang màn hình cá nhân rồi mới nhấn “Hiện lời thoại”. Nhấn Esc để ẩn. Dùng F ở cửa sổ trình chiếu để bật hoặc tắt toàn màn hình.
+- Bấm số trang để mở mục lục. Mở trang 17 để tra cứu tài liệu tham khảo.
+- Ở trang 1, bấm → sau lời chào để phát phim trong khung trình chiếu với âm lượng trình phát 100%. Nếu trình duyệt chặn tự phát, bấm “Phát có tiếng”. Phụ đề thoại tiếng Việt chạy theo phim. Phim cần Internet. Nhấn Esc hoặc dấu × để về trang chiếu. Bản dịch đầy đủ có trong mục Lời thoại, trang 1.
+- Ở cuối trang 16, bấm Claude để trở về đầu hoặc nhấn → để xem nguồn và phép tính. Câu hỏi dự phòng chỉ có ở phần riêng, trang 18.
 
-Keep the terminal open and visit the [slides](http://127.0.0.1:8000/) or [speaker notes](http://127.0.0.1:8000/loi-thoai.html) in your browser. Embedded YouTube videos require an internet connection.
+## Chia sẻ với lớp
 
-If port `8000` is busy, replace it with `8080` in both the Python command and the browser URL.
+Bản công khai có nút **Lời thoại** và phím N để mở phần nói theo từng trang. Tệp `dist/loi-thoai.html` chỉ chứa lời nói và phụ đề phim. Chỉ chia sẻ thư mục `dist`. Thư mục `content` chứa kịch bản và ghi chú của nhóm. Máy chủ `serve.py` chỉ chạy trên máy cá nhân và cung cấp thêm kịch bản qua đường dẫn cục bộ. Cửa sổ riêng giúp tránh chiếu nhầm, không phải mật khẩu.
 
-Press **Ctrl+C** in the terminal to stop the server.
+## Cập nhật
+
+Chỉnh lời thoại trong `content/01-bai-trinh-bay.md`, tư liệu trong `content/02-tu-lieu.md`, số liệu trong `content/03-du-lieu.csv`, phụ đề trong `content/05-loi-phim.json`. Chạy `python3 content/build.py` với Python 3.10 trở lên để tạo lại `dist/content.js`, `dist/loi-thoai.html` và `content/loi-thoai.html`. Khi thay đổi số đoạn, cập nhật số đoạn cho từng ý trong `specs` và kiểm tra điểm dừng tương ứng trong `dist/deck.js`.
+
+Các trang web, ảnh chụp và phim gốc giữ ngôn ngữ của đơn vị phát hành. Lời dẫn, phần diễn giải, biểu đồ và thảo luận dùng tiếng Việt.

@@ -1,0 +1,7 @@
+graph,slide,label,value,unit,start_date,end_date,source
+G1,5,Google Gemini,33,percent_aided_ad_awareness,2026-02-09,2026-02-09,A4
+G1,5,OpenAI ChatGPT,29,percent_aided_ad_awareness,2026-02-09,2026-02-09,A4
+G1,5,Microsoft Copilot,25,percent_aided_ad_awareness,2026-02-09,2026-02-09,A4
+G1,5,Anthropic Claude,11,percent_aided_ad_awareness,2026-02-09,2026-02-09,A4
+G2,6,Thứ Năm đến thứ Bảy,112000,estimated_US_iOS_Android_downloads,2026-02-05,2026-02-07,A5
+G2,6,Chủ nhật đến thứ Ba,148000,estimated_US_iOS_Android_downloads,2026-02-08,2026-02-10,A5
