@@ -7,7 +7,7 @@ root = Path(__file__).resolve().parent
 dist = root.parent / 'dist'
 script = (root/'01-bai-trinh-bay.md').read_text().split('\n## ')[1:22]
 guide = (root/'02-tu-lieu.md').read_text()
-names = ['Tuần 14','Năm quyết định','Mother London','TechCrunch','Cam kết của Claude','Ipsos','Appfigures','Opus 4.6','Điều khoản','Tư vấn','Accenture','Hội thảo','Bản tin','Tuyển dụng','Hồ sơ doanh nghiệp','Money Forward','Cannes Lions','Quản trị Anthropic','Trợ giúp OpenAI']
+names = ['Tuần 14','Năm quyết định','Mother London','TechCrunch','Cam kết của Claude','Ipsos','Appfigures','Opus 4.6','Điều khoản','Tư vấn','Accenture','Hội thảo','Bản tin','Tuyển dụng','Hồ sơ doanh nghiệp','Money Forward','Cannes Lions','Quản trị Anthropic','Trợ giúp OpenAI','Hội thảo trực tuyến','Claude Academy','Chương trình sinh viên']
 sources = {}
 for name, (key, desc) in zip(names,re.findall(r'^- \*\*([AT]\d+)\*\*\. (.+)',guide,re.M),strict=True):
     links = re.findall(r'\]\((https[^)]+)\)',desc)
@@ -27,9 +27,9 @@ specs=[
 ('Đo lường quảng cáo','rose','A5 A6 A2','1 3 2','Ba ngày đầu|Ba ngày kế tiếp|Vì sao lượt tải tăng?'),
 ('Quan hệ công chúng','green','T1 A3 A2 A16 A17','1 1 2','Cam kết|Quan hệ với công chúng|Rủi ro hiểu lầm'),
 ('Kích thích tiêu thụ','','T1 A7','1 1 1 1','Nguồn ưu đãi|Đăng ký là gì|Giới hạn|Đánh giá'),
-('Bán hàng cá nhân','dark','T1 A8 A12','2 1 1 1 2','Tình huống giả định|Trường hỏi|Nhân viên hỏi lại|Trường giải thích|Đề xuất riêng'),
+('Bán hàng cá nhân','dark','T1 A8 A12','1 1 1 1','Tự mua|Đội bán hàng|Trường mua 600 tài khoản|Ba dấu hiệu'),
 ('Ảnh hưởng của người dùng','', 'A13 A14 V2','1 1 1 1','Người giới thiệu|Dùng thử|Triển khai|Truyền miệng'),
-('Trực tiếp và trực tuyến','lilac','T1 A10 A11','1 1 2','Đăng ký hội thảo|Nhận bản tin|Hai cách phân loại'),
+('Trực tiếp và trực tuyến','lilac','T1 A10 A11 A18 A19 A20','1 1 1 1','Đăng ký hội thảo|Nhận bản tin|Học trực tuyến|Đại sứ sinh viên'),
 ('Marketing trực tiếp','', 'T1 A10','2 1 1 2','Chọn tiêu đề|Mục tiêu|Thử nghiệm|Đánh giá'),
 ('Công cụ thành công nhất','dark','A2 A4 A5 A6 A15','1 1 1 1','Tiêu chí|Thị trường|Ngành công nhận|Giới hạn'),
 ('Vai trò và mục tiêu','lilac','T1','1 1 1 1','Đầu hành trình|Giữa hành trình|Cuối hành trình|Kéo và đẩy'),
@@ -83,7 +83,10 @@ public_sources={
     'A12':'Mô tả công việc của nhân viên phụ trách khách hàng doanh nghiệp tại Tokyo.',
     'A13':'Bản cáo bạch của Anthropic ngày 11/11/2026 mô tả vai trò của người dùng trong tổ chức.',
     'A14':'Nghiên cứu tình huống Money Forward do Anthropic công bố.',
-    'A15':'MediaPost, 26/06/2026. Hai quảng cáo Super Bowl của Claude giành Film Grand Prix tại Cannes Lions 2026.',
+    'A15':'Cannes Lions, MediaPost và Adweek, 26/06/2026. Giải Film Grand Prix trao cho hai phim trong chiến dịch của Claude.',
+    'A18':'Trang webinar của Claude: buổi trực tuyến, bản ghi và mục bản tin cho lập trình viên.',
+    'A19':'Claude Academy: khóa học miễn phí về Claude và AI do Anthropic cung cấp.',
+    'A20':'Chương trình sinh viên của Claude: câu lạc bộ, đại sứ và khoản hỗ trợ 3.600 USD.',
     'A17':'Trang trợ giúp của OpenAI mô tả vị trí, nhãn và phạm vi hiển thị quảng cáo trong ChatGPT.',
     'A16':'Anthropic công bố cấu trúc công ty lợi ích công cộng, quỹ Long-Term Benefit Trust và chính sách mở rộng có trách nhiệm.',
     'V1':'Phim quảng cáo của Anthropic tại Super Bowl 2026. Lời thoại được dịch sang tiếng Việt.',

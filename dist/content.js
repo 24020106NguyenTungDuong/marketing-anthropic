@@ -124,7 +124,7 @@ const slides = [
     ]
   },
   {
-    "title": "Ai đổi quyền truy cập khi giảng viên chuyển khoa?",
+    "title": "Khi nào Anthropic cần một nhân viên bán hàng?",
     "section": "Bán hàng cá nhân",
     "theme": "dark",
     "refs": [
@@ -133,11 +133,10 @@ const slides = [
       "A12"
     ],
     "labels": [
-      "Tình huống giả định",
-      "Trường hỏi",
-      "Nhân viên hỏi lại",
-      "Trường giải thích",
-      "Đề xuất riêng"
+      "Tự mua",
+      "Đội bán hàng",
+      "Trường mua 600 tài khoản",
+      "Ba dấu hiệu"
     ]
   },
   {
@@ -163,12 +162,16 @@ const slides = [
     "refs": [
       "T1",
       "A10",
-      "A11"
+      "A11",
+      "A18",
+      "A19",
+      "A20"
     ],
     "labels": [
       "Đăng ký hội thảo",
       "Nhận bản tin",
-      "Hai cách phân loại"
+      "Học trực tuyến",
+      "Đại sứ sinh viên"
     ]
   },
   {
@@ -474,10 +477,12 @@ const sources = {
   ],
   "A15": [
     "Cannes Lions",
-    "MediaPost, 26/06/2026. Hai quảng cáo Super Bowl của Claude giành Film Grand Prix tại Cannes Lions 2026.",
+    "Cannes Lions, MediaPost và Adweek, 26/06/2026. Giải Film Grand Prix trao cho hai phim trong chiến dịch của Claude.",
     [
       "https://www.mediapost.com/publications/article/416145/day-5-cannes-lions-awards-two-claude-sb-ads-win-f.html",
-      "https://creative.salon/articles/features/cannes-lions-2026-winners-friday-26-june"
+      "https://creative.salon/articles/features/cannes-lions-2026-winners-friday-26-june",
+      "https://www.canneslions.com/news/final-winners-announced-for-2026",
+      "https://www.adweek.com/?p=1950749"
     ]
   ],
   "A16": [
@@ -493,6 +498,27 @@ const sources = {
     "Trang trợ giúp của OpenAI mô tả vị trí, nhãn và phạm vi hiển thị quảng cáo trong ChatGPT.",
     [
       "https://help.openai.com/vi-vn/articles/20001047-ads-and-privacy-controls-in-chatgpt"
+    ]
+  ],
+  "A18": [
+    "Hội thảo trực tuyến",
+    "Trang webinar của Claude: buổi trực tuyến, bản ghi và mục bản tin cho lập trình viên.",
+    [
+      "https://claude.com/resources/webinars"
+    ]
+  ],
+  "A19": [
+    "Claude Academy",
+    "Claude Academy: khóa học miễn phí về Claude và AI do Anthropic cung cấp.",
+    [
+      "https://academy.claude.com/"
+    ]
+  ],
+  "A20": [
+    "Chương trình sinh viên",
+    "Chương trình sinh viên của Claude: câu lạc bộ, đại sứ và khoản hỗ trợ 3.600 USD.",
+    [
+      "https://claude.com/programs/campus"
     ]
   ],
   "V1": [

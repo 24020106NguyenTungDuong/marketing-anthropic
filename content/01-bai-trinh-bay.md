@@ -48,7 +48,7 @@ Em là người dùng, cũng là người giới thiệu. Nhưng em đâu phải
 
 **Tư liệu** T1, A7–A10. Không hàm ý UET đã mua hoặc được duyệt ưu đãi.
 
-## 03 · Cùng là giới thiệu Claude, mỗi công cụ làm gì? · 1:20
+## 03 · Cùng là giới thiệu Claude, mỗi công cụ làm gì? · 1:30
 
 **Trên màn hình**
 
@@ -68,11 +68,11 @@ Cũng là giới thiệu Claude, nhưng mỗi công cụ lo một việc riêng.
 
 Chương 9 gọi việc phối hợp những công cụ này là xúc tiến hỗn hợp. Doanh nghiệp vừa muốn thuyết phục khách hàng mua và sử dụng sản phẩm, vừa cần giữ quan hệ lâu dài với công chúng. Một yêu cầu của truyền thông marketing tích hợp, hay IMC, là khách hàng vẫn hiểu cùng một lời hứa dù đọc ở đâu hay nghe từ ai.
 
-Mình bắt đầu với quảng cáo, qua đoạn phim vừa rồi nhé.
+Cuối buổi, nhóm em sẽ chọn ra công cụ thành công nhất, công cụ chủ đạo, cách đo hiệu quả và bài học. Giờ mình bắt đầu với quảng cáo, qua đoạn phim vừa rồi nhé.
 
 **Tư liệu** T1 mục 1.1–1.2 và 2. Trang 11 phân biệt trực tiếp và trực tuyến. Các vai trò nêu trên gắn với ví dụ Claude.
 
-## 04 · Vì sao Anthropic chọn Super Bowl? · 1:30
+## 04 · Vì sao Anthropic chọn Super Bowl? · 1:35
 
 **Trên màn hình**
 
@@ -88,7 +88,7 @@ Năm quyết định quảng cáo (5M)
 
 Vì sao Anthropic lại chọn Super Bowl? Khi mua thời lượng quảng cáo trong dịp này, hãng có thể đưa cùng một thông điệp đến đông đảo khán giả Mỹ cùng lúc. Đó là đặc trưng của quảng cáo. Theo nhóm em, mục tiêu ở đây là để người xem nhớ một điểm khác biệt của Claude khi chọn trợ lý AI.
 
-Nếu có một khoản tiền cố định, các bạn sẽ chọn cho thật nhiều người xem một lần, hay cho một nhóm nhỏ hơn xem nhiều lần? Đó là bài toán về độ phủ và tần suất. Khi quyết định ngân sách, doanh nghiệp còn phải xét giai đoạn phát triển của sản phẩm, thị phần, mức độ cạnh tranh và khả năng khách hàng chuyển sang sản phẩm khác. Nhóm em chưa có số tiền thực tế Anthropic đã chi.
+Nếu có một khoản tiền cố định, các bạn sẽ chọn cho thật nhiều người xem một lần, hay cho một nhóm nhỏ hơn xem nhiều lần? Đó là bài toán về độ phủ và tần suất. Khi quyết định ngân sách, doanh nghiệp còn phải xét giai đoạn phát triển của sản phẩm, thị phần, mức độ cạnh tranh và khả năng khách hàng chuyển sang sản phẩm khác. Nhóm em chưa có số tiền thực tế Anthropic đã chi. Theo suy đoán của nhóm, với phim này hãng ưu tiên độ phủ, vì Super Bowl đưa cùng một thông điệp đến đông người một lúc.
 
 Thông điệp của phim nằm ở khoảnh khắc người tư vấn bỗng quay sang bán hàng. Đến đây, mình bắt đầu tự hỏi lời khuyên ấy có thực sự vì mình không. Super Bowl giúp hãng tiếp cận đông khán giả Mỹ cùng lúc, còn YouTube cho phép xem lại và chia sẻ.
 
@@ -96,7 +96,7 @@ Thông điệp của phim nằm ở khoảnh khắc người tư vấn bỗng qu
 
 **Tư liệu** T1 mục 2.1, T2, A1–A3. Mục tiêu và bài toán ngân sách là phân tích của nhóm.
 
-## 05 · Hôm sau Super Bowl, bao nhiêu người nhớ quảng cáo của từng hãng? · 1:15
+## 05 · Hôm sau Super Bowl, bao nhiêu người nhớ quảng cáo của từng hãng? · 1:20
 
 **Trên màn hình**
 
@@ -198,34 +198,30 @@ Nếu mục tiêu là khuyến khích đăng ký sớm, nhóm em đề xuất đ
 
 **Tư liệu** T1 mục 2.3, A7. Dùng như ví dụ lịch sử, không mời lớp đăng ký. Giá thường 20 USD lấy từ trang chương trình, còn 0 USD và các điều kiện lấy từ điều khoản.
 
-## 09 · Ai đổi quyền truy cập khi giảng viên chuyển khoa? · 1:35
+## 09 · Khi nào Anthropic cần một nhân viên bán hàng? · 1:40
 
 **Trên màn hình**
 
-Tình huống giả định. Một trường cân nhắc mua 600 tài khoản và muốn thử ở một khoa trước.
+Trang Liên hệ bán hàng của Claude chia hai đường
 
-**Bán hàng cá nhân**  
-Nhân viên hỏi về cách trường quản lý tài khoản rồi điều chỉnh đề xuất theo câu trả lời.
+- **Tự mua** — Gói Enterprise bằng thẻ, hoặc chat với Claude để nhận báo giá. Vài phút, không cần chờ nhân viên.
+- **Đội bán hàng** — Chỉ cho thương vụ phức tạp, như triển khai từ 500 ghế và hợp đồng BAA.
+- **Trường muốn mua 600 tài khoản** — Tình huống giả định. Cần người hỏi lại và điều chỉnh đề xuất.
+- **Ba dấu hiệu của bán hàng cá nhân** — Hỏi đáp hai chiều. Điều chỉnh theo từng khách. Giữ quan hệ sau bán.
 
 **Lời nói**
 
-Giả sử trường gửi yêu cầu tư vấn. Lúc này mới chỉ có một người để lại thông tin. Bán hàng cá nhân thể hiện ở cuộc trao đổi tiếp theo. Chẳng hạn, trong mô tả công việc tại Nhật Bản, Anthropic yêu cầu nhân viên tìm hiểu nhu cầu và phối hợp với đội kỹ thuật để đưa ra giải pháp riêng cho từng khách hàng.
+Muốn dùng Claude cho cả tổ chức thì mua ở đâu? Trang Liên hệ bán hàng của Claude có hai đường. Một là tự mua gói Enterprise bằng thẻ, xong trong vài phút. Hai là chat với Claude để hỏi và nhận báo giá.
 
-*[Hai thành viên đọc hai vai. Nếu chỉ có một người trình bày, ngắt một nhịp khi đổi vai.]*
+Đội bán hàng chỉ lo những thương vụ phức tạp, ví dụ như triển khai từ 500 ghế trở lên hay hợp đồng BAA. Nghĩa là với khách lớn, Anthropic chủ động dành người thật để trao đổi.
 
-**Đại diện trường** “Nếu một giảng viên chuyển khoa thì bên nào đổi quyền truy cập cho thầy ấy?”
+Giờ nhìn lại trường trong tình huống của mình, muốn mua 600 tài khoản, đúng loại thương vụ đó. Giả sử đại diện trường hỏi: nếu giảng viên chuyển khoa thì bên nào đổi quyền truy cập? Nhân viên không đọc bảng giá mà hỏi lại: trường cấp tài khoản tập trung hay từng khoa tự cấp? Từ câu trả lời, họ đề nghị cả hai bên thử chuyển một tài khoản mẫu trước khi báo giá. Phần hội thoại này do nhóm viết.
 
-**Nhân viên** “Hiện trường mình cấp tài khoản tập trung hay từng khoa tự cấp ạ?”
+Đó là ba dấu hiệu của bán hàng cá nhân: hai bên hỏi đáp trực tiếp, đề xuất điều chỉnh theo từng khách, và có hẹn kiểm tra lại sau triển khai. Đổi lại, mỗi cuộc gặp tốn thời gian và phụ thuộc vào kỹ năng người tư vấn. Anthropic cũng tuyển nhân viên khách hàng doanh nghiệp, như vị trí ở Tokyo, để tìm hiểu nhu cầu và phối hợp với đội kỹ thuật.
 
-**Đại diện trường** “Phòng công nghệ cấp tài khoản, còn từng khoa quyết định ai được vào nhóm nào.”
+**Tư liệu** T1 mục 2.4, A8, A12. Hai đường mua và mốc 500 ghế lấy từ trang Liên hệ bán hàng. Chữ “như” nghĩa là ví dụ, không phải ngưỡng cứng. Hội thoại về chuyển khoa do nhóm viết. Tin tuyển dụng cho biết nhiệm vụ, không xác nhận cuộc gặp cụ thể.
 
-**Nhân viên** “Vậy mình mời cả hai bên cùng thử chuyển một tài khoản mẫu nhé. Sau buổi đó, em sẽ gửi báo giá và hẹn ngày kiểm tra lại sau khi triển khai.”
-
-Chỉ cần hỏi thêm một câu, người bán đã biết buổi thử phải có những ai. Đây là giao tiếp hai chiều. Nhân viên vừa điều chỉnh đề xuất cho phù hợp, vừa có dịp chăm sóc khách hàng sau bán. Đổi lại, mỗi cuộc gặp đều tốn thời gian và phụ thuộc vào kỹ năng của người tư vấn.
-
-**Tư liệu** T1 mục 2.4, A8, A12. Hội thoại do nhóm viết. Mô tả công việc cho biết nhiệm vụ, không xác nhận cuộc gặp cụ thể.
-
-## 10 · Điều gì khiến hơn 200 kỹ sư xin dùng Claude Code? · 1:10
+## 10 · Điều gì khiến hơn 200 kỹ sư xin dùng Claude Code? · 1:15
 
 **Trên màn hình**
 
@@ -233,17 +229,17 @@ Theo nghiên cứu tình huống Money Forward của Anthropic
 
 - Một nhóm nhỏ chia sẻ cách dùng Claude Code để rà soát mã.
 - Hơn 200 kỹ sư ngoài nhóm thử xin quyền truy cập.
-- Tháng 7 công ty triển khai rộng. Tháng 8 mới có buổi tập huấn cùng Anthropic.
+- Tháng 7 công ty triển khai rộng. Tháng 8 mới có buổi tập huấn cùng Anthropic. Đây là truyền miệng nội bộ, chưa phải chào bán.
 
 **Lời nói**
 
-Ở tình huống vừa rồi, nhân viên bán hàng đang thuyết phục nhà trường. Nhưng ai là người đầu tiên rủ nhóm đồ án dùng Claude? Lại chính là bạn vừa sửa được lỗi.
+Ở tình huống vừa rồi, nhân viên bán hàng đang trao đổi với nhà trường. Nhưng ai là người đầu tiên rủ nhóm đồ án dùng Claude? Lại chính là bạn vừa sửa được lỗi.
 
 Ở công ty Money Forward, một nhóm kỹ sư thử dùng Claude Code để rà soát mã rồi chia sẻ kết quả trên kênh nội bộ. Sau đó, hơn 200 kỹ sư ngoài nhóm thử đã xin quyền truy cập.
 
-Ở đây mình đang đếm người xin dùng. Một công ty có thể mua cho hàng trăm người chỉ với một hợp đồng. Và các bạn để ý thứ tự nhé. Tháng 7 công ty đã triển khai rộng, đến tháng 8 mới có buổi tập huấn cùng Anthropic.
+Ở đây mình đếm người xin dùng, chưa đếm hợp đồng. Và các bạn để ý thứ tự nhé. Tháng 7 công ty đã triển khai rộng, đến tháng 8 mới có buổi tập huấn cùng Anthropic.
 
-Vậy là trước cả buổi tập huấn, đồng nghiệp đã có thể thuyết phục nhau dùng thử. Nếu những người quan tâm muốn tìm hiểu thêm, Anthropic có thể giữ liên lạc với họ bằng cách nào?
+Vậy là trước cả buổi tập huấn, đồng nghiệp đã có thể thuyết phục nhau dùng thử. Người của Anthropic chỉ xuất hiện ở bước sau. Theo cách hiểu của nhóm, đó là hỗ trợ triển khai, vì trang gốc không nói họ đã chào bán. Nếu những người quan tâm muốn tìm hiểu thêm, Anthropic có thể giữ liên lạc với họ bằng cách nào?
 
 **Tư liệu** A13–A14. Claude Code là công cụ hỗ trợ lập trình. Chia sẻ giữa đồng nghiệp là truyền miệng nội bộ. Chưa có bằng chứng về cuộc chào bán trong trường hợp này.
 
@@ -251,29 +247,30 @@ Vậy là trước cả buổi tập huấn, đồng nghiệp đã có thể thu
 
 **Trên màn hình**
 
-**Marketing trực tuyến** dùng Internet để tiếp cận khách hàng.  
-Ví dụ, trang hội thảo về triển khai Claude cho người phụ trách an toàn thông tin.
+Bốn hoạt động thật của Anthropic trên mạng
 
-**Marketing trực tiếp** hướng tới người nhận cụ thể và phản hồi có thể theo dõi.  
-Ví dụ, bản tin hằng tháng gửi cho lập trình viên đã đăng ký.
+- **Hội thảo trực tuyến** — Buổi trực tuyến và bản ghi. Đăng ký để xem. Trực tuyến.
+- **Bản tin hằng tháng** — Gửi đến email của lập trình viên đã đăng ký. Vừa trực tuyến vừa trực tiếp.
+- **Claude Academy** — Khóa học miễn phí về Claude và AI. Trực tuyến.
+- **Đại sứ sinh viên** — Câu lạc bộ ở trường, hỗ trợ 3.600 USD, đợt thu 2026 đã đóng. Cộng đồng.
 
 **Lời nói**
 
-Nếu em mở trang hội thảo của Claude, đọc vài dòng rồi đóng lại, hãng có một lượt xem trang. Nếu em điền biểu mẫu để xem bản ghi, hãng có thêm một lượt đăng ký. Còn em có xem hết hội thảo hay không lại là chuyện khác.
+Nếu em mở trang hội thảo của Claude, đọc vài dòng rồi đóng lại, hãng có một lượt xem trang. Nếu em điền biểu mẫu để xem bản ghi, hãng có thêm một lượt đăng ký. Trang này còn liệt kê nhiều buổi trực tuyến cùng bản ghi để xem lại.
 
-Ở một trang khác, lập trình viên có thể để lại email để nhận bản tin hằng tháng và hủy khi muốn. Theo các bạn, gửi bản tin này là marketing trực tuyến hay marketing trực tiếp?
+Ở một trang khác, lập trình viên để lại email nhận bản tin hằng tháng và hủy khi muốn. Theo các bạn, gửi bản tin này là marketing trực tuyến hay marketing trực tiếp?
 
-Cả hai đều đúng. Trực tuyến cho biết doanh nghiệp tiếp cận khách hàng qua Internet. Trực tiếp thì mình xét doanh nghiệp gửi cho ai và người nhận có thể phản hồi bằng cách nào. Việc em đăng ký xem hội thảo cũng không có nghĩa là em đã đồng ý nhận bản tin.
+Anthropic còn mở Claude Academy với các khóa học miễn phí về Claude và AI để người dùng tự học trên mạng. Với sinh viên, có chương trình đại sứ và câu lạc bộ Claude ở trường, người được chọn nhận hỗ trợ 3.600 đô. Đợt mùa thu năm nay đã đóng đơn.
 
-Theo Chương 9, marketing trực tuyến còn bao gồm cả việc tạo ra sản phẩm, định giá và phân phối trên Internet. Trong phạm vi xúc tiến, mình có thể gặp quảng cáo, khuyến mại hoặc cộng đồng trực tuyến. Bây giờ nhóm em mời cả lớp thử một việc rất cụ thể là chọn tiêu đề cho một email.
+Với bản tin, cả hai đều đúng. Trực tuyến vì gửi qua Internet. Trực tiếp vì gửi tới từng người đã đăng ký và theo dõi được phản hồi. Việc em đăng ký xem hội thảo cũng không có nghĩa là em đồng ý nhận bản tin. Theo Chương 9, marketing trực tuyến còn gồm cả việc bán và phân phối sản phẩm trên Internet. Giờ nhóm em mời cả lớp chọn tiêu đề cho một email.
 
-**Tư liệu** T1 phần cuối, A10–A11. Cách nhận diện marketing trực tiếp được nhóm diễn giải từ sơ đồ ra quyết định.
+**Tư liệu** T1 phần cuối, A10–A11, A18–A20. Cách nhận diện marketing trực tiếp được nhóm diễn giải từ sơ đồ ra quyết định. Chương trình sinh viên là cộng đồng và đại sứ, không phải marketing trực tiếp theo nghĩa hẹp. Trang Academy không nêu yêu cầu đăng ký hay chứng chỉ.
 
 ## 12 · Nếu phụ trách công nghệ của trường, bạn sẽ mở thư nào? · 1:25
 
 **Trên màn hình**
 
-Thử nghiệm do nhóm đề xuất
+Thử nghiệm do nhóm đề xuất, chưa phải việc Anthropic đã làm
 
 1. **Đối tượng** là người phụ trách công nghệ đã đồng ý nhận thư.
 2. **Mục tiêu** là tìm trường muốn đặt lịch tư vấn.
@@ -292,47 +289,47 @@ Giả sử các bạn phụ trách công nghệ của trường và sáng nay nh
 
 Em nghiêng về B vì nó nhắc đúng chuyện chuyển khoa mình vừa bàn. Nhưng để ý nhé, em vừa hỏi các bạn muốn mở thư nào, trong khi điều nhóm em thực sự muốn biết là trường nào sẽ đặt lịch tư vấn.
 
-Áp dụng bốn bước của bài giảng, nhóm chọn những người phụ trách công nghệ đã đồng ý nhận thư và chưa đặt lịch. Mục tiêu là tìm những trường muốn trao đổi thêm. Nhóm chia ngẫu nhiên theo trường để đồng nghiệp nhận cùng một phiên bản. Hai thư chỉ khác tiêu đề, còn nội dung, người gửi và giờ gửi đều giống nhau.
+Đây là thử nghiệm nhóm đề xuất, không phải việc Anthropic đã làm. Áp dụng bốn bước của bài giảng, nhóm chọn những người phụ trách công nghệ đã đồng ý nhận thư và chưa đặt lịch. Mục tiêu là tìm những trường muốn trao đổi thêm. Nhóm chia ngẫu nhiên theo trường để đồng nghiệp nhận cùng một phiên bản. Hai thư chỉ khác tiêu đề, còn nội dung, người gửi và giờ gửi đều giống nhau.
 
-Sau 14 ngày, ở mỗi nhóm mình lấy số trường đặt lịch chia cho tổng số trường trong nhóm đó. Sau đó mới theo dõi xem có bao nhiêu trường tham dự, ký hợp đồng và tiếp tục giữ liên lạc.
+Sau 14 ngày, ở mỗi nhóm mình lấy số trường đặt lịch chia cho tổng số trường trong nhóm đó. Sau đó mới theo dõi tiếp số trường tham dự và ký hợp đồng.
 
 Đến đây nhóm em đã đi qua cả năm công cụ. Vậy công cụ nào thành công nhất?
 
 **Tư liệu** T1 sơ đồ cuối Chương 9, A10. Tiêu đề, thời hạn và phép thử là đề xuất. Không có kết quả giả định.
 
-## 13 · Quảng cáo là công cụ thành công nhất · 1:00
+## 13 · Quảng cáo là công cụ thành công nhất · 1:15
 
 **Trên màn hình**
 
-Quảng cáo: mục tiêu rõ, kết quả công bố bên ngoài
+Quảng cáo: có mục tiêu để đối chiếu, kết quả do bên ngoài công bố
 
 - Hạng 41 lên hạng 7 trên App Store Mỹ
-- Film Grand Prix tại Cannes Lions 2026
+- Film Grand Prix tại Cannes Lions 2026, cho hai phim “Can I Get a Six Pack Quickly?” và “How Can I Communicate Better With My Mom?”
 - Chỉ 11% nhớ đã thấy quảng cáo Claude trong Super Bowl
 
 **Lời nói**
 
-Nhóm em chọn quảng cáo, theo hai điều kiện: mục tiêu rõ và kết quả do bên ngoài công bố.
+Nhóm em chọn quảng cáo theo hai tiêu chí: có mục tiêu để đối chiếu và có kết quả do bên ngoài công bố. Mục tiêu là điều nhóm suy ra ở trang 4, Anthropic không công bố chỉ tiêu cụ thể.
 
-Theo TechCrunch, ứng dụng Claude từ hạng 41 lên hạng 7 trên App Store Mỹ, cao nhất từ trước đến nay. Lượt tải ở Mỹ tăng khoảng 32%.
+Theo TechCrunch ngày 13 tháng 2, ứng dụng Claude từ hạng 41 lên hạng 7 trên App Store Mỹ, cao nhất từ trước đến nay. Lượt tải ở Mỹ tăng khoảng 32%, còn toàn cầu tăng 15%.
 
-Tại Cannes Lions 2026, hai phim của chiến dịch giành giải Film Grand Prix, giải cao nhất của hạng mục phim.
+Ngày 26 tháng 6, Cannes Lions trao Film Grand Prix, giải cao nhất của hạng mục phim, cho hai phim của Claude. Một là “Can I Get a Six Pack Quickly?”, chính là phim mình xem lúc đầu. Phim kia là “How Can I Communicate Better With My Mom?”.
 
-Nhưng chỉ 11% người được hỏi nhớ đã thấy quảng cáo Claude trong Super Bowl, Opus 4.6 ra mắt cùng tuần, và chưa có số liệu lợi nhuận. Vì vậy đây là thành công về thu hút chú ý.
+Nhưng chỉ 11% người được hỏi nhớ đã thấy quảng cáo Claude trong Super Bowl. Opus 4.6 ra mắt ngày 5 tháng 2, cùng tuần, và nhóm em chưa thấy số liệu doanh thu hay lợi nhuận được công bố. Vì vậy đây là thành công về thu hút chú ý.
 
-**Tư liệu** A1, A2, A4, A5, A6, A15. Chọn công cụ theo tiêu chí của nhóm. Không suy ra quảng cáo tạo ra lượt tải vì Opus 4.6 ra mắt cùng tuần. Giải thưởng là đánh giá của ngành, không phải kết quả bán hàng.
+**Tư liệu** A1, A2, A4, A5, A6, A15. Chọn công cụ theo tiêu chí của nhóm. Không suy ra quảng cáo tạo ra lượt tải vì Opus 4.6 ra mắt cùng tuần và ChatGPT cũng bật quảng cáo tuần đó (theo TechCrunch). Giải thưởng là đánh giá của ngành, không phải kết quả bán hàng. Một giải Grand Prix trao cho hai phim, tên theo Cannes Lions và Adweek. Chưa xem phim thứ hai nên không mô tả nội dung. Không gọi tên chiến dịch khi nói về giải.
 
 ## 14 · Năm công cụ đi theo hành trình của người mua · 1:05
 
 **Trên màn hình**
 
-Quảng cáo, PR, trực tiếp và trực tuyến, ưu đãi, bán hàng cá nhân
+Hành trình năm chặng: biết đến, tin, quan tâm, dùng thử, quyết định. Mỗi chặng một công cụ và một ví dụ thật của Anthropic.
 
-Kéo người dùng đến. Đẩy tổ chức đi tiếp.
+Kéo người dùng đến. Đẩy tổ chức đi tiếp. Thứ tự là phân tích của nhóm.
 
 **Lời nói**
 
-Cả năm công cụ cùng đi theo hành trình của người mua. Quảng cáo làm người xem nhớ lời hứa. PR làm công chúng tin lời hứa ấy.
+Nhưng một công cụ không đứng một mình. Cả năm công cụ cùng đi theo hành trình của người mua. Quảng cáo làm người xem nhớ lời hứa. PR làm công chúng tin lời hứa ấy.
 
 Khi người mua đã quan tâm, marketing trực tiếp và trực tuyến nhận phản hồi, như đăng ký hội thảo hay đặt lịch. Kích thích tiêu thụ cho họ lý do dùng thử sớm.
 
@@ -348,12 +345,14 @@ Nhóm chia thành hai hướng. Quảng cáo, PR và nội dung trực tuyến k
 
 Truyền thông marketing tích hợp (IMC) đòi hỏi thông điệp nhất quán.
 
-- **Quảng cáo và PR** cùng giải thích vì sao lời khuyên của Claude không chịu ảnh hưởng của nhà quảng cáo.
-- **Ưu đãi và email xác nhận** cần nói rõ giá 0 USD áp dụng bao lâu và điều gì xảy ra sau đó.
+Tình huống giả định: thư mời hứa giải đáp chuyện chuyển khoa, buổi gặp chỉ bàn về giá.
+
+- **Quảng cáo và PR** cùng nói một lời hứa: nhà quảng cáo không chi phối câu trả lời của Claude. Hình: khung phim và bài công bố.
+- **Ưu đãi và email xác nhận** nói rõ 0 USD trong 12 tháng, sau đó theo giá lúc đó. Hình: điều khoản ngày 27/08/2026.
 
 **Lời nói**
 
-Nhớ thư mời hứa giải đáp chuyện giảng viên chuyển khoa chứ ạ? Nếu đến buổi gặp mà nhân viên chỉ nói về giá, em sẽ thấy mình mất công đi dự. Đây là cách dễ nhất để kiểm tra xem các hoạt động truyền thông có ăn khớp với nhau hay không.
+Nhớ thư B ở trang 12, thư hứa giải đáp chuyện giảng viên chuyển khoa chứ ạ? Nếu đến buổi gặp mà nhân viên chỉ nói về giá, em sẽ thấy mình mất công đi dự. Đây là cách dễ nhất để kiểm tra xem các hoạt động truyền thông có ăn khớp với nhau hay không.
 
 Quay lại đoạn phim mở đầu. Cảnh bán lót giày khiến người xem tự hỏi liệu mình có thể tin lời khuyên của AI. Bài công bố giải thích chính xác điều Anthropic cam kết. Phim và bài viết dùng hai cách khác nhau để nói cùng một điều.
 
@@ -370,6 +369,8 @@ Vậy khi nào có thể giải thích chung cho nhiều người, khi nào cầ
 - Sản phẩm: phải thử mới biết hợp
 - Khách hàng: cá nhân, nhóm nghiên cứu, tổ chức
 - Định vị: không gian để suy nghĩ
+
+Mỗi nhóm khách hàng đi với một công cụ: sinh viên xem phim và tải thử, nhóm nghiên cứu nhận ưu đãi 0 USD, trường và doanh nghiệp gặp đội bán hàng. Đây là phân tích của nhóm.
 
 **Lời nói**
 
@@ -406,7 +407,7 @@ Vì thế, với một tổ chức phải cân nhắc nhiều bên, nhóm em ch�
 
 **Tư liệu** T1 câu hỏi cuối mục 2.4, A8, A10, A12. Mười trường và giới hạn thời gian do nhóm đặt ra để thảo luận. Buổi hướng dẫn chung trong ví dụ là truyền thông một tới nhiều, chưa có tư vấn riêng.
 
-## 18 · Mỗi công cụ cần một cách đo riêng · 1:45
+## 18 · Mỗi công cụ cần một cách đo riêng · 1:35
 
 **Trên màn hình**
 
@@ -422,7 +423,7 @@ Mỗi mục tiêu cần một cách đo phù hợp.
 
 **Lời nói**
 
-Mười trường đến nghe và một trường đồng ý thử là hai kết quả khác nhau. Nếu cùng muốn biết phương án nào bán được hàng, mình phải theo dõi xem bao nhiêu trường ký hợp đồng và đội bán hàng đã tốn bao nhiêu giờ tư vấn.
+Chưa thể nói vậy. Mười trường đến nghe và một trường đồng ý thử là hai kết quả khác nhau. Nếu cùng muốn biết phương án nào bán được hàng, mình phải theo dõi xem bao nhiêu trường ký hợp đồng và đội bán hàng đã tốn bao nhiêu giờ tư vấn.
 
 Quảng cáo cũng vậy. Mình có 11% nhớ đã thấy quảng cáo Claude trong Super Bowl, khi được đưa danh sách hãng. Mình cũng biết lượt tải tăng khoảng 32%. Nhưng đến giờ vẫn chưa biết bao nhiêu người nhớ đúng cả tên Claude lẫn lời hứa của hãng.
 
@@ -432,19 +433,19 @@ Theo nhóm em, chi tiết đôi lót giày vừa là điểm hay, vừa là rủ
 
 **Tư liệu** T1 mục 2.1, A4–A6, bảng đo trong hồ sơ tư liệu. Các chỉ số trong bảng là đề xuất.
 
-## 19 · Anthropic phối hợp tốt và chưa tốt ở đâu? · 1:05
+## 19 · Anthropic phối hợp tốt và chưa tốt ở đâu? · 1:15
 
 **Trên màn hình**
 
 **Làm tốt**
 
-- Lời hứa nhất quán
-- Tận dụng truyền miệng
+- Lời hứa nhất quán: phim và bài công bố cùng một cam kết
+- Tận dụng truyền miệng: hơn 200 kỹ sư tự xin dùng Claude Code
 
 **Chưa tốt**
 
-- Ghi nhớ còn thấp
-- Lời hứa dễ bị chất vấn
+- Ghi nhớ còn thấp: 11%. Nên cho tên Claude xuất hiện sớm hơn, rồi đo lại
+- Lời hứa dễ bị chất vấn. Nên đo chung một bộ chỉ số, công khai bằng chứng kiểm chứng được
 
 **Lời nói**
 
@@ -452,9 +453,9 @@ Từ những chỉ số đó, nhóm em đánh giá sự phối hợp. Điểm t�
 
 Điểm tốt thứ hai là tận dụng truyền miệng. Ở Money Forward, hơn 200 kỹ sư tự xin dùng Claude Code, nên đội bán hàng đến sau với những người đã quan tâm.
 
-Điểm chưa tốt thứ nhất là ghi nhớ còn thấp. Phim được giải thưởng nhưng chỉ 11% người nhớ đã thấy quảng cáo Claude trong Super Bowl.
+Điểm chưa tốt thứ nhất là ghi nhớ còn thấp. Phim được giải thưởng nhưng chỉ 11% người nhớ đã thấy quảng cáo Claude trong Super Bowl. Nhóm đề xuất cho tên Claude xuất hiện sớm hơn rồi đo lại.
 
-Điểm chưa tốt thứ hai là lời hứa dễ bị chất vấn. Đối thủ đã phản hồi, và dữ liệu công khai chưa tách được tác động của từng công cụ lên doanh số. Từ những điểm này, nhóm xin kết luận.
+Điểm chưa tốt thứ hai là lời hứa dễ bị chất vấn. Đối thủ đã phản hồi, và dữ liệu công khai chưa tách được tác động của từng công cụ lên doanh số. Muốn cải thiện, hãng cần đo chung một bộ chỉ số và công khai bằng chứng để người ngoài kiểm tra. Từ những điểm này, nhóm xin kết luận.
 
 **Tư liệu** A2, A3, A4, A7, A13, A14. Nhận định tốt và chưa tốt là đánh giá của nhóm dựa trên nguồn công khai, không dựa trên dữ liệu nội bộ.
 
@@ -462,7 +463,9 @@ Từ những chỉ số đó, nhóm em đánh giá sự phối hợp. Điểm t�
 
 **Trên màn hình**
 
-Quảng cáo thu hút chú ý. Bán hàng cá nhân chốt hợp đồng.
+Mỗi công cụ một vai trò: nhớ lời hứa, tin lời hứa, nhận phản hồi, dùng thử sớm, chốt hợp đồng.
+
+Quảng cáo thành công nhất về thu hút chú ý. Bán hàng cá nhân chủ đạo ở bước quyết định mua.
 
 1. Chọn công cụ theo trở ngại của người mua
 2. Phối hợp bằng một lời hứa nhất quán
@@ -470,7 +473,7 @@ Quảng cáo thu hút chú ý. Bán hàng cá nhân chốt hợp đồng.
 
 **Lời nói**
 
-Xin tóm tắt. Anthropic dùng quảng cáo để thu hút chú ý, PR để tạo niềm tin, ưu đãi và nội dung trực tuyến để người quan tâm dùng thử, bán hàng cá nhân để đi đến hợp đồng. Quảng cáo thành công nhất về thu hút chú ý, còn bán hàng cá nhân chủ đạo ở bước quyết định mua.
+Xin tóm tắt. Quảng cáo làm người xem nhớ lời hứa, PR giúp công chúng tin, marketing trực tiếp và trực tuyến nhận phản hồi, ưu đãi cho lý do dùng thử sớm, bán hàng cá nhân đi đến hợp đồng. Quảng cáo thành công nhất về thu hút chú ý, còn bán hàng cá nhân chủ đạo ở bước quyết định mua.
 
 Bài học một: chọn công cụ theo trở ngại của người mua. Chưa biết thì cần quảng cáo, chưa tin thì cần PR, còn băn khoăn riêng thì cần tư vấn.
 
@@ -478,9 +481,9 @@ Bài học hai: phối hợp bằng một lời hứa nhất quán, vì công c�
 
 Bài học ba: đo từng công cụ theo đúng mục tiêu. Số người nhớ, lượt tải và hợp đồng là ba câu hỏi khác nhau.
 
-**Tư liệu** Tổng hợp từ các trang 3–19. Kết luận dựa trên nguồn công khai. Chưa phải xếp hạng hiệu quả kinh doanh.
+**Tư liệu** Tổng hợp từ các trang 3–19. Vai trò từng công cụ theo trang 14. Kết luận dựa trên nguồn công khai. Chưa phải xếp hạng hiệu quả kinh doanh.
 
-## 21 · Tối nay, bạn sẽ kể gì với nhóm đồ án? · 1:20
+## 21 · Tối nay, bạn sẽ kể gì với nhóm đồ án? · 1:25
 
 **Trên màn hình**
 
@@ -504,6 +507,6 @@ Nhóm em cảm ơn cô và các bạn đã lắng nghe. Chúng em xin mời cô 
 
 ## Phụ lục sau phần nói
 
-**22 · Tài liệu tham khảo.** Dùng danh mục T1–T2 và A1–A14 trong [hồ sơ tư liệu](02-tu-lieu.md). Giữ liên kết của từng trang để có thể mở đúng bằng chứng khi được hỏi.
+**22 · Tài liệu tham khảo.** Dùng danh mục T1–T2 và A1–A20 trong [hồ sơ tư liệu](02-tu-lieu.md). Giữ liên kết của từng trang để có thể mở đúng bằng chứng khi được hỏi.
 
 **23 · Cách đọc số liệu.** Dùng G1–G2. Câu hỏi và câu trả lời dự phòng chỉ nằm trong lời thoại riêng của người trình bày.
