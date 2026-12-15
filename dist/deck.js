@@ -199,6 +199,8 @@ function syncBeat(i){
  $('chapter').textContent=s.section;
  $('deck').dataset.beat=i;
  if(pos===0)$('openingTitle').textContent=i===2?'Chính sách xúc tiến hỗn hợp':'Bạn nhớ gì sau đoạn phim?';
+ for(const el of stage.querySelectorAll('[data-reveal]'))el.style.visibility=+el.dataset.reveal<=i?'visible':'hidden';
+ for(const el of stage.querySelectorAll('[data-select]'))el.classList.toggle('selected',+el.dataset.select===i);
  if($('focusLabel'))loopTyping($('focusLabel'),s.labels[i],token);
  for(const p of stage.querySelectorAll('.reply')){
   const n=+p.closest('.turn').dataset.reveal;
