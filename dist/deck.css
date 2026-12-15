@@ -317,3 +317,6 @@ dialog a,dialog b{color:var(--red)}
 [data-page="19"] .vrow.c3 .vcard .vis{width:4.2vw}[data-page="19"] .heading~.main{margin-top:2vh}[data-page="19"] .colhead{margin-bottom:.3em}
 [data-page="19"] .vrow.c2 .vcard .vis{width:9vw}
 @media(max-width:780px){[data-page="19"] .vrow.c2,[data-page="19"] .vrow.c3{grid-template-columns:1fr}}
+[data-page="3"] .tile{padding:.7em .6em .8em;gap:.3em}
+[data-page="3"] .heading~.main{margin-top:2.4vh}
+[data-page="3"] .tiles~*{margin-top:1.6vh}
