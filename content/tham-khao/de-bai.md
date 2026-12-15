@@ -26,7 +26,7 @@
 | 2d | Phù hợp với khách hàng mục tiêu | 16 |
 | 2e | Phù hợp với định vị thương hiệu | 16 |
 | 3a | Công cụ chủ đạo và lý do | 17 (bán hàng cá nhân) |
-| 3b | Làm tốt / chưa tốt trong phối hợp | 18 |
-| 3c | Cách đánh giá hiệu quả xúc tiến | 19 |
+| 3b | Làm tốt / chưa tốt trong phối hợp | 19 |
+| 3c | Cách đánh giá hiệu quả xúc tiến | 18 |
 | 4a | Kết luận | 20 |
 | 4b | Bài học về lựa chọn và phối hợp công cụ | 20, 21 |

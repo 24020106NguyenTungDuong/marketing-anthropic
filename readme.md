@@ -1,6 +1,6 @@
 # Chính sách xúc tiến hỗn hợp của Anthropic đối với Claude
 
-Bài trình bày gồm 21 trang chính trong khoảng 28 phút và hai trang phụ lục. Dành thêm 2 phút để trả lời câu hỏi.
+Bài trình bày gồm 21 trang chính trong khoảng 28,5 phút và hai trang phụ lục. Dành thêm 2 phút để trả lời câu hỏi.
 
 ## Mở bài trình chiếu
 
@@ -31,3 +31,7 @@ Bản công khai có liên kết lời thoại trong mục lục và phím N đ�
 Chỉnh lời thoại trong `content/01-bai-trinh-bay.md`, tư liệu trong `content/02-tu-lieu.md`, số liệu trong `content/03-du-lieu.csv`, phụ đề trong `content/05-loi-phim.json`. Chạy `python3 content/build.py` với Python 3.10 trở lên để tạo lại `dist/content.js`, `dist/loi-thoai.html` và `content/loi-thoai.html`. Khi thay đổi số đoạn, cập nhật số đoạn cho từng ý trong `specs` và kiểm tra điểm dừng tương ứng trong `dist/deck.js`.
 
 Các trang web, ảnh chụp và phim gốc giữ ngôn ngữ của đơn vị phát hành. Lời dẫn, phần diễn giải, biểu đồ và thảo luận dùng tiếng Việt.
+
+## Đăng bản nháp cho nhóm nhận xét
+
+Chạy `py content/build.py` rồi `py content/stage_artifact.py` để tạo thư mục `.artifact` (không đưa vào git). Thư mục này giống `dist` nhưng bỏ ảnh không dùng, thêm nhãn "Bản nháp · cập nhật" và vá phần phim nhúng không chạy được trong khung bảo mật. Sau đó đăng lại các tệp trong `.artifact` lên trang đã có, giữ nguyên liên kết. Nhắc Claude "đăng lại bản nháp" là đủ.

@@ -62,7 +62,7 @@ const slides = [
     ]
   },
   {
-    "title": "Nhìn thấy tên Claude, bao nhiêu người nhớ đã xem quảng cáo?",
+    "title": "Hôm sau Super Bowl, bao nhiêu người nhớ quảng cáo của từng hãng?",
     "section": "Đo lường quảng cáo",
     "theme": "",
     "refs": [
@@ -98,7 +98,9 @@ const slides = [
     "refs": [
       "T1",
       "A3",
-      "A2"
+      "A2",
+      "A16",
+      "A17"
     ],
     "labels": [
       "Cam kết",
@@ -115,8 +117,8 @@ const slides = [
       "A7"
     ],
     "labels": [
-      "Mục tiêu",
-      "Hình thức",
+      "Nguồn ưu đãi",
+      "Đăng ký là gì",
       "Giới hạn",
       "Đánh giá"
     ]
@@ -203,7 +205,7 @@ const slides = [
     ]
   },
   {
-    "title": "Vai trò, mục tiêu và nhịp phối hợp",
+    "title": "Năm công cụ đi theo hành trình của người mua",
     "section": "Vai trò và mục tiêu",
     "theme": "lilac",
     "refs": [
@@ -233,7 +235,7 @@ const slides = [
     ]
   },
   {
-    "title": "Công cụ nào phù hợp với sản phẩm, khách hàng và định vị?",
+    "title": "Ba đặc điểm quyết định công cụ nào phù hợp",
     "section": "Độ phù hợp",
     "theme": "green",
     "refs": [
@@ -267,6 +269,23 @@ const slides = [
     ]
   },
   {
+    "title": "Mỗi công cụ cần một cách đo riêng",
+    "section": "Đánh giá hiệu quả",
+    "theme": "green",
+    "refs": [
+      "T1",
+      "A4",
+      "A5",
+      "A6"
+    ],
+    "labels": [
+      "Đo đúng hành động",
+      "Ghi nhớ",
+      "So sánh hai phiên bản",
+      "Lợi nhuận"
+    ]
+  },
+  {
     "title": "Anthropic phối hợp tốt và chưa tốt ở đâu?",
     "section": "Làm tốt và chưa tốt",
     "theme": "rose",
@@ -283,23 +302,6 @@ const slides = [
       "Truyền miệng nội bộ",
       "Ghi nhớ còn thấp",
       "Rủi ro lời hứa"
-    ]
-  },
-  {
-    "title": "Mười trường tham dự hay một trường đồng ý thử?",
-    "section": "Đánh giá hiệu quả",
-    "theme": "green",
-    "refs": [
-      "T1",
-      "A4",
-      "A5",
-      "A6"
-    ],
-    "labels": [
-      "Đo đúng hành động",
-      "Ghi nhớ",
-      "So sánh hai phiên bản",
-      "Lợi nhuận"
     ]
   },
   {
@@ -393,7 +395,7 @@ const sources = {
   ],
   "A4": [
     "Ipsos",
-    "Ipsos, tháng 3/2026, trang 6. Tỷ lệ nhớ đã thấy quảng cáo khi được gợi ý tên thương hiệu.",
+    "Ipsos, tháng 3/2026, trang 6. Tỷ lệ người nhớ đã thấy quảng cáo của hãng trong Super Bowl, hỏi hôm sau và có danh sách hãng.",
     [
       "https://www.ipsos.com/sites/default/files/2026-03/B2B%20Big%20Event%20Advertising%2026%20MAR%202026.pdf#page=6"
     ]
@@ -417,7 +419,8 @@ const sources = {
     "Điều khoản ưu đãi Claude Team cho nhà khoa học, có hiệu lực ngày 27/08/2026, mục 1–5.",
     [
       "https://assets.claude.com/b3ac6131d93238f575e0f80bccf0a8c3ce8d3442.pdf",
-      "https://claude.com/science"
+      "https://claude.com/science",
+      "https://claude.com/programs/team-plan-for-scientists"
     ]
   ],
   "A8": [
@@ -483,6 +486,13 @@ const sources = {
     [
       "https://www.anthropic.com/news/the-long-term-benefit-trust",
       "https://www.anthropic.com/responsible-scaling-policy"
+    ]
+  ],
+  "A17": [
+    "Trợ giúp OpenAI",
+    "Trang trợ giúp của OpenAI mô tả vị trí, nhãn và phạm vi hiển thị quảng cáo trong ChatGPT.",
+    [
+      "https://help.openai.com/vi-vn/articles/20001047-ads-and-privacy-controls-in-chatgpt"
     ]
   ],
   "V1": [
