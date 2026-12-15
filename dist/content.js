@@ -255,20 +255,21 @@ const slides = [
     ]
   },
   {
-    "title": "Chỉ còn một buổi chiều, đội bán hàng nên làm gì?",
-    "section": "Thảo luận",
+    "title": "Công cụ nào giữ vai trò chủ đạo?",
+    "section": "Công cụ chủ đạo",
     "theme": "dark",
     "refs": [
       "T1",
       "A8",
       "A10",
-      "A12"
+      "A12",
+      "A13"
     ],
     "labels": [
       "Bạn chọn cách nào?",
       "Hướng dẫn chung",
       "Tư vấn riêng",
-      "So sánh kết quả"
+      "Công cụ chủ đạo"
     ]
   },
   {
@@ -463,7 +464,7 @@ const sources = {
   ],
   "A13": [
     "Hồ sơ doanh nghiệp",
-    "Bản cáo bạch của Anthropic ngày 11/11/2026 mô tả vai trò của người dùng trong tổ chức.",
+    "Bản cáo bạch của Anthropic ngày 11/11/2026: người dùng nội bộ giới thiệu trước, doanh thu doanh nghiệp và đội bán hàng trực tiếp.",
     [
       "https://www.sec.gov/Archives/edgar/data/2130357/000162828026073040/anthropicpbc-fwpxeeaprospea.htm"
     ]

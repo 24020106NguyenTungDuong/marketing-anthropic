@@ -80,7 +80,7 @@ figcaption button,.doc{text-decoration:underline}
 [data-page="15"] .split b,[data-page="17"] .split b,[data-page="19"] .split b{font-size:1.35em}
 .bye{text-align:center}
 .bye [data-step]{width:min(20vw,32vh);height:min(16vw,26vh);margin:0 auto 3vh}
-.library{display:grid;grid-template-columns:repeat(3,1fr);gap:2.3vh 2vw}
+.library{display:grid;grid-template-columns:repeat(4,1fr);gap:2.3vh 1.6vw}
 .library button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:.35em;background:var(--fill);border-top:2px solid var(--red);padding:1.05em;font-size:.92em}
 .library b{font-size:1.2em}
 .library u{color:var(--red);font-size:.85em;margin-top:auto;padding-top:.6em}
@@ -189,7 +189,7 @@ dialog a,dialog b{color:var(--red)}
 .ask small{display:block;color:var(--red);font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:.72em;margin-bottom:.3em}
 .ask p{margin:.15em 0;line-height:1.35}
 .ask .not{color:#6b685c;font-size:.88em}
-[data-page="5"] .barrow{margin:1.6vh 0}
+[data-page="5"] .barrow{margin:.8vh 0}[data-page="5"] .ask{padding:.9vh 1.2vw;margin-bottom:.4vh}[data-page="5"] .heading~.main{margin-top:2vh}[data-page="5"] .track{height:3.2vh}
 .offer .was{color:var(--sub);font-size:.95em;margin-bottom:.2em}.offer .was s{color:var(--red)}
 [data-page="9"] .split{grid-template-columns:1.35fr 1fr;align-items:start}[data-page="9"] .tile{padding:1.2em .8em}[data-page="9"] .photo{margin-top:1vh}
 [data-page="9"] .tiles{gap:1vh 1vw}
@@ -305,3 +305,7 @@ dialog a,dialog b{color:var(--red)}
 [data-page="19"] .vcard .vis .big{font-size:2.2em}
 [data-page="19"] .vcard .vis .ico svg{width:2.2em;height:2.2em}
 [data-page="19"] .vcard p{font-size:.92em;line-height:1.25}
+
+.row.verdict{margin-top:2.4vh;background:var(--fill);border:0;border-left:4px solid var(--red);padding:1.4vh .9em}
+.row.verdict b{font-size:1.25em}
+.row.verdict p{color:var(--ink)}

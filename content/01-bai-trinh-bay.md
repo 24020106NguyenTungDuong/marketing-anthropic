@@ -55,7 +55,7 @@ Em là người dùng, cũng là người giới thiệu. Nhưng em đâu phải
 - **Quảng cáo** đưa lời hứa đến đông người. Ví dụ: phim Super Bowl 2026.
 - **Quan hệ công chúng (PR)** giải thích cam kết, xây dựng niềm tin. Ví dụ: cam kết không quảng cáo, RSP.
 - **Kích thích tiêu thụ** cho khách hàng lý do hành động sớm. Ví dụ: Claude Team cho nhà khoa học.
-- **Bán hàng cá nhân** giải đáp yêu cầu riêng của người mua. Ví dụ: ca Money Forward.
+- **Bán hàng cá nhân** giải đáp yêu cầu riêng của người mua. Ví dụ: trang Liên hệ bán hàng cho thương vụ từ 500 ghế.
 - **Marketing trực tiếp và trực tuyến** giúp tiếp cận người quan tâm và nhận phản hồi. Ví dụ: bản tin, trang hội thảo.
 
 Xúc tiến hỗn hợp cần giữ lời hứa nhất quán ở mỗi lần tiếp xúc.
@@ -64,7 +64,7 @@ Xúc tiến hỗn hợp cần giữ lời hứa nhất quán ở mỗi lần ti�
 
 Giả sử cả nhóm mở cùng một trang web. Một bạn đọc bài giải thích vì sao Claude không chèn quảng cáo vào câu trả lời. Đó là một hoạt động quan hệ công chúng, hay PR. Bạn khác đăng ký nhận email. Từ đó, hãng có thể liên hệ trực tiếp với bạn ấy. Còn nếu thấy ưu đãi sắp hết hạn và quyết định đăng ký ngay, mình đang thấy tác dụng của kích thích tiêu thụ.
 
-Cũng là giới thiệu Claude, nhưng mỗi công cụ lo một việc riêng. Phim Super Bowl đưa lời hứa đến đông người. Khi một trường cần tư vấn riêng, nhân viên bán hàng phải hỏi xem trường đang gặp khó khăn gì. Ví dụ thật của Anthropic nằm ngay dưới từng công cụ, và mình sẽ đi qua lần lượt.
+Cũng là giới thiệu Claude, nhưng mỗi công cụ lo một việc riêng. Phim Super Bowl đưa lời hứa đến đông người. Khi một tổ chức cần triển khai từ vài trăm tài khoản, nhân viên bán hàng phải hỏi xem họ đang gặp khó khăn gì. Ví dụ thật của Anthropic nằm ngay dưới từng công cụ, và mình sẽ đi qua lần lượt.
 
 Chương 9 gọi việc phối hợp những công cụ này là xúc tiến hỗn hợp. Doanh nghiệp vừa muốn thuyết phục khách hàng mua và sử dụng sản phẩm, vừa cần giữ quan hệ lâu dài với công chúng. Một yêu cầu của truyền thông marketing tích hợp, hay IMC, là khách hàng vẫn hiểu cùng một lời hứa dù đọc ở đâu hay nghe từ ai.
 
@@ -81,8 +81,8 @@ Năm quyết định quảng cáo (5M)
 1. Mục tiêu (Mission) — Người xem nhớ điểm khác biệt của Claude.
 2. Ngân sách (Money) — Tiếp cận nhiều người hay nhắc lại nhiều lần?
 3. Thông điệp (Message) — Ai đang chi phối lời khuyên của AI?
-4. Phương tiện (Media) — Super Bowl tại Mỹ và YouTube.
-5. Đo lường (Measure) — Người xem nhớ gì? Doanh số và lợi nhuận thay đổi ra sao?
+4. Phương tiện (Media) — Super Bowl tại Mỹ và YouTube. Trên màn hình, mục 3 và 4 chung một dòng.
+5. Đo lường (Measurement) — Người xem nhớ gì? Doanh số và lợi nhuận thay đổi ra sao?
 
 **Lời nói**
 
@@ -161,7 +161,7 @@ Trong bài *Claude is a space to think* ngày 04/02/2026, Anthropic cam kết
 - Không để nhà quảng cáo chi phối câu trả lời.
 
 Công khai chính sách an toàn (RSP) và cơ cấu công ty lợi ích công cộng.
-- Báo chí cũng đăng phản hồi của đối thủ. Theo OpenAI, quảng cáo trong ChatGPT hiện bên dưới câu trả lời, tách riêng và có nhãn. Chỉ gói Free và Go có thể thấy.
+- Phim châm biếm AI chèn quảng cáo, OpenAI phản hồi. Theo OpenAI, quảng cáo trong ChatGPT hiện bên dưới câu trả lời, tách riêng và có nhãn. Chỉ gói Free và Go có thể thấy.
 
 **Lời nói**
 
@@ -303,8 +303,8 @@ Sau 14 ngày, ở mỗi nhóm mình lấy số trường đặt lịch chia cho 
 
 Quảng cáo: có mục tiêu để đối chiếu, kết quả do bên ngoài công bố
 
-- Hạng 41 lên hạng 7 trên App Store Mỹ
-- Film Grand Prix tại Cannes Lions 2026, cho hai phim “Can I Get a Six Pack Quickly?” và “How Can I Communicate Better With My Mom?”
+- Hạng 41 lên hạng 7 trên App Store Mỹ. Lượt tải tại Mỹ +32%
+- Film Grand Prix tại Cannes Lions 2026, trao cho hai phim của Claude. Tên hai phim chỉ đọc trong lời nói
 - Chỉ 11% nhớ đã thấy quảng cáo Claude trong Super Bowl
 
 **Lời nói**
@@ -323,7 +323,15 @@ Nhưng chỉ 11% người được hỏi nhớ đã thấy quảng cáo Claude t
 
 **Trên màn hình**
 
-Hành trình năm chặng: biết đến, tin, quan tâm, dùng thử, quyết định. Mỗi chặng một công cụ và một ví dụ thật của Anthropic.
+Vai trò là chặng mỗi công cụ phụ trách, mục tiêu là kết quả cần đạt ở chặng đó.
+
+| Chặng (vai trò) | Công cụ | Mục tiêu |
+|---|---|---|
+| Biết đến | Quảng cáo | Nhớ lời hứa |
+| Tin | PR | Tin lời hứa |
+| Quan tâm | Trực tiếp và trực tuyến | Nhận phản hồi |
+| Dùng thử | Kích thích tiêu thụ | Lý do dùng thử sớm |
+| Quyết định | Bán hàng cá nhân | Chốt hợp đồng |
 
 Kéo người dùng đến. Đẩy tổ chức đi tiếp. Thứ tự là phân tích của nhóm.
 
@@ -382,7 +390,7 @@ Thứ ba là định vị. Anthropic hứa Claude là không gian để suy ngh�
 
 **Tư liệu** A3, A7, A8, A10, A16. Việc ghép công cụ với khách hàng là phân tích của nhóm. Cơ cấu quản trị là thông tin do Anthropic công bố, không phải đánh giá độc lập.
 
-## 17 · Chỉ còn một buổi chiều, đội bán hàng nên làm gì? · 1:45
+## 17 · Công cụ nào giữ vai trò chủ đạo? · 1:45
 
 **Trên màn hình**
 
@@ -392,6 +400,8 @@ Tình huống giả định. Mười trường cùng hỏi về quyền truy c�
 **B.** Dành buổi chiều để thống nhất kế hoạch thử riêng với trường sắp quyết định.
 
 Bạn ưu tiên mục tiêu nào?
+
+*[Ý cuối]* **Công cụ chủ đạo: bán hàng cá nhân.** Tổ chức có nhiều bên duyệt và yêu cầu riêng. Theo bản cáo bạch 11/2026, một phần lớn doanh thu đến từ khách hàng doanh nghiệp và hãng đang mở rộng đội bán hàng trực tiếp.
 
 **Lời nói**
 
@@ -403,15 +413,15 @@ Nếu cuối buổi chiều mình muốn cả mười trường đều biết c�
 
 Còn nếu ưu tiên giúp trường đang cân nhắc 600 tài khoản đi đến quyết định, nhóm em chọn B. Điểm trường còn vướng là phòng công nghệ và từng khoa sẽ phối hợp ra sao. Nhân viên có thể ngồi cùng hai bên để thống nhất cách thử.
 
-Vì thế, với một tổ chức phải cân nhắc nhiều bên, nhóm em chọn bán hàng cá nhân làm công cụ chủ đạo. Công cụ này trả lời những băn khoăn riêng mà quảng cáo hay email không trả lời được, và chốt được hợp đồng. Quảng cáo và PR mở đường nhưng không thay được bước này. Nhóm phân biệt hai điều. Quảng cáo là công cụ thành công nhất về thu hút chú ý. Bán hàng cá nhân là công cụ chủ đạo ở bước quyết định mua. Nhưng nếu phương án A có mười trường tham dự, còn B có một trường đồng ý thử, liệu mình có thể nói A hiệu quả gấp mười lần không?
+Vì thế, với một tổ chức phải cân nhắc nhiều bên, nhóm em chọn bán hàng cá nhân làm công cụ chủ đạo. Trong bản cáo bạch tháng 11, Anthropic cho biết một phần lớn doanh thu đến từ khách hàng doanh nghiệp, bán cho doanh nghiệp mất nhiều thời gian hơn bán cho cá nhân, và hãng đang mở rộng đội bán hàng trực tiếp. Quảng cáo và PR mở đường, nhưng câu hỏi riêng của từng tổ chức vẫn cần người trả lời. Nhóm phân biệt hai điều. Quảng cáo là công cụ thành công nhất về thu hút chú ý. Bán hàng cá nhân là công cụ chủ đạo ở bước quyết định mua. Nhưng nếu phương án A có mười trường tham dự, còn B có một trường đồng ý thử, liệu mình có thể nói A hiệu quả gấp mười lần không?
 
-**Tư liệu** T1 câu hỏi cuối mục 2.4, A8, A10, A12. Mười trường và giới hạn thời gian do nhóm đặt ra để thảo luận. Buổi hướng dẫn chung trong ví dụ là truyền thông một tới nhiều, chưa có tư vấn riêng.
+**Tư liệu** T1 câu hỏi cuối mục 2.4, A8, A10, A12, A13 mục 1.1.33 và 1.1.35. Cùng tài liệu ghi Claude đến nay lan rộng chủ yếu nhờ người dùng tự giới thiệu, không nhờ một đội bán hàng lớn, nên nói “chủ đạo ở bước quyết định mua”, không nói “chủ đạo ở mọi chặng”. Mười trường và giới hạn thời gian do nhóm đặt ra để thảo luận. Buổi hướng dẫn chung trong ví dụ là truyền thông một tới nhiều, chưa có tư vấn riêng.
 
 ## 18 · Mỗi công cụ cần một cách đo riêng · 1:40
 
 **Trên màn hình**
 
-Mỗi mục tiêu cần một cách đo phù hợp.
+Đặt mục tiêu → chọn chỉ số theo mục tiêu → so với nhóm đối chứng → trừ chi phí.
 
 | Công cụ | Chỉ số nhóm đề xuất |
 |---|---|
@@ -425,7 +435,7 @@ Mỗi mục tiêu cần một cách đo phù hợp.
 
 Chưa thể nói vậy. Mười trường đến nghe và một trường đồng ý thử là hai kết quả khác nhau. Nếu cùng muốn biết phương án nào bán được hàng, mình phải theo dõi xem bao nhiêu trường ký hợp đồng và đội bán hàng đã tốn bao nhiêu giờ tư vấn. Ưu đãi ở trang 8 cũng có cách đo riêng: tỷ lệ nhóm được mời nộp đơn trong 14 ngày kể từ khi nhận lời mời.
 
-Quảng cáo cũng vậy. Mình có 11% nhớ đã thấy quảng cáo Claude trong Super Bowl, khi được đưa danh sách hãng. Mình cũng biết lượt tải tăng khoảng 32%. Nhưng đến giờ vẫn chưa biết bao nhiêu người nhớ đúng cả tên Claude lẫn lời hứa của hãng.
+Quảng cáo cũng vậy. Mình có 11% nhớ đã thấy quảng cáo Claude trong Super Bowl, khi được đưa danh sách hãng. Mình cũng biết lượt tải tăng khoảng 32%. Nhưng đến giờ vẫn chưa biết bao nhiêu người nhớ đúng cả tên Claude lẫn lời hứa của hãng. Với PR, mình hỏi cùng một câu trước và sau khi bài công bố ra: Claude cam kết điều gì về quảng cáo?
 
 Theo nhóm em, chi tiết đôi lót giày vừa là điểm hay, vừa là rủi ro của phim. Người xem có thể nhớ rất lâu cảnh đó mà quên mất tên Claude. Nhóm đề xuất thử hai phiên bản, một bản cho tên Claude xuất hiện sớm hơn. Hôm sau, mình hỏi người xem tự kể lại mà không gợi ý.
 
