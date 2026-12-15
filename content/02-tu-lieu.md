@@ -68,7 +68,7 @@ Dùng cùng [kịch bản 21 trang](01-bai-trinh-bay.md) và [bảng dữ liệu
 |---|---|---|
 | Quảng cáo | Số người tự nêu đúng Claude và lời hứa hôm sau chia cho số người trả lời từng nhóm | Phân ngẫu nhiên hai phiên bản, theo dõi bỏ khảo sát. Muốn đo tác động so với không quảng cáo cần thêm nhóm không xem. |
 | PR | Số người giải thích đúng cam kết chia cho số người khảo sát từng đợt | Dùng cùng câu hỏi, cùng cơ cấu mẫu. So sánh trước sau chỉ cho thấy biến động. |
-| Kích thích tiêu thụ | Số nhóm nộp đơn trong 14 ngày chia cho số nhóm đủ điều kiện được mời. Theo dõi thêm tỷ lệ kích hoạt trong số được duyệt và tỷ lệ còn dùng có trả phí 30 ngày sau ưu đãi trong số đã đủ thời gian theo dõi | So với nhóm tương đương nhận lời mời thông thường mới có cơ sở đánh giá mức tăng. Phân biệt sử dụng chủ động với gia hạn tự động. Chưa thể quan sát hết kỳ 12 tháng của chương trình tháng 8/2026 vào tháng 12/2026. |
+| Kích thích tiêu thụ | Số nhóm nộp đơn trong 14 ngày kể từ khi nhận lời mời chia cho số nhóm đủ điều kiện được mời. Chương trình hiện chỉ nhận đơn trực tiếp, nên bước gửi lời mời là đề xuất của nhóm. Theo dõi thêm tỷ lệ kích hoạt trong số được duyệt và tỷ lệ còn dùng có trả phí 30 ngày sau ưu đãi trong số đã đủ thời gian theo dõi | So với nhóm tương đương nhận lời mời thông thường mới có cơ sở đánh giá mức tăng. Phân biệt sử dụng chủ động với gia hạn tự động. Chưa thể quan sát hết kỳ 12 tháng của chương trình tháng 8/2026 vào tháng 12/2026. |
 | Bán hàng cá nhân | Số tổ chức ký trong 90 ngày chia cho số tổ chức đã tư vấn lần đầu và đủ 90 ngày theo dõi | So sánh cùng quy mô, mức độ sẵn sàng mua. Tính cả thời gian nhân viên. |
 | Trực tiếp và trực tuyến | Số tổ chức đặt lịch trong 14 ngày chia cho số tổ chức mỗi nhóm thử nghiệm. Tỷ lệ tham dự tính trên số đã đặt. | Loại đăng ký trùng. Theo dõi hủy nhận thư. |
 
@@ -102,7 +102,7 @@ Dùng cùng [kịch bản 21 trang](01-bai-trinh-bay.md) và [bảng dữ liệu
 
 - Trang 1–3 kết thúc ở 04:20. Đặt câu hỏi và giới thiệu lý thuyết.
 - Trang 4–7 kết thúc ở 10:20. Phân tích quảng cáo, dữ liệu và PR.
-- Trang 8–12 kết thúc ở 17:40. Chuyển sang quyết định mua của tổ chức.
-- Trang 13–16 kết thúc ở 22:35. Công cụ thành công nhất, vai trò, nhất quán và độ phù hợp.
-- Trang 17–21 kết thúc ở 29:35. Công cụ chủ đạo, đánh giá, đo lường, kết luận và bài học.
+- Trang 8–12 kết thúc ở 17:45. Chuyển sang quyết định mua của tổ chức.
+- Trang 13–16 kết thúc ở 22:40. Công cụ thành công nhất, vai trò, nhất quán và độ phù hợp.
+- Trang 17–21 kết thúc ở 29:45. Công cụ chủ đạo, đánh giá, đo lường, kết luận và bài học.
 - Nếu chỉ có 25 phút kể cả hỏi đáp, rút khoảng 5 phút từ phần đóng vai và các câu hỏi phụ ở trang 2, 3, 5, 6, 9, 12 và 17. Giữ nguyên trang 13, 14, 16, 18, 20 vì trả lời trực tiếp đề bài.

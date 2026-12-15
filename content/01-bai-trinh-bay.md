@@ -175,7 +175,7 @@ Giờ giả sử em đã yên tâm dùng thử. Bạn cùng nhóm vẫn đang đ
 
 **Tư liệu** T1 mục 2.2, A2–A3, A16–A17. Tách phát ngôn của hãng khỏi đánh giá độc lập.
 
-## 08 · Nếu giá là 0 đô, vì sao phải đăng ký sớm? · 1:30
+## 08 · Nếu giá là 0 đô, vì sao phải đăng ký sớm? · 1:35
 
 **Trên màn hình**
 
@@ -183,8 +183,8 @@ Claude Team cho nhà khoa học, điều khoản ngày 27/08/2026
 
 1. Ưu đãi từ đâu ra — Anthropic giảm phí ghế Standard từ 20 USD xuống 0 USD mỗi tháng, trong 12 tháng.
 2. Đăng ký là gì — Trưởng nhóm nghiên cứu nộp đơn xác minh, duyệt trong 5–7 ngày làm việc.
-3. Giới hạn và điều kiện — 10.000 nhà khoa học đầu tiên. Hết 12 tháng, gia hạn theo giá lúc đó.
-4. Đo lường đề xuất — Mục tiêu giả định là nộp đơn sớm. Đo tỷ lệ nộp đơn trong 14 ngày.
+3. Giới hạn và điều kiện — 10.000 nhà khoa học đầu tiên, mỗi gói 1–25 ghế. Hết 12 tháng, gia hạn theo giá lúc đó.
+4. Đo lường đề xuất — Tỷ lệ nhóm được mời nộp đơn trong 14 ngày kể từ khi nhận lời mời.
 
 **Lời nói**
 
@@ -192,9 +192,9 @@ Nếu hôm nay miễn phí, tuần sau vẫn miễn phí thì mình có lý do g
 
 Ở đây, đăng ký nghĩa là nộp đơn. Trưởng nhóm nghiên cứu ở trường đại học hoặc viện phi lợi nhuận xác nhận nơi công tác và mô tả nghiên cứu. Anthropic xét duyệt trong khoảng năm đến bảy ngày làm việc, rồi nhóm mới thêm được thành viên. Nhóm đồ án của sinh viên không mặc nhiên được hưởng ưu đãi này.
 
-Đợt đầu chỉ dành cho 10 nghìn nhà khoa học qua xác minh, và chương trình có thể đóng bất cứ lúc nào. Chính giới hạn suất khiến người ta muốn đăng ký ngay. Hết 12 tháng, gói tự tiếp tục theo giá lúc đó nếu không hủy.
+Đợt đầu chỉ dành cho 10 nghìn nhà khoa học qua xác minh, mỗi gói từ 1 đến 25 ghế, và chương trình có thể đóng bất cứ lúc nào. Chính giới hạn suất khiến người ta muốn đăng ký ngay. Hết 12 tháng, gói tự tiếp tục theo giá lúc đó nếu không hủy.
 
-Nếu mục tiêu là khuyến khích đăng ký sớm, nhóm em đề xuất đo bao nhiêu phần trăm phòng nghiên cứu được mời nộp đơn trong 14 ngày. Còn nếu trường muốn mua 600 tài khoản, chỉ biết giá đã đủ chưa?
+Nếu mục tiêu là khuyến khích đăng ký sớm, nhóm em đề xuất gửi lời mời cho các phòng nghiên cứu đủ điều kiện, rồi đo bao nhiêu phần trăm trong số được mời nộp đơn trong 14 ngày kể từ khi nhận lời mời. Hiện chương trình chỉ nhận đơn trực tiếp, nên lời mời là đề xuất của nhóm. Còn nếu trường muốn mua 600 tài khoản, chỉ biết giá đã đủ chưa?
 
 **Tư liệu** T1 mục 2.3, A7. Dùng như ví dụ lịch sử, không mời lớp đăng ký. Giá thường 20 USD lấy từ trang chương trình, còn 0 USD và các điều kiện lấy từ điều khoản.
 
@@ -407,7 +407,7 @@ Vì thế, với một tổ chức phải cân nhắc nhiều bên, nhóm em ch�
 
 **Tư liệu** T1 câu hỏi cuối mục 2.4, A8, A10, A12. Mười trường và giới hạn thời gian do nhóm đặt ra để thảo luận. Buổi hướng dẫn chung trong ví dụ là truyền thông một tới nhiều, chưa có tư vấn riêng.
 
-## 18 · Mỗi công cụ cần một cách đo riêng · 1:35
+## 18 · Mỗi công cụ cần một cách đo riêng · 1:40
 
 **Trên màn hình**
 
@@ -417,13 +417,13 @@ Mỗi mục tiêu cần một cách đo phù hợp.
 |---|---|
 | Quảng cáo | Tỷ lệ nhớ đúng thương hiệu và lời hứa |
 | PR | Tỷ lệ hiểu đúng cam kết trước và sau truyền thông |
-| Kích thích tiêu thụ | Tỷ lệ nộp đơn trong 14 ngày |
+| Kích thích tiêu thụ | Tỷ lệ nhóm được mời nộp đơn trong 14 ngày kể từ khi nhận lời mời |
 | Bán hàng cá nhân | Tỷ lệ ký hợp đồng sau tư vấn |
 | Marketing trực tiếp và trực tuyến | Tỷ lệ đặt hẹn và tham dự |
 
 **Lời nói**
 
-Chưa thể nói vậy. Mười trường đến nghe và một trường đồng ý thử là hai kết quả khác nhau. Nếu cùng muốn biết phương án nào bán được hàng, mình phải theo dõi xem bao nhiêu trường ký hợp đồng và đội bán hàng đã tốn bao nhiêu giờ tư vấn.
+Chưa thể nói vậy. Mười trường đến nghe và một trường đồng ý thử là hai kết quả khác nhau. Nếu cùng muốn biết phương án nào bán được hàng, mình phải theo dõi xem bao nhiêu trường ký hợp đồng và đội bán hàng đã tốn bao nhiêu giờ tư vấn. Ưu đãi ở trang 8 cũng có cách đo riêng: tỷ lệ nhóm được mời nộp đơn trong 14 ngày kể từ khi nhận lời mời.
 
 Quảng cáo cũng vậy. Mình có 11% nhớ đã thấy quảng cáo Claude trong Super Bowl, khi được đưa danh sách hãng. Mình cũng biết lượt tải tăng khoảng 32%. Nhưng đến giờ vẫn chưa biết bao nhiêu người nhớ đúng cả tên Claude lẫn lời hứa của hãng.
 
