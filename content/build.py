@@ -39,7 +39,7 @@ specs=[
 ('Đánh giá hiệu quả','green','T1 A4 A5 A6','1 1 1 1','Đo đúng hành động|Ghi nhớ|So sánh hai phiên bản|Lợi nhuận'),
 ('Làm tốt và chưa tốt','rose','A2 A3 A4 A7 A13 A14 A11','1 1 1 1 1','Nhất quán lời hứa|Truyền miệng nội bộ|Ghi nhớ còn thấp|Rủi ro lời hứa|Ưu đãi lệch kênh'),
 ('Kết luận và bài học','lilac','T1','1 1 1 1','Tóm tắt|Chọn công cụ|Một lời hứa|Đo đúng mục tiêu'),
-('Kết luận','dark','T1 A14','1 1 2','Kể lại trải nghiệm|Tài sản thương hiệu|Cảm ơn và trao đổi')]
+('Kết luận','dark','T1 A14','1 1 2','Rủ bạn thử|Tài sản thương hiệu|Cảm ơn và trao đổi')]
 slides=[]
 for i,(piece,(section,theme,refs,sizes,labels)) in enumerate(zip(script,specs,strict=True)):
     _,title,time=piece.splitlines()[0].split(' · ')
@@ -160,3 +160,7 @@ for i,s in enumerate(slides,1):
     reading.append('</section>')
 reading.append('</html>')
 (dist/'loi-thoai.html').write_text('\n'.join(reading))
+
+# Tạo lại bản web công khai cho GitHub Pages.
+import runpy
+runpy.run_path(str(root/'build_site.py'))

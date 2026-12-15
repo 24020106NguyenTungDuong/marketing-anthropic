@@ -325,7 +325,7 @@ const slides = [
     ]
   },
   {
-    "title": "Tối nay, bạn sẽ kể gì với nhóm đồ án?",
+    "title": "Bạn sẽ giới thiệu Claude với bạn bè thế nào?",
     "section": "Kết luận",
     "theme": "dark",
     "refs": [
@@ -333,7 +333,7 @@ const slides = [
       "A14"
     ],
     "labels": [
-      "Kể lại trải nghiệm",
+      "Rủ bạn thử",
       "Tài sản thương hiệu",
       "Cảm ơn và trao đổi"
     ]

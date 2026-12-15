@@ -496,23 +496,22 @@ Bài học ba: đo từng công cụ theo đúng mục tiêu. Số người nh�
 
 **Tư liệu** Tổng hợp từ các trang 3–19. Vai trò từng công cụ theo trang 14. Kết luận dựa trên nguồn công khai. Chưa phải xếp hạng hiệu quả kinh doanh.
 
-## 21 · Tối nay, bạn sẽ kể gì với nhóm đồ án? · 1:25
+## 21 · Bạn sẽ giới thiệu Claude với bạn bè thế nào? · 1:20
 
 **Trên màn hình**
 
-“Có một quảng cáo về đôi lót giày buồn cười lắm.”
+- Rủ bạn thử Claude trên một việc thật: một đoạn mã, một bài cần đọc, một câu hỏi đang cần giải.
+- Kể điều bạn ấy tự kiểm chứng được: Claude gợi ý gì, kết quả ra sao. Lời giới thiệu như vậy góp phần tạo tài sản thương hiệu.
 
-Hay bạn sẽ kể Claude đã hứa điều gì và bạn đã thử ra sao?
-
-Người dùng góp phần tạo tài sản thương hiệu khi chia sẻ trải nghiệm có thể kiểm chứng.
+Cảm ơn cô và các bạn!
 
 **Lời nói**
 
-Quay lại bài lập trình lúc đầu. Nếu tối nay bạn cùng nhóm hỏi “Claude có gì hay mà cậu bảo tớ thử?”, em có thể kể chuyện đôi lót giày. Nhưng có lẽ điều bạn ấy muốn xem nhất là đoạn mã đã sai ở đâu, Claude gợi ý gì và sau khi sửa thì kết quả ra sao.
+Trước khi kết thúc, nhóm em có một lời đề nghị nhỏ. Nếu thấy Claude hữu ích, các bạn thử rủ một người bạn dùng Claude cho một việc thật mà bạn ấy đang cần làm, như một đoạn mã hay một bài cần đọc. Sau đó cùng xem Claude gợi ý gì và kết quả ra sao.
 
-Các kỹ sư ở Money Forward đã làm một việc tương tự. Khi người dùng chia sẻ trải nghiệm để đồng nghiệp tự kiểm chứng, họ giúp người khác biết đến thương hiệu và có thêm căn cứ để tin. Đó là một cách khách hàng góp phần tạo nên tài sản thương hiệu. Cộng đồng và báo chí cũng có thể lên tiếng khi trải nghiệm khác với lời hứa. Lúc ấy, cách doanh nghiệp phản hồi sẽ ảnh hưởng đến uy tín lâu dài.
+Các kỹ sư ở Money Forward đã làm đúng như vậy. Khi người dùng chia sẻ trải nghiệm để đồng nghiệp tự kiểm chứng, họ giúp người khác biết đến thương hiệu và có thêm căn cứ để tin. Đó là một cách khách hàng góp phần tạo nên tài sản thương hiệu. Cộng đồng và báo chí cũng có thể lên tiếng khi trải nghiệm khác với lời hứa. Lúc ấy, cách doanh nghiệp phản hồi sẽ ảnh hưởng đến uy tín lâu dài.
 
-Một đoạn phim có thể khiến em muốn thử Claude. Để cả trường quyết định mua, người phụ trách còn cần biết chi phí và ai sẽ quản lý tài khoản. Bài học nhóm em rút ra là trước khi chọn công cụ xúc tiến, hãy hỏi xem người mình muốn thuyết phục còn băn khoăn điều gì.
+Một quảng cáo có thể khiến người ta muốn thử. Nhưng để một tổ chức quyết định mua, người phụ trách còn cần biết chi phí và ai sẽ quản lý tài khoản. Bài học nhóm em rút ra là trước khi chọn công cụ xúc tiến, hãy hỏi xem người mình muốn thuyết phục còn băn khoăn điều gì.
 
 Nhóm em cảm ơn cô và các bạn đã lắng nghe. Chúng em xin mời cô và các bạn đặt câu hỏi ạ.
 

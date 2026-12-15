@@ -32,6 +32,12 @@ Chỉnh lời thoại trong `content/01-bai-trinh-bay.md`, tư liệu trong `con
 
 Các trang web, ảnh chụp và phim gốc giữ ngôn ngữ của đơn vị phát hành. Lời dẫn, phần diễn giải, biểu đồ và thảo luận dùng tiếng Việt.
 
+## Bản web công khai (GitHub Pages)
+
+Thư mục `docs` là bản trình chiếu dành cho người xem: chỉ có trang chiếu, mục lục và tài liệu tham khảo. Không có lời thoại, kịch bản người trình bày hay câu hỏi dự kiến, và phím N không làm gì. Phim mở đầu vẫn có phụ đề tiếng Việt.
+
+`python3 content/build.py` tự tạo lại `docs` qua `content/build_site.py`, nên không sửa tay trong `docs`. Để bật trang: đẩy nhánh `main` lên GitHub, vào Settings → Pages, chọn Deploy from a branch, nhánh `main`, thư mục `/docs`. Trang sẽ có địa chỉ dạng `https://<tên-tài-khoản>.github.io/marketing-anthropic/`.
+
 ## Đăng bản nháp cho nhóm nhận xét
 
 Chạy `py content/build.py` rồi `py content/stage_artifact.py` để tạo thư mục `.artifact` (không đưa vào git). Thư mục này giống `dist` nhưng bỏ ảnh không dùng, thêm nhãn "Bản nháp · cập nhật" và vá phần phim nhúng không chạy được trong khung bảo mật. Sau đó đăng lại các tệp trong `.artifact` lên trang đã có, giữ nguyên liên kết. Nhắc Claude "đăng lại bản nháp" là đủ.
