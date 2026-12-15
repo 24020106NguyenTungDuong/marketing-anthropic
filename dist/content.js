@@ -185,6 +185,38 @@ const slides = [
     ]
   },
   {
+    "title": "Quảng cáo là công cụ thành công nhất",
+    "section": "Công cụ thành công nhất",
+    "theme": "dark",
+    "refs": [
+      "A2",
+      "A4",
+      "A5",
+      "A6",
+      "A15"
+    ],
+    "labels": [
+      "Tiêu chí",
+      "Thị trường",
+      "Ngành công nhận",
+      "Giới hạn"
+    ]
+  },
+  {
+    "title": "Vai trò, mục tiêu và nhịp phối hợp",
+    "section": "Vai trò và mục tiêu",
+    "theme": "lilac",
+    "refs": [
+      "T1"
+    ],
+    "labels": [
+      "Đầu hành trình",
+      "Giữa hành trình",
+      "Cuối hành trình",
+      "Kéo và đẩy"
+    ]
+  },
+  {
     "title": "Thư hứa giải đáp chuyện chuyển khoa, buổi gặp lại chỉ nói về giá?",
     "section": "Truyền thông marketing tích hợp",
     "theme": "rose",
@@ -198,6 +230,23 @@ const slides = [
       "Lời mời và buổi gặp",
       "Phim và bài công bố",
       "Ưu đãi và email"
+    ]
+  },
+  {
+    "title": "Công cụ nào phù hợp với sản phẩm, khách hàng và định vị?",
+    "section": "Độ phù hợp",
+    "theme": "green",
+    "refs": [
+      "A3",
+      "A7",
+      "A8",
+      "A10",
+      "A16"
+    ],
+    "labels": [
+      "Sản phẩm",
+      "Khách hàng",
+      "Định vị"
     ]
   },
   {
@@ -218,6 +267,25 @@ const slides = [
     ]
   },
   {
+    "title": "Anthropic phối hợp tốt và chưa tốt ở đâu?",
+    "section": "Làm tốt và chưa tốt",
+    "theme": "rose",
+    "refs": [
+      "A2",
+      "A3",
+      "A4",
+      "A7",
+      "A13",
+      "A14"
+    ],
+    "labels": [
+      "Nhất quán lời hứa",
+      "Truyền miệng nội bộ",
+      "Ghi nhớ còn thấp",
+      "Rủi ro lời hứa"
+    ]
+  },
+  {
     "title": "Mười trường tham dự hay một trường đồng ý thử?",
     "section": "Đánh giá hiệu quả",
     "theme": "green",
@@ -232,6 +300,20 @@ const slides = [
       "Ghi nhớ",
       "So sánh hai phiên bản",
       "Lợi nhuận"
+    ]
+  },
+  {
+    "title": "Kết luận và bài học",
+    "section": "Kết luận và bài học",
+    "theme": "lilac",
+    "refs": [
+      "T1"
+    ],
+    "labels": [
+      "Tóm tắt",
+      "Chọn công cụ",
+      "Một lời hứa",
+      "Đo đúng mục tiêu"
     ]
   },
   {
@@ -385,6 +467,22 @@ const sources = {
     "Nghiên cứu tình huống Money Forward do Anthropic công bố.",
     [
       "https://claude.com/customers/money-forward"
+    ]
+  ],
+  "A15": [
+    "Cannes Lions",
+    "MediaPost, 26/06/2026. Hai quảng cáo Super Bowl của Claude giành Film Grand Prix tại Cannes Lions 2026.",
+    [
+      "https://www.mediapost.com/publications/article/416145/day-5-cannes-lions-awards-two-claude-sb-ads-win-f.html",
+      "https://creative.salon/articles/features/cannes-lions-2026-winners-friday-26-june"
+    ]
+  ],
+  "A16": [
+    "Quản trị Anthropic",
+    "Anthropic công bố cấu trúc công ty lợi ích công cộng, quỹ Long-Term Benefit Trust và chính sách mở rộng có trách nhiệm.",
+    [
+      "https://www.anthropic.com/news/the-long-term-benefit-trust",
+      "https://www.anthropic.com/responsible-scaling-policy"
     ]
   ],
   "V1": [

@@ -27,12 +27,13 @@ const movie=()=>`<figure class="film"><div class="screen" id="movie"><img src="m
 const grid=(rows)=>`<div class="matrix">${rows.map(([label,text,n],i)=>`<div data-select="${n}" data-reveal="${n}">${rows.findIndex(r=>r[2]===n)===i?spot(n):'<span></span>'}<b>${label}</b><span>${text}</span></div>`).join('')}</div>`;
 const terminal=(lines,start=0)=>`<div class="terminal"><small>Hội thoại giả định</small>${lines.map(([who,words],i)=>`<div class="turn" data-reveal="${i+start}">${spot(i+start)}<div><b>${who}</b><p><span class="ghost">${words}</span><span class="reply" data-text="${words}"></span></p></div></div>`).join('')}</div>`;
 const groups=[
- ['Bài giảng','T1 T2','3, 4, 8, 12','Chương 9 và năm quyết định quảng cáo.'],
- ['Phim và cam kết','V1 A1 A2 A3','1, 4, 7, 13','Câu chuyện đôi lót giày và phản hồi của báo chí.'],
- ['Khảo sát và lượt tải','A4 A5 A6','5, 6, 15','Ipsos đo ghi nhớ. Appfigures ước tính lượt tải.'],
- ['Ưu đãi nghiên cứu','A7','8, 13','Giá, giới hạn và điều khoản gia hạn.'],
- ['Khách hàng tổ chức','A8 A9 A12 A13 A14 V2','9, 10, 14','Tư vấn riêng và trường hợp Money Forward.'],
- ['Website và email','A10 A11','11, 12','Hội thảo và bản tin cho lập trình viên.']
+ ['Bài giảng','T1 T2','3, 4, 8, 12, 14','Chương 9 và năm quyết định quảng cáo.'],
+ ['Phim và cam kết','V1 A1 A2 A3','1, 4, 7, 15','Câu chuyện đôi lót giày và phản hồi của báo chí.'],
+ ['Khảo sát và lượt tải','A4 A5 A6','5, 6, 13, 19','Ipsos đo ghi nhớ. Appfigures ước tính lượt tải.'],
+ ['Ưu đãi nghiên cứu','A7','8, 15, 16','Giá, giới hạn và điều khoản gia hạn.'],
+ ['Khách hàng tổ chức','A8 A9 A12 A13 A14 V2','9, 10, 17, 18','Tư vấn riêng và trường hợp Money Forward.'],
+ ['Website và email','A10 A11','11, 12, 16','Hội thảo và bản tin cho lập trình viên.'],
+ ['Giải thưởng và quản trị','A15 A16','13, 16','Cannes Lions 2026 và cơ cấu công ty lợi ích công cộng.']
 ];
 const num=x=>x.toLocaleString('vi-VN');
 function plot(g){
@@ -59,12 +60,17 @@ function body(){
  case 9:return split(row(0,'Đồng nghiệp chia sẻ','Một nhóm nhỏ thử Claude Code để rà soát mã.')+row(1,'Hơn 200 kỹ sư khác xin dùng','Họ đã xem đồng nghiệp chia sẻ kết quả trên kênh nội bộ.')+row(2,'Tháng 7 triển khai rộng','Tháng 8 mới tập huấn cùng Anthropic.')+row(3,'Truyền miệng trong tổ chức','Người dùng có thể ảnh hưởng tới quyết định mua.'),`<figure><div class="screen"><img src="media/demo-preview.webp" alt="Minh họa cách dùng Claude Code"><video muted playsinline controls hidden src="media/claude-code-demo.mp4"></video></div><figcaption>Minh họa Claude Code · <button data-photo="ky-su.png">Xem bài gốc ↗</button></figcaption></figure>`);
  case 10:return split(row(0,'Marketing trực tuyến','Khách truy cập trang hội thảo và điền biểu mẫu để xem bản ghi.')+row(1,'Marketing trực tiếp','Lập trình viên đăng ký nhận bản tin hằng tháng qua email.')+row(2,'Vì sao email thuộc cả hai nhóm?','Email được gửi qua Internet đến từng người đã đăng ký. Hãng có thể theo dõi phản hồi của họ.'),'<div class="swap">'+caption('hoi-thao.png','Hội thảo về triển khai Claude')+caption('ban-tin.png','Bản tin dành cho lập trình viên')+'</div>');
  case 11:return split(`<div class="mail"><small>Hai tiêu đề cho cùng một lời mời</small>${row(0,'A','Mời trường trao đổi về Claude')}<p><b>B</b> Giảng viên chuyển khoa, ai đổi quyền truy cập Claude?</p></div>`,row(1,'Đối tượng và mục tiêu','Mời cán bộ công nghệ đã đồng ý nhận thư đặt lịch tư vấn cho trường.')+row(2,'Thử nghiệm','Chia ngẫu nhiên theo trường. Chỉ thay tiêu đề.')+row(3,'Đánh giá','Đo tỷ lệ đặt lịch trong 14 ngày, rồi theo dõi số trường tham dự và ký hợp đồng.')+'<button class="doc" data-photo="quy-trinh.png">Bốn bước trong bài giảng ↗</button>');
- case 12:return row(0,'Thư mời và buổi gặp','Nếu thư mời nói về quyền truy cập mà buổi tư vấn chỉ bàn về giá, bạn sẽ nghĩ sao?')+split(`<div data-reveal="1">${row(1,'Quảng cáo và PR','Phim đặt vấn đề. Bài công bố giải thích cam kết về lời khuyên của Claude.')}</div>`,`<div data-reveal="2">${row(2,'Ưu đãi và email','Thư xác nhận nhắc lại giá. Hết 12 tháng, gói tự gia hạn theo giá lúc đó nếu không hủy.')}</div>`);
- case 13:return row(0,'Bạn ưu tiên mục tiêu nào?','Mười trường hỏi về quyền truy cập. Một trường sắp quyết định mua 600 tài khoản.')+split(row(1,'A. Hướng dẫn chung','Tổ chức một buổi trực tuyến cho cả mười trường.',0),row(2,'B. Tư vấn riêng','Cùng trường sắp mua 600 tài khoản lên kế hoạch dùng thử.',0))+row(3,'So sánh thế nào?','Mười trường tham dự hay một trường đồng ý thử?');
- case 14:return grid([['Bán hàng cá nhân','Tỷ lệ ký hợp đồng sau tư vấn.',0],['Trực tiếp và trực tuyến','Tỷ lệ đặt hẹn và tham dự.',0],['Quảng cáo','Tỷ lệ nhớ đúng thương hiệu và lời hứa.',1],['Quan hệ công chúng','Tỷ lệ hiểu đúng cam kết trước và sau truyền thông.',1],['Kích thích tiêu thụ','Tỷ lệ nộp đơn trong 14 ngày từ khi nhận lời mời.',1]])+split(row(2,'Thử hai bản phim','Chỉ thay thời điểm tên Claude xuất hiện.'),row(3,'Đo lợi nhuận tăng thêm','So với nhóm đối chứng và trừ chi phí.'));
- case 15:return split('<h1>Tối nay, bạn sẽ kể gì với nhóm đồ án?</h1>'+row(0,'“Có một quảng cáo về đôi lót giày buồn cười lắm.”')+row(1,'Hay bạn sẽ kể mình đã thử Claude ra sao?','Khi bạn bè tự kiểm chứng được điều bạn kể, họ có thêm lý do để tin Claude.'),`<div class="bye">${spot(2)}<h2 data-reveal="2">Cảm ơn cô và các bạn!</h2></div>`);
- case 16:return `<div class="library">${groups.map(([name,ids,pages,desc],i)=>`<button data-group="${i}"><small>Trang ${pages}</small><b>${name}</b><p>${desc}</p><u>Xem nguồn ↗</u></button>`).join('')}</div>`;
- case 17:return row(0,'33% − 11% = 22 điểm phần trăm','Chênh lệch giữa Gemini và Claude trong khảo sát của Ipsos về tỷ lệ nhớ quảng cáo khi có gợi ý sau Super Bowl LX.')+row(1,'(148.000 − 112.000) / 112.000 ≈ 32%','Lượt tải Claude trên iOS và Android tại Mỹ từ 08–10/02 so với 05–07/02/2026, theo ước tính của Appfigures.')+row(2,'Hai con số trả lời hai câu hỏi khác nhau','Khảo sát đo mức độ ghi nhớ. Lượt tải cho thấy hành vi thay đổi, nhưng chưa xác định được nguyên nhân.');
+ case 12:return split(row(0,'Tiêu chí','Mục tiêu rõ và có kết quả công bố bên ngoài.')+row(1,'Thị trường','Hạng 41 lên hạng 7 trên App Store Mỹ. Lượt tải Mỹ tăng khoảng 32%.')+row(2,'Ngành công nhận','Film Grand Prix tại Cannes Lions 2026.')+row(3,'Giới hạn','Tỷ lệ nhớ có gợi ý chỉ 11%. Chưa có số liệu lợi nhuận.'),`<div class="result" data-select="1" data-reveal="1"><div class="number">41 → 7</div><b>hạng của Claude trên App Store Mỹ</b><p>TechCrunch, 13/02/2026. Opus 4.6 ra mắt cùng tuần.</p></div>`);
+ case 13:return grid([['Quảng cáo','Làm người xem nhớ lời hứa.',0],['Quan hệ công chúng','Làm công chúng tin lời hứa.',0],['Marketing trực tiếp và trực tuyến','Nhận phản hồi, đặt lịch.',1],['Kích thích tiêu thụ','Tạo lý do dùng thử sớm.',1],['Bán hàng cá nhân','Giải đáp yêu cầu riêng để đi đến hợp đồng.',2]])+row(3,'Kéo và đẩy','Quảng cáo và PR kéo người dùng tìm đến. Bán hàng cá nhân đẩy tổ chức đến quyết định.');
+ case 14:return row(0,'Thư mời và buổi gặp','Nếu thư mời nói về quyền truy cập mà buổi tư vấn chỉ bàn về giá, bạn sẽ nghĩ sao?')+split(`<div data-reveal="1">${row(1,'Quảng cáo và PR','Phim đặt vấn đề. Bài công bố giải thích cam kết về lời khuyên của Claude.')}</div>`,`<div data-reveal="2">${row(2,'Ưu đãi và email','Thư xác nhận nhắc lại giá. Hết 12 tháng, gói tự gia hạn theo giá lúc đó nếu không hủy.')}</div>`);
+ case 15:return split(row(0,'Sản phẩm','Công cụ AI cần thử, tích hợp, quản lý tài khoản. Hợp với ưu đãi dùng thử, hội thảo kỹ thuật và tư vấn riêng.')+row(1,'Khách hàng','Cá nhân xem và thử. Nhóm nghiên cứu cần ưu đãi. Trường và doanh nghiệp cần tư vấn.')+row(2,'Định vị','Không quảng cáo trong cuộc trò chuyện. Quảng cáo và PR cùng giải thích lời hứa ấy.'),caption('cam-ket.webp','Cam kết của Anthropic ngày 04/02/2026'));
+ case 16:return row(0,'Bạn ưu tiên mục tiêu nào?','Mười trường hỏi về quyền truy cập. Một trường sắp quyết định mua 600 tài khoản.')+split(row(1,'A. Hướng dẫn chung','Tổ chức một buổi trực tuyến cho cả mười trường.',0),row(2,'B. Tư vấn riêng','Cùng trường sắp mua 600 tài khoản lên kế hoạch dùng thử.',0))+row(3,'So sánh thế nào?','Mười trường tham dự hay một trường đồng ý thử?');
+ case 17:return split('<small>Làm tốt</small>'+row(0,'Lời hứa nhất quán','Phim và bài công bố cùng một cam kết. Điều khoản nêu rõ giá và gia hạn.')+row(1,'Tận dụng truyền miệng','Người dùng nội bộ giới thiệu trước khi đội bán hàng vào.'),'<small>Chưa tốt</small>'+row(2,'Ghi nhớ còn thấp','Tỷ lệ nhớ có gợi ý chỉ 11%.')+row(3,'Lời hứa dễ bị chất vấn','Đối thủ phản hồi. Chưa tách được tác động của từng công cụ.'));
+ case 18:return grid([['Bán hàng cá nhân','Tỷ lệ ký hợp đồng sau tư vấn.',0],['Trực tiếp và trực tuyến','Tỷ lệ đặt hẹn và tham dự.',0],['Quảng cáo','Tỷ lệ nhớ đúng thương hiệu và lời hứa.',1],['Quan hệ công chúng','Tỷ lệ hiểu đúng cam kết trước và sau truyền thông.',1],['Kích thích tiêu thụ','Tỷ lệ nộp đơn trong 14 ngày từ khi nhận lời mời.',1]])+split(row(2,'Thử hai bản phim','Chỉ thay thời điểm tên Claude xuất hiện.'),row(3,'Đo lợi nhuận tăng thêm','So với nhóm đối chứng và trừ chi phí.'));
+ case 19:return row(0,'Kết luận','Quảng cáo thu hút chú ý. PR tạo niềm tin. Ưu đãi và nội dung trực tuyến giúp dùng thử. Bán hàng cá nhân chốt hợp đồng.')+row(1,'1. Chọn công cụ theo trở ngại của người mua','Chưa biết thì quảng cáo. Chưa tin thì PR. Còn băn khoăn riêng thì tư vấn.')+row(2,'2. Phối hợp bằng một lời hứa nhất quán','Công cụ càng nhiều, lời hứa càng phải giống nhau.')+row(3,'3. Đo theo đúng mục tiêu','Số người nhớ, lượt tải và hợp đồng là ba câu hỏi khác nhau.');
+ case 20:return split('<h1>Tối nay, bạn sẽ kể gì với nhóm đồ án?</h1>'+row(0,'“Có một quảng cáo về đôi lót giày buồn cười lắm.”')+row(1,'Hay bạn sẽ kể mình đã thử Claude ra sao?','Khi bạn bè tự kiểm chứng được điều bạn kể, họ có thêm lý do để tin Claude.'),`<div class="bye">${spot(2)}<h2 data-reveal="2">Cảm ơn cô và các bạn!</h2></div>`);
+ case 21:return `<div class="library">${groups.map(([name,ids,pages,desc],i)=>`<button data-group="${i}"><small>Trang ${pages}</small><b>${name}</b><p>${desc}</p><u>Xem nguồn ↗</u></button>`).join('')}</div>`;
+ case 22:return row(0,'33% − 11% = 22 điểm phần trăm','Chênh lệch giữa Gemini và Claude trong khảo sát của Ipsos về tỷ lệ nhớ quảng cáo khi có gợi ý sau Super Bowl LX.')+row(1,'(148.000 − 112.000) / 112.000 ≈ 32%','Lượt tải Claude trên iOS và Android tại Mỹ từ 08–10/02 so với 05–07/02/2026, theo ước tính của Appfigures.')+row(2,'Hai con số trả lời hai câu hỏi khác nhau','Khảo sát đo mức độ ghi nhớ. Lượt tải cho thấy hành vi thay đổi, nhưng chưa xác định được nguyên nhân.');
  }
 }
 const headings=[
@@ -77,9 +83,14 @@ const headings=[
  null,['Vì sao các kỹ sư muốn thử Claude Code?','Theo nghiên cứu tình huống Money Forward do Anthropic công bố.'],
  ['Đọc trang web hay đăng ký nhận thư?',''],
  ['Bạn sẽ mở thư nào?','Thử nghiệm do nhóm đề xuất cho người phụ trách công nghệ của trường.'],
+ ['Quảng cáo là công cụ thành công nhất','Chọn theo hai tiêu chí: mục tiêu rõ và kết quả được công bố bên ngoài.'],
+ ['Vai trò và mục tiêu của từng công cụ','Sắp theo hành trình của người mua. Kéo người dùng đến, đẩy tổ chức đi tiếp.'],
  ['Lời hứa có nhất quán không?','Truyền thông marketing tích hợp (IMC) qua những lần tiếp xúc với cùng một nhóm khách hàng.'],
+ ['Công cụ nào phù hợp?','Đối chiếu với sản phẩm, khách hàng mục tiêu và định vị thương hiệu.'],
  ['Hướng dẫn chung hay tư vấn riêng?','Tình huống giả định · Đội bán hàng chỉ đủ thời gian thực hiện một phương án.'],
+ ['Anthropic phối hợp tốt và chưa tốt ở đâu?','Đánh giá của nhóm dựa trên nguồn công khai.'],
  ['Mười trường tham dự hay một trường dùng thử?','Chỉ số nhóm đề xuất cho từng mục tiêu.'],
+ ['Kết luận và bài học','Cách chọn và phối hợp công cụ xúc tiến hỗn hợp.'],
  null,['Tài liệu tham khảo',''],['Cách đọc số liệu','']
 ];
 function showFilmContext(){
@@ -203,7 +214,7 @@ function render(last=false){
  const s=slides[pos],h=headings[pos];
  $('deck').className=s.theme;
  $('deck').dataset.page=pos+1;
- stage.innerHTML=`<section>${pos&&pos!==15?'<div class="prompt">claude ❯ <span id="focusLabel"></span>▍</div>':''}${h?`<div class="heading">${pos===16?spot(0):''}<h1>${h[0]}</h1></div>${h[1]?'<p class="lead">'+h[1]+'</p>':''}`:''}<div class="main">${body()}</div></section>`;
+ stage.innerHTML=`<section>${pos&&pos!==20?'<div class="prompt">claude ❯ <span id="focusLabel"></span>▍</div>':''}${h?`<div class="heading">${pos===21?spot(0):''}<h1>${h[0]}</h1></div>${h[1]?'<p class="lead">'+h[1]+'</p>':''}`:''}<div class="main">${body()}</div></section>`;
  if($('playFilm')){ $('playFilm').onclick=film; $('exitFilm').onclick=stopMedia; }
  claudeModel.setSlide(pos,last)
 }

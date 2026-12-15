@@ -1,8 +1,8 @@
 # Chính sách xúc tiến hỗn hợp của Anthropic đối với Claude
 
-Bản nội dung cho bài trình chiếu web bằng tiếng Việt. Mỗi mục có phần **Trên màn hình**, **Lời nói** và chỉ dẫn riêng cho nhóm. Mã T, A và G dẫn tới [tư liệu và nguồn](02-tu-lieu.md). Dành 23 phút cho 16 trang, tính cả đoạn phim, phần đóng vai và các lượt trao đổi ngắn. Dành thêm 2 phút cho câu hỏi. Các mốc thời gian dùng để tập nói.
+Bản nội dung cho bài trình chiếu web bằng tiếng Việt. Trang 13, 14, 16, 18 và 20 bổ sung để trả lời đủ từng mục của đề. Mỗi mục có phần **Trên màn hình**, **Lời nói** và chỉ dẫn riêng cho nhóm. Mã T, A và G dẫn tới [tư liệu và nguồn](02-tu-lieu.md). Dành khoảng 28 phút cho 21 trang, tính cả đoạn phim, phần đóng vai và các lượt trao đổi ngắn. Dành thêm 2 phút cho câu hỏi. Các mốc thời gian dùng để tập nói.
 
-**Luận điểm của nhóm.** Công cụ chủ đạo thay đổi theo trở ngại của người mua. Quảng cáo và PR cùng giải thích điểm khác biệt của Claude với công chúng. Trong tổ chức, người dùng có thể chủ động thuyết phục đồng nghiệp trước khi nhân viên bán hàng tham gia. Nhóm ưu tiên tư vấn cá nhân ở khâu giải quyết yêu cầu riêng để đi đến hợp đồng phức tạp. Đây là đánh giá về sự phù hợp, chưa phải xếp hạng hiệu quả kinh doanh.
+**Luận điểm của nhóm.** Công cụ chủ đạo thay đổi theo trở ngại của người mua. Quảng cáo và PR cùng giải thích điểm khác biệt của Claude với công chúng. Trong tổ chức, người dùng có thể chủ động thuyết phục đồng nghiệp trước khi nhân viên bán hàng tham gia. Nhóm ưu tiên tư vấn cá nhân ở khâu giải quyết yêu cầu riêng để đi đến hợp đồng phức tạp. Quảng cáo là công cụ thành công nhất về thu hút chú ý, còn bán hàng cá nhân là công cụ chủ đạo ở bước quyết định mua. Đây là đánh giá về sự phù hợp, chưa phải xếp hạng hiệu quả kinh doanh.
 
 ## 01 · Bạn nhớ điều gì sau đoạn phim? · 1:40
 
@@ -299,7 +299,53 @@ Nếu nhận thư B rồi đặt lịch, các bạn muốn nghe câu trả lời
 
 **Tư liệu** T1 sơ đồ cuối Chương 9, A10. Tiêu đề, thời hạn và phép thử là đề xuất. Không có kết quả giả định.
 
-## 13 · Thư hứa giải đáp chuyện chuyển khoa, buổi gặp lại chỉ nói về giá? · 1:25
+## 13 · Quảng cáo là công cụ thành công nhất · 1:00
+
+**Trên màn hình**
+
+Công cụ thành công nhất: **quảng cáo**
+
+- Tiêu chí. Mục tiêu rõ và có kết quả công bố bên ngoài.
+- Thị trường. Hạng 41 lên hạng 7 trên App Store Mỹ. Lượt tải Mỹ tăng khoảng 32%.
+- Ngành công nhận. Film Grand Prix tại Cannes Lions 2026.
+- Giới hạn. Tỷ lệ nhớ có gợi ý chỉ 11%. Chưa có số liệu lợi nhuận.
+
+**Lời nói**
+
+Đề bài yêu cầu chọn một công cụ thành công nhất. Nhóm em xét hai điều kiện. Công cụ phải có mục tiêu rõ, và kết quả phải được công bố bởi bên ngoài doanh nghiệp. Theo hai điều kiện ấy, nhóm chọn quảng cáo.
+
+Bằng chứng đầu tiên đến từ thị trường. Theo TechCrunch, ứng dụng Claude từ hạng 41 lên hạng 7 trên App Store của Mỹ, hạng cao nhất từ trước đến nay. Appfigures ước tính lượt tải tại Mỹ tăng khoảng 32% trong ba ngày sau trận đấu.
+
+Bằng chứng thứ hai đến từ ngành quảng cáo. Tại Cannes Lions 2026, hai phim trong chiến dịch này giành giải Film Grand Prix. Phản hồi của CEO OpenAI cũng được báo chí đưa tin, nên thông điệp được nhắc lại ngoài các khung giờ quảng cáo.
+
+Thành công này có giới hạn. Chỉ 11% người được hỏi nhớ đã thấy quảng cáo Claude khi có gợi ý, thấp nhất trong bốn thương hiệu. Opus 4.6 ra mắt cùng tuần và chưa có số liệu lợi nhuận. Vì vậy nhóm gọi quảng cáo là công cụ thành công nhất về thu hút chú ý, chưa phải về lợi nhuận.
+
+**Tư liệu** A2, A4, A5, A6, A15. Chọn công cụ theo tiêu chí của nhóm. Không suy ra quảng cáo tạo ra lượt tải vì Opus 4.6 ra mắt cùng tuần. Giải thưởng là đánh giá của ngành, không phải kết quả bán hàng.
+
+## 14 · Vai trò, mục tiêu và nhịp phối hợp · 1:05
+
+**Trên màn hình**
+
+Năm công cụ theo hành trình của người mua
+
+- **Quảng cáo** làm người xem nhớ lời hứa. **PR** làm công chúng tin lời hứa.
+- **Marketing trực tiếp và trực tuyến** nhận phản hồi. **Kích thích tiêu thụ** tạo lý do dùng thử sớm.
+- **Bán hàng cá nhân** giải đáp yêu cầu riêng để đi đến hợp đồng.
+- Kéo: quảng cáo, PR. Đẩy: bán hàng cá nhân.
+
+**Lời nói**
+
+Sau khi xem từng công cụ, nhóm em tóm lại vai trò và mục tiêu của chúng theo hành trình của người mua. Quảng cáo và PR đứng ở đầu hành trình. Quảng cáo có mục tiêu là để người xem nhớ lời hứa. PR giúp công chúng tin lời hứa ấy.
+
+Giữa hành trình, marketing trực tiếp và trực tuyến nhận phản hồi, chẳng hạn đăng ký xem hội thảo hay đặt lịch tư vấn. Kích thích tiêu thụ cho người quan tâm một lý do để dùng thử sớm.
+
+Cuối hành trình, bán hàng cá nhân giải đáp yêu cầu riêng của tổ chức để đi đến hợp đồng và mở rộng sử dụng.
+
+Có thể chia thành hai hướng. Quảng cáo, PR và nội dung trực tuyến kéo người dùng tìm đến Claude. Đội bán hàng đẩy các tổ chức đi tiếp đến quyết định mua. Hai hướng chỉ phối hợp tốt khi cùng nói một lời hứa, nên nhóm sang phần nhất quán thông điệp.
+
+**Tư liệu** T1 mục 1.1–1.2 và 2. Thứ tự theo hành trình là phân tích của nhóm, không phải quy trình Anthropic công bố. Hai hướng kéo và đẩy là cách phân loại của nhóm.
+
+## 15 · Thư hứa giải đáp chuyện chuyển khoa, buổi gặp lại chỉ nói về giá? · 1:25
 
 **Trên màn hình**
 
@@ -320,7 +366,25 @@ Vậy khi nào có thể giải thích chung cho nhiều người, khi nào cầ
 
 **Tư liệu** T1 mục 1.1–1.2, A1–A3, A7 mục 5. Thư xác nhận có chức năng dịch vụ và duy trì quan hệ. Không coi mọi email giao dịch là lời chào bán.
 
-## 14 · Chỉ còn một buổi chiều, đội bán hàng nên làm gì? · 1:45
+## 16 · Công cụ nào phù hợp với sản phẩm, khách hàng và định vị? · 1:05
+
+**Trên màn hình**
+
+- **Sản phẩm.** Công cụ AI cần thử, tích hợp và quản lý tài khoản. Hợp với dùng thử, hội thảo kỹ thuật và tư vấn riêng.
+- **Khách hàng.** Cá nhân cần xem và thử. Nhóm nghiên cứu cần ưu đãi. Trường và doanh nghiệp cần tư vấn.
+- **Định vị.** Lời hứa là không quảng cáo trong cuộc trò chuyện. Quảng cáo và PR cùng giải thích lời hứa ấy.
+
+**Lời nói**
+
+Trước hết là sản phẩm. Claude là công cụ AI mà người dùng phải thử mới biết có hợp hay không, và một tổ chức còn phải tính chuyện tích hợp và quản lý tài khoản. Vì thế Anthropic có ưu đãi để thử, có hội thảo kỹ thuật và trang liên hệ cho các giao dịch phức tạp.
+
+Tiếp theo là khách hàng. Một sinh viên chỉ cần xem phim, đọc bài và tải thử. Nhóm nghiên cứu quan tâm đến giá, nên ưu đãi có điều kiện hợp với họ. Còn trường học hay doanh nghiệp có nhiều bên cùng duyệt, nên cần nhân viên tư vấn ngồi lại với từng bên.
+
+Cuối cùng là định vị. Anthropic hứa Claude là không gian để suy nghĩ, không chèn quảng cáo vào cuộc trò chuyện. Phim châm biếm và bài công bố cùng nói lời hứa đó. Hãng còn là công ty lợi ích công cộng có Long-Term Benefit Trust và công bố chính sách mở rộng có trách nhiệm, nên lời hứa có cơ chế để người ngoài kiểm tra.
+
+**Tư liệu** A3, A7, A8, A10, A16. Việc ghép công cụ với khách hàng là phân tích của nhóm. Cơ cấu quản trị là thông tin do Anthropic công bố, không phải đánh giá độc lập.
+
+## 17 · Chỉ còn một buổi chiều, đội bán hàng nên làm gì? · 1:45
 
 **Trên màn hình**
 
@@ -341,11 +405,37 @@ Nếu cuối buổi chiều mình muốn cả mười trường đều biết c�
 
 Còn nếu ưu tiên giúp trường đang cân nhắc 600 tài khoản đi đến quyết định, nhóm em chọn B. Điểm trường còn vướng là phòng công nghệ và từng khoa sẽ phối hợp ra sao. Nhân viên có thể ngồi cùng hai bên để thống nhất cách thử.
 
-Vì thế, ở bước trước khi ký hợp đồng này, nhóm em chọn bán hàng cá nhân làm công cụ chủ đạo. Nhưng nếu phương án A có mười trường tham dự, còn B có một trường đồng ý thử, liệu mình có thể nói A hiệu quả gấp mười lần không?
+Vì thế, với một tổ chức phải cân nhắc nhiều bên, nhóm em chọn bán hàng cá nhân làm công cụ chủ đạo. Công cụ này trả lời những băn khoăn riêng mà quảng cáo hay email không trả lời được, và chốt được hợp đồng. Quảng cáo và PR mở đường nhưng không thay được bước này. Nhóm phân biệt hai điều. Quảng cáo là công cụ thành công nhất về thu hút chú ý. Bán hàng cá nhân là công cụ chủ đạo ở bước quyết định mua. Nhưng nếu phương án A có mười trường tham dự, còn B có một trường đồng ý thử, liệu mình có thể nói A hiệu quả gấp mười lần không?
 
 **Tư liệu** T1 câu hỏi cuối mục 2.4, A8, A10, A12. Mười trường và giới hạn thời gian do nhóm đặt ra để thảo luận. Buổi hướng dẫn chung trong ví dụ là truyền thông một tới nhiều, chưa có tư vấn riêng.
 
-## 15 · Mười trường tham dự hay một trường đồng ý thử? · 1:45
+## 18 · Anthropic phối hợp tốt và chưa tốt ở đâu? · 1:05
+
+**Trên màn hình**
+
+**Làm tốt**
+
+- Lời hứa nhất quán. Phim và bài công bố cùng một cam kết. Điều khoản nêu rõ giá và gia hạn.
+- Tận dụng truyền miệng. Người dùng nội bộ giới thiệu trước khi đội bán hàng vào.
+
+**Chưa tốt**
+
+- Ghi nhớ còn thấp. Tỷ lệ nhớ có gợi ý chỉ 11%.
+- Lời hứa dễ bị chất vấn. Đối thủ phản hồi và chưa tách được tác động của từng công cụ.
+
+**Lời nói**
+
+Điểm đầu tiên nhóm đánh giá tốt là sự nhất quán. Bài công bố ra ngày 4 tháng 2, bốn ngày trước trận đấu, và nhắc lại đúng cam kết mà phim kể. Với nhóm nghiên cứu, điều khoản và thư xác nhận nêu rõ giá và điều kiện gia hạn. Ở mỗi nơi, người nhận đều biết hãng hứa điều gì.
+
+Điểm tốt thứ hai là tận dụng truyền miệng trong tổ chức. Theo mô tả của Anthropic, người dùng nội bộ thường đi trước và đội kinh doanh hỗ trợ mở rộng sau đó. Ở Money Forward, hơn 200 kỹ sư tự xin dùng Claude Code. Cách này giúp đội bán hàng tập trung vào những tổ chức đã quan tâm.
+
+Điểm chưa tốt thứ nhất là ghi nhớ. Phim được giải thưởng nhưng chỉ 11% người nhớ đã thấy quảng cáo Claude khi có gợi ý. Chi tiết đôi lót giày có thể lấn át tên thương hiệu.
+
+Điểm chưa tốt thứ hai là rủi ro của lời hứa. Phim châm biếm khiến đối thủ phản hồi, và người xem có thể hiểu sai cách họ đặt quảng cáo. Ngoài ra, dữ liệu công khai chưa cho phép tách tác động của quảng cáo, PR hay ưu đãi lên doanh số, nên ta chưa biết sự phối hợp hiệu quả đến đâu.
+
+**Tư liệu** A2, A3, A4, A7, A13, A14. Nhận định tốt và chưa tốt là đánh giá của nhóm dựa trên nguồn công khai, không dựa trên dữ liệu nội bộ.
+
+## 19 · Mười trường tham dự hay một trường đồng ý thử? · 1:45
 
 **Trên màn hình**
 
@@ -371,7 +461,29 @@ Theo nhóm em, chi tiết đôi lót giày vừa là điểm hay, vừa là rủ
 
 **Tư liệu** T1 mục 2.1, A4–A6, bảng đo trong hồ sơ tư liệu. Các chỉ số trong bảng là đề xuất.
 
-## 16 · Tối nay, bạn sẽ kể gì với nhóm đồ án? · 1:20
+## 20 · Kết luận và bài học · 1:00
+
+**Trên màn hình**
+
+Anthropic ghép năm công cụ thành một hành trình.
+
+1. **Chọn công cụ theo trở ngại của người mua.**
+2. **Phối hợp bằng một lời hứa nhất quán.**
+3. **Đo từng công cụ theo đúng mục tiêu của nó.**
+
+**Lời nói**
+
+Xin tóm tắt phần phân tích. Anthropic dùng quảng cáo để thu hút chú ý, PR để tạo niềm tin, ưu đãi và nội dung trực tuyến để người quan tâm thử, và bán hàng cá nhân để đi đến hợp đồng với tổ chức. Quảng cáo là công cụ thành công nhất về thu hút chú ý. Bán hàng cá nhân là công cụ chủ đạo ở bước quyết định mua.
+
+Bài học thứ nhất là chọn công cụ theo trở ngại của người mua. Người mua chưa biết thì cần quảng cáo, chưa tin thì cần PR, còn băn khoăn riêng thì cần tư vấn.
+
+Bài học thứ hai là phối hợp bằng một lời hứa nhất quán. Công cụ càng nhiều thì lời hứa càng phải giống nhau ở mọi lần tiếp xúc.
+
+Bài học thứ ba là đo từng công cụ theo đúng mục tiêu. Số người nhớ, số lượt tải và số hợp đồng là ba câu hỏi khác nhau, không thể dùng số này để kết luận cho số kia.
+
+**Tư liệu** Tổng hợp từ các trang 3–19. Kết luận dựa trên nguồn công khai. Chưa phải xếp hạng hiệu quả kinh doanh.
+
+## 21 · Tối nay, bạn sẽ kể gì với nhóm đồ án? · 1:20
 
 **Trên màn hình**
 
@@ -395,6 +507,6 @@ Nhóm em cảm ơn cô và các bạn đã lắng nghe. Chúng em xin mời cô 
 
 ## Phụ lục sau phần nói
 
-**17 · Tài liệu tham khảo.** Dùng danh mục T1–T2 và A1–A14 trong [hồ sơ tư liệu](02-tu-lieu.md). Giữ liên kết của từng trang để có thể mở đúng bằng chứng khi được hỏi.
+**22 · Tài liệu tham khảo.** Dùng danh mục T1–T2 và A1–A14 trong [hồ sơ tư liệu](02-tu-lieu.md). Giữ liên kết của từng trang để có thể mở đúng bằng chứng khi được hỏi.
 
-**18 · Cách đọc số liệu.** Dùng G1–G2. Câu hỏi và câu trả lời dự phòng chỉ nằm trong lời thoại riêng của người trình bày.
+**23 · Cách đọc số liệu.** Dùng G1–G2. Câu hỏi và câu trả lời dự phòng chỉ nằm trong lời thoại riêng của người trình bày.

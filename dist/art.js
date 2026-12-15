@@ -14,7 +14,7 @@ const claudeModel = (() => {
     const scale=Math.min(w/150,h/115)*1.04;
     const moving=flight?.playState==='running',j=reduced.matches?0:t*.001;
     const typing=(slide===1||slide===8||slide===11)&&!moving;
-    const waving=!reduced.matches&&!moving&&!typing&&(slide===15||t<waveUntil||j%6>4.4);
+    const waving=!reduced.matches&&!moving&&!typing&&(slide===20||t<waveUntil||j%6>4.4);
     const pointing=!moving && ([4,5,7,14].includes(slide));
     const beat=Math.floor(j*6)%2,bob=moving?-2:Math.round(Math.sin(j*3)*1.5);
     ctx.resetTransform();ctx.clearRect(0,0,canvas.width,canvas.height);
@@ -81,7 +81,7 @@ const claudeModel = (() => {
   }
   function visit(i,jump=true){
     active=i;
-    button.title=(slide===15||slide===slides.length-1)&&i===stops.length-1?'Bấm để về trang đầu':'Bấm để sang ý tiếp theo';
+    button.title=(slide===20||slide===slides.length-1)&&i===stops.length-1?'Bấm để về trang đầu':'Bấm để sang ý tiếp theo';
     button.setAttribute('aria-label',button.title);
     stops.forEach((s,n)=>s.classList.toggle('active-stop',n===i));
     syncBeat(i,stops.length);
@@ -98,7 +98,7 @@ const claudeModel = (() => {
   button.onpointerdown=e=>{if(e.button===0){drag=[e.clientX,e.clientY];suppressClick=false;button.setPointerCapture(e.pointerId)}};
   button.onpointermove=e=>{if(drag&&Math.hypot(e.clientX-drag[0],e.clientY-drag[1])>7){suppressClick=true;waveUntil=performance.now()+1800;schedule()}};
   button.onlostpointercapture=()=>drag=null;
-  button.onclick=e=>{if(!suppressClick||e.detail===0){if((slide===15||slide===slides.length-1)&&active===stops.length-1)go(0);else advance(1)}suppressClick=false};
+  button.onclick=e=>{if(!suppressClick||e.detail===0){if((slide===20||slide===slides.length-1)&&active===stops.length-1)go(0);else advance(1)}suppressClick=false};
   return {setSlide(i,last=false){
     slide=i;resize.disconnect();resize.observe(deck);stops=Array.from(deck.querySelectorAll('main [data-step]')).sort((a,b)=>a.dataset.step-b.dataset.step);
     stops.forEach(s=>resize.observe(s));
