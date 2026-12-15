@@ -21,7 +21,7 @@ sources['V2']=['Claude Code','Đoạn minh họa thao tác với Claude Code, kh
 specs=[
 ('Mở đầu','rose','A1 A2 A3 V1','1 1 1','Xem phim|Bạn nhớ gì?|Lời hứa của Claude'),
 ('Tình huống tại UET','', 'T1 A7 A8','1 1 2','Tìm lỗi|Cả nhóm dùng thử|Ai duyệt mua?'),
-('Chương 9 · Xúc tiến hỗn hợp','green','T1','1 1 2','Một trang web|Mục tiêu của từng công cụ|Phối hợp nhất quán'),
+('Chương 9 · Xúc tiến hỗn hợp','green','T1','1 1 1 1 1 2','Quảng cáo|Quan hệ công chúng|Kích thích tiêu thụ|Bán hàng cá nhân|Trực tiếp và trực tuyến|Phối hợp nhất quán'),
 ('Quảng cáo','dark','T1 T2 A1 A2 V1','1 1 1 1','Mục tiêu|Ngân sách|Thông điệp và phương tiện|Đo lường'),
 ('Đo lường quảng cáo','', 'A4','1 1 1 1 2','Gợi ý tên thương hiệu|ChatGPT|Copilot|Claude|Nhớ đúng lời hứa?'),
 ('Đo lường quảng cáo','rose','A5 A6 A2','1 3 2','Ba ngày đầu|Ba ngày kế tiếp|Vì sao lượt tải tăng?'),

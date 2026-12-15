@@ -38,8 +38,11 @@ const slides = [
       "T1"
     ],
     "labels": [
-      "Một trang web",
-      "Mục tiêu của từng công cụ",
+      "Quảng cáo",
+      "Quan hệ công chúng",
+      "Kích thích tiêu thụ",
+      "Bán hàng cá nhân",
+      "Trực tiếp và trực tuyến",
       "Phối hợp nhất quán"
     ]
   },

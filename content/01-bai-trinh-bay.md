@@ -62,11 +62,17 @@ Xúc tiến hỗn hợp cần giữ lời hứa nhất quán ở mỗi lần ti�
 
 **Lời nói**
 
-Giả sử cả nhóm mở cùng một trang web. Một bạn đọc bài giải thích vì sao Claude không chèn quảng cáo vào câu trả lời. Đó là một hoạt động quan hệ công chúng, hay PR. Bạn khác đăng ký nhận email. Từ đó, hãng có thể liên hệ trực tiếp với bạn ấy. Còn nếu thấy ưu đãi sắp hết hạn và quyết định đăng ký ngay, mình đang thấy tác dụng của kích thích tiêu thụ.
+Chương 9 chia xúc tiến hỗn hợp thành năm nhóm công cụ, mỗi công cụ lo một việc riêng. Đầu tiên là quảng cáo. Doanh nghiệp trả tiền để đưa cùng một lời hứa đến thật đông người, như phim Super Bowl mình vừa xem.
 
-Cũng là giới thiệu Claude, nhưng mỗi công cụ lo một việc riêng. Phim Super Bowl đưa lời hứa đến đông người. Khi một tổ chức cần triển khai từ vài trăm tài khoản, nhân viên bán hàng phải hỏi xem họ đang gặp khó khăn gì. Ví dụ thật của Anthropic nằm ngay dưới từng công cụ, và mình sẽ đi qua lần lượt.
+Thứ hai là quan hệ công chúng, hay PR. Khi một bạn đọc bài Anthropic giải thích vì sao Claude không chèn quảng cáo vào câu trả lời, bạn ấy đang tiếp xúc với PR. Mục tiêu là giải thích cam kết và tạo niềm tin.
 
-Chương 9 gọi việc phối hợp những công cụ này là xúc tiến hỗn hợp. Doanh nghiệp vừa muốn thuyết phục khách hàng mua và sử dụng sản phẩm, vừa cần giữ quan hệ lâu dài với công chúng. Một yêu cầu của truyền thông marketing tích hợp, hay IMC, là khách hàng vẫn hiểu cùng một lời hứa dù đọc ở đâu hay nghe từ ai.
+Thứ ba là kích thích tiêu thụ. Nếu thấy ưu đãi sắp hết suất và quyết định đăng ký ngay, mình đang thấy tác dụng của nó: cho khách hàng lý do hành động sớm.
+
+Thứ tư là bán hàng cá nhân. Khi một tổ chức cần triển khai vài trăm tài khoản, nhân viên bán hàng phải hỏi xem họ đang gặp khó khăn gì rồi điều chỉnh đề xuất.
+
+Thứ năm là marketing trực tiếp và trực tuyến. Khi một bạn đăng ký nhận email, hãng có thể liên hệ trực tiếp với bạn ấy và biết bạn ấy có phản hồi hay không. Ví dụ thật của Anthropic nằm ngay dưới từng công cụ, và mình sẽ đi qua lần lượt.
+
+Phối hợp những công cụ này gọi là xúc tiến hỗn hợp. Doanh nghiệp vừa muốn thuyết phục khách hàng mua và sử dụng sản phẩm, vừa cần giữ quan hệ lâu dài với công chúng. Một yêu cầu của truyền thông marketing tích hợp, hay IMC, là khách hàng vẫn hiểu cùng một lời hứa dù đọc ở đâu hay nghe từ ai.
 
 Cuối buổi, nhóm em sẽ chọn ra công cụ thành công nhất, công cụ chủ đạo, cách đo hiệu quả và bài học. Giờ mình bắt đầu với quảng cáo, qua đoạn phim vừa rồi nhé.
 
