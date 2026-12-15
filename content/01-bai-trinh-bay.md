@@ -157,52 +157,54 @@ Vì vậy, câu nhóm em có thể bảo vệ là “Lượt tải Claude tại 
 
 **Tư liệu** G2, A2, A5–A6. Hai khoảng đều có thể đã tiếp xúc chiến dịch.
 
-## 07 · Quảng cáo cho Claude khác gì quảng cáo trong Claude? · 1:45
+## 07 · Quảng cáo cho Claude khác gì quảng cáo trong Claude? · 1:50
 
 **Trên màn hình**
 
-Trong bài *Claude is a space to think* ngày 04/02/2026, Anthropic cam kết
+Bài giảng nêu năm chức năng PR. Nhóm có dẫn chứng cho ba chức năng.
 
-- Không đặt liên kết tài trợ cạnh cuộc trò chuyện.
-- Không để nhà quảng cáo chi phối câu trả lời.
-
-Công khai chính sách an toàn (RSP) và cơ cấu công ty lợi ích công cộng.
-- Phim châm biếm AI chèn quảng cáo, OpenAI phản hồi. Theo OpenAI, quảng cáo trong ChatGPT hiện bên dưới câu trả lời, tách riêng và có nhãn. Chỉ gói Free và Go có thể thấy.
+- **Truyền thông doanh nghiệp** — Bài *Claude is a space to think* ngày 04/02/2026: không đặt liên kết tài trợ cạnh cuộc trò chuyện, không để nhà quảng cáo chi phối câu trả lời. Công khai chính sách an toàn (RSP) và cơ cấu công ty lợi ích công cộng.
+- **Quảng bá sản phẩm** — Bài công bố Claude Opus 4.6 ngày 05/02/2026, cùng tuần Super Bowl.
+- **Quan hệ báo chí** — TechCrunch đưa tin và đăng phản hồi của OpenAI. Theo OpenAI, quảng cáo trong ChatGPT hiện bên dưới câu trả lời, tách riêng và có nhãn. Chỉ gói Free và Go có thể thấy.
 
 **Lời nói**
 
 Đến đây mình có thể trả lời câu hỏi đầu giờ. Khi xem YouTube, mình biết đoạn phim đang quảng cáo cho Claude. Còn khi hỏi Claude vì sao bài lập trình chạy sai, mình muốn nhận được lời giải thích cho lỗi đó. Anthropic cam kết nhà quảng cáo sẽ không chi phối câu trả lời hay đặt liên kết tài trợ bên cạnh cuộc trò chuyện.
 
-Bài công bố này là một ví dụ về truyền thông doanh nghiệp trong PR. Người dùng biết mình có thể kỳ vọng điều gì. Báo chí cũng có căn cứ để kiểm tra xem công ty có giữ lời hay không.  Anthropic còn công khai chính sách mở rộng có trách nhiệm, gọi tắt là RSP, cùng cơ cấu công ty lợi ích công cộng để người ngoài kiểm tra.
+Bài giảng nêu năm chức năng của PR, nhóm em tìm được dẫn chứng cho ba. Thứ nhất là truyền thông doanh nghiệp: bài công bố này cho người dùng biết mình có thể kỳ vọng điều gì. Anthropic còn công khai chính sách mở rộng có trách nhiệm, gọi tắt là RSP, cùng cơ cấu công ty lợi ích công cộng để người ngoài kiểm tra.
 
-Nhưng báo chí có thể đặt câu hỏi ngược lại. TechCrunch đăng cả phản hồi của OpenAI. Trang trợ giúp của OpenAI mô tả quảng cáo trong ChatGPT hiện ở khung riêng bên dưới câu trả lời, có nhãn, và OpenAI khẳng định nhà quảng cáo không tác động được vào nội dung câu trả lời. Hiện chỉ gói Free và Go có thể thấy. Đây là mô tả của chính OpenAI. Nếu người xem tưởng đối thủ thực sự trả lời như nhân vật trong phim, câu chuyện sẽ chuyển sang việc Anthropic mô tả đối thủ có công bằng hay không.
+Thứ hai là quảng bá sản phẩm. Ngày 5 tháng 2, Anthropic công bố mô hình Opus 4.6 trên trang tin của hãng. Đây chính là sự kiện cùng tuần mà mình vừa nhắc khi xét lượt tải.
+
+Thứ ba là quan hệ báo chí. Báo chí có căn cứ để kiểm tra xem công ty có giữ lời hay không, nhưng cũng có thể đặt câu hỏi ngược lại. TechCrunch đăng cả phản hồi của OpenAI. Trang trợ giúp của OpenAI mô tả quảng cáo trong ChatGPT hiện ở khung riêng bên dưới câu trả lời, có nhãn, và OpenAI khẳng định nhà quảng cáo không tác động được vào nội dung câu trả lời. Hiện chỉ gói Free và Go có thể thấy. Đây là mô tả của chính OpenAI. Nếu người xem tưởng đối thủ thực sự trả lời như nhân vật trong phim, câu chuyện sẽ chuyển sang việc Anthropic mô tả đối thủ có công bằng hay không.
 
 Giờ giả sử em đã yên tâm dùng thử. Bạn cùng nhóm vẫn đang đợi em trả lời câu hỏi về chi phí.
 
-**Tư liệu** T1 mục 2.2, A2–A3, A16–A17. Tách phát ngôn của hãng khỏi đánh giá độc lập.
+**Tư liệu** T1 mục 2.2, A2–A3, A6, A16–A17. Tách phát ngôn của hãng khỏi đánh giá độc lập. Hai chức năng còn lại trong bài giảng là vận động hành lang và tư vấn ban lãnh đạo: nhóm chưa có nguồn nên không nói tới. Nếu được hỏi, trả lời đúng như vậy.
 
-## 08 · Nếu giá là 0 đô, vì sao phải đăng ký sớm? · 1:35
+## 08 · Nếu giá là 0 đô, vì sao phải đăng ký sớm? · 1:40
 
 **Trên màn hình**
 
 Claude Team cho nhà khoa học, điều khoản ngày 27/08/2026
 
-1. Ưu đãi từ đâu ra — Anthropic giảm phí ghế Standard từ 20 USD xuống 0 USD mỗi tháng, trong 12 tháng.
-2. Đăng ký là gì — Trưởng nhóm nghiên cứu nộp đơn xác minh, duyệt trong 5–7 ngày làm việc.
-3. Giới hạn và điều kiện — 10.000 nhà khoa học đầu tiên, mỗi gói 1–25 ghế. Hết 12 tháng, gia hạn theo giá lúc đó.
-4. Đo lường đề xuất — Tỷ lệ nhóm được mời nộp đơn trong 14 ngày kể từ khi nhận lời mời.
+Theo bốn bước kích thích tiêu thụ trong bài giảng
+
+1. Mục tiêu — Thu hút khách hàng tổ chức tiềm năng: nhóm nghiên cứu dùng thử sớm.
+2. Hình thức — Giảm phí ghế Standard từ 20 USD xuống 0 USD mỗi tháng, trong 12 tháng.
+3. Chương trình — Trưởng nhóm nộp đơn, duyệt 5–7 ngày làm việc. 10.000 suất, mỗi gói 1–25 ghế. Hết 12 tháng, gia hạn theo giá lúc đó.
+4. Đo lường (đề xuất) — Tỷ lệ nhóm được mời nộp đơn trong 14 ngày kể từ khi nhận lời mời.
 
 **Lời nói**
 
-Nếu hôm nay miễn phí, tuần sau vẫn miễn phí thì mình có lý do gì để đăng ký ngay? Đó là điểm phân biệt giá thường xuyên với kích thích tiêu thụ. Lấy ví dụ gói Claude Team cho nhà khoa học của Anthropic. Giá thường của một ghế Standard là 20 đô mỗi tháng, còn theo ưu đãi, ghế này 0 đô trong 12 tháng.
+Nếu hôm nay miễn phí, tuần sau vẫn miễn phí thì mình có lý do gì để đăng ký ngay? Đó là điểm phân biệt giá thường xuyên với kích thích tiêu thụ. Bài giảng chia công cụ này thành bốn bước, và nhóm em đi qua từng bước với gói Claude Team cho nhà khoa học. Bước một là mục tiêu: thu hút khách hàng tổ chức tiềm năng, ở đây là các nhóm nghiên cứu, dùng thử Claude sớm.
 
-Ở đây, đăng ký nghĩa là nộp đơn. Trưởng nhóm nghiên cứu ở trường đại học hoặc viện phi lợi nhuận xác nhận nơi công tác và mô tả nghiên cứu. Anthropic xét duyệt trong khoảng năm đến bảy ngày làm việc, rồi nhóm mới thêm được thành viên. Nhóm đồ án của sinh viên không mặc nhiên được hưởng ưu đãi này.
+Bước hai là hình thức, ở đây là giảm giá. Giá thường của một ghế Standard là 20 đô mỗi tháng, còn theo ưu đãi, ghế này 0 đô trong 12 tháng.
 
-Đợt đầu chỉ dành cho 10 nghìn nhà khoa học qua xác minh, mỗi gói từ 1 đến 25 ghế, và chương trình có thể đóng bất cứ lúc nào. Chính giới hạn suất khiến người ta muốn đăng ký ngay. Hết 12 tháng, gói tự tiếp tục theo giá lúc đó nếu không hủy.
+Bước ba là chương trình, tức ai được nhận và nhận thế nào. Trưởng nhóm nghiên cứu ở trường đại học hoặc viện phi lợi nhuận nộp đơn xác minh, Anthropic xét trong khoảng năm đến bảy ngày làm việc. Nhóm đồ án của sinh viên không mặc nhiên được hưởng. Đợt đầu chỉ có 10 nghìn suất, mỗi gói từ 1 đến 25 ghế, và chương trình có thể đóng bất cứ lúc nào. Chính giới hạn suất khiến người ta muốn đăng ký ngay. Hết 12 tháng, gói tự tiếp tục theo giá lúc đó nếu không hủy.
 
-Nếu mục tiêu là khuyến khích đăng ký sớm, nhóm em đề xuất gửi lời mời cho các phòng nghiên cứu đủ điều kiện, rồi đo bao nhiêu phần trăm trong số được mời nộp đơn trong 14 ngày kể từ khi nhận lời mời. Hiện chương trình chỉ nhận đơn trực tiếp, nên lời mời là đề xuất của nhóm. Còn nếu trường muốn mua 600 tài khoản, chỉ biết giá đã đủ chưa?
+Bước bốn là đo lường. Nếu mục tiêu là khuyến khích đăng ký sớm, nhóm em đề xuất gửi lời mời cho các phòng nghiên cứu đủ điều kiện, rồi đo bao nhiêu phần trăm trong số được mời nộp đơn trong 14 ngày kể từ khi nhận lời mời. Hiện chương trình chỉ nhận đơn trực tiếp, nên lời mời là đề xuất của nhóm. Còn nếu trường muốn mua 600 tài khoản, chỉ biết giá đã đủ chưa?
 
-**Tư liệu** T1 mục 2.3, A7. Dùng như ví dụ lịch sử, không mời lớp đăng ký. Giá thường 20 USD lấy từ trang chương trình, còn 0 USD và các điều kiện lấy từ điều khoản.
+**Tư liệu** T1 mục 2.3 (bốn bước và mục tiêu “thu hút khách hàng doanh nghiệp tiềm năng”), A7. Dùng như ví dụ lịch sử, không mời lớp đăng ký. Giá thường 20 USD lấy từ trang chương trình, còn 0 USD và các điều kiện lấy từ điều khoản.
 
 ## 09 · Khi nào Anthropic cần một nhân viên bán hàng? · 1:40
 
@@ -253,11 +255,11 @@ Vậy là trước cả buổi tập huấn, đồng nghiệp đã có thể thu
 
 **Trên màn hình**
 
-Bốn hoạt động thật của Anthropic trên mạng
+Bốn hoạt động thật của Anthropic trên mạng. Bài giảng nêu bốn hình thức trực tuyến: website, email, quảng cáo và khuyến mại trực tuyến, cộng đồng web.
 
-- **Hội thảo trực tuyến** — Buổi trực tuyến và bản ghi. Đăng ký để xem. Trực tuyến.
-- **Bản tin hằng tháng** — Gửi đến email của lập trình viên đã đăng ký. Vừa trực tuyến vừa trực tiếp.
-- **Claude Academy** — Khóa học miễn phí về Claude và AI. Trực tuyến.
+- **Hội thảo trực tuyến** — Buổi trực tuyến và bản ghi. Đăng ký để xem. Website.
+- **Bản tin hằng tháng** — Gửi đến email của lập trình viên đã đăng ký. Email, đồng thời là marketing trực tiếp.
+- **Claude Academy** — Khóa học miễn phí về Claude và AI. Website.
 - **Đại sứ sinh viên** — Câu lạc bộ ở trường, hỗ trợ 3.600 USD, đợt thu 2026 đã đóng. Cộng đồng.
 
 **Lời nói**
@@ -268,7 +270,7 @@ Nếu em mở trang hội thảo của Claude, đọc vài dòng rồi đóng l�
 
 Anthropic còn mở Claude Academy với các khóa học miễn phí về Claude và AI để người dùng tự học trên mạng. Với sinh viên, có chương trình đại sứ và câu lạc bộ Claude ở trường, người được chọn nhận hỗ trợ 3.600 đô. Đợt mùa thu năm nay đã đóng đơn.
 
-Với bản tin, cả hai đều đúng. Trực tuyến vì gửi qua Internet. Trực tiếp vì gửi tới từng người đã đăng ký và theo dõi được phản hồi. Việc em đăng ký xem hội thảo cũng không có nghĩa là em đồng ý nhận bản tin. Theo Chương 9, marketing trực tuyến còn gồm cả việc bán và phân phối sản phẩm trên Internet. Giờ nhóm em mời cả lớp chọn tiêu đề cho một email.
+Với bản tin, cả hai đều đúng. Trực tuyến vì gửi qua Internet. Trực tiếp vì gửi tới từng người đã đăng ký và theo dõi được phản hồi. Việc em đăng ký xem hội thảo cũng không có nghĩa là em đồng ý nhận bản tin. Bài giảng nêu bốn hình thức marketing trực tuyến: website, email, quảng cáo và khuyến mại trực tuyến, cộng đồng web. Phim trên YouTube và ưu đãi nộp đơn trực tuyến ở trang 8 thuộc hình thức thứ ba. Giờ nhóm em mời cả lớp chọn tiêu đề cho một email.
 
 **Tư liệu** T1 phần cuối, A10–A11, A18–A20. Cách nhận diện marketing trực tiếp được nhóm diễn giải từ sơ đồ ra quyết định. Chương trình sinh viên là cộng đồng và đại sứ, không phải marketing trực tiếp theo nghĩa hẹp. Trang Academy không nêu yêu cầu đăng ký hay chứng chỉ.
 
@@ -407,7 +409,7 @@ Tình huống giả định. Mười trường cùng hỏi về quyền truy c�
 
 Bạn ưu tiên mục tiêu nào?
 
-*[Ý cuối]* **Công cụ chủ đạo: bán hàng cá nhân.** Tổ chức có nhiều bên duyệt và yêu cầu riêng. Anthropic tự công bố trong bản cáo bạch 11/2026: một phần lớn doanh thu đến từ khách hàng doanh nghiệp, hãng đang mở rộng đội bán hàng trực tiếp.
+*[Ý cuối]* **Công cụ chủ đạo: bán hàng cá nhân.** Bài giảng: bán hàng cá nhân phổ biến khi hướng tới khách hàng tổ chức, có nhiều bên duyệt và yêu cầu riêng. Thực tế: Anthropic tự công bố trong bản cáo bạch 11/2026 rằng một phần lớn doanh thu đến từ khách hàng doanh nghiệp, hãng đang mở rộng đội bán hàng trực tiếp.
 
 **Lời nói**
 
@@ -419,9 +421,9 @@ Nếu cuối buổi chiều mình muốn cả mười trường đều biết c�
 
 Còn nếu ưu tiên giúp trường đang cân nhắc 600 tài khoản đi đến quyết định, nhóm em chọn B. Điểm trường còn vướng là phòng công nghệ và từng khoa sẽ phối hợp ra sao. Nhân viên có thể ngồi cùng hai bên để thống nhất cách thử.
 
-Vì thế, với một tổ chức phải cân nhắc nhiều bên, nhóm em chọn bán hàng cá nhân làm công cụ chủ đạo. Trong bản cáo bạch tháng 11, Anthropic cho biết một phần lớn doanh thu đến từ khách hàng doanh nghiệp, bán cho doanh nghiệp mất nhiều thời gian hơn bán cho cá nhân, và hãng đang mở rộng đội bán hàng trực tiếp. Quảng cáo và PR mở đường, nhưng câu hỏi riêng của từng tổ chức vẫn cần người trả lời. Nhóm phân biệt hai điều. Quảng cáo là công cụ thành công nhất về thu hút chú ý. Bán hàng cá nhân là công cụ chủ đạo ở bước quyết định mua. Nhưng nếu phương án A có mười trường tham dự, còn B có một trường đồng ý thử, liệu mình có thể nói A hiệu quả gấp mười lần không?
+Vì thế, với một tổ chức phải cân nhắc nhiều bên, nhóm em chọn bán hàng cá nhân làm công cụ chủ đạo. Bài giảng cũng nói công cụ này được dùng phổ biến khi hướng tới khách hàng tổ chức, đúng trường hợp này. Trong bản cáo bạch tháng 11, Anthropic cho biết một phần lớn doanh thu đến từ khách hàng doanh nghiệp, bán cho doanh nghiệp mất nhiều thời gian hơn bán cho cá nhân, và hãng đang mở rộng đội bán hàng trực tiếp. Quảng cáo và PR mở đường, nhưng câu hỏi riêng của từng tổ chức vẫn cần người trả lời. Nhóm phân biệt hai điều. Quảng cáo là công cụ thành công nhất về thu hút chú ý. Bán hàng cá nhân là công cụ chủ đạo ở bước quyết định mua. Nhưng nếu phương án A có mười trường tham dự, còn B có một trường đồng ý thử, liệu mình có thể nói A hiệu quả gấp mười lần không?
 
-**Tư liệu** T1 câu hỏi cuối mục 2.4, A8, A10, A12, A13 mục 1.1.33 và 1.1.35. Cùng tài liệu ghi Claude đến nay lan rộng chủ yếu nhờ người dùng tự giới thiệu, không nhờ một đội bán hàng lớn, nên nói “chủ đạo ở bước quyết định mua”, không nói “chủ đạo ở mọi chặng”. Mười trường và giới hạn thời gian do nhóm đặt ra để thảo luận. Buổi hướng dẫn chung trong ví dụ là truyền thông một tới nhiều, chưa có tư vấn riêng.
+**Tư liệu** T1 mục 2.4 (đặc điểm thứ tư: dùng phổ biến khi hướng tới khách hàng tổ chức) và câu hỏi cuối mục, A8, A10, A12, A13 mục 1.1.33 và 1.1.35. Cùng tài liệu ghi Claude đến nay lan rộng chủ yếu nhờ người dùng tự giới thiệu, không nhờ một đội bán hàng lớn, nên nói “chủ đạo ở bước quyết định mua”, không nói “chủ đạo ở mọi chặng”. Mười trường và giới hạn thời gian do nhóm đặt ra để thảo luận. Buổi hướng dẫn chung trong ví dụ là truyền thông một tới nhiều, chưa có tư vấn riêng.
 
 ## 18 · Mỗi công cụ cần một cách đo riêng · 1:40
 
@@ -502,7 +504,7 @@ Bài học ba: đo từng công cụ theo đúng mục tiêu. Số người nh�
 
 **Tư liệu** Tổng hợp từ các trang 3–19. Vai trò từng công cụ theo trang 14. Kết luận dựa trên nguồn công khai. Chưa phải xếp hạng hiệu quả kinh doanh.
 
-## 21 · Bạn sẽ giới thiệu Claude với bạn bè thế nào? · 1:20
+## 21 · Bạn sẽ giới thiệu Claude với bạn bè thế nào? · 1:15
 
 **Trên màn hình**
 

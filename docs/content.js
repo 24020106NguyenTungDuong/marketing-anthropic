@@ -101,14 +101,15 @@ const slides = [
     "refs": [
       "T1",
       "A3",
+      "A6",
       "A2",
       "A16",
       "A17"
     ],
     "labels": [
-      "Cam kết",
-      "Quan hệ với công chúng",
-      "Rủi ro hiểu lầm"
+      "Truyền thông doanh nghiệp",
+      "Quảng bá sản phẩm",
+      "Quan hệ báo chí"
     ]
   },
   {
@@ -120,10 +121,10 @@ const slides = [
       "A7"
     ],
     "labels": [
-      "Nguồn ưu đãi",
-      "Đăng ký là gì",
-      "Giới hạn",
-      "Đánh giá"
+      "Mục tiêu",
+      "Hình thức",
+      "Chương trình",
+      "Đo lường"
     ]
   },
   {
@@ -171,10 +172,10 @@ const slides = [
       "A20"
     ],
     "labels": [
-      "Đăng ký hội thảo",
-      "Nhận bản tin",
-      "Học trực tuyến",
-      "Đại sứ sinh viên"
+      "Website hội thảo",
+      "Email bản tin",
+      "Website học tập",
+      "Cộng đồng sinh viên"
     ]
   },
   {

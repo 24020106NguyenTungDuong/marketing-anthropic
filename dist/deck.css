@@ -320,3 +320,5 @@ dialog a,dialog b{color:var(--red)}
 [data-page="3"] .tile{padding:.7em .6em .8em;gap:.3em}
 [data-page="3"] .heading~.main{margin-top:2.4vh}
 [data-page="3"] .tiles~*{margin-top:1.6vh}
+.row.verdict p em{font-style:normal;font-weight:700;color:var(--red);margin-right:.4em}
+.row.verdict p+p{margin-top:.3em}

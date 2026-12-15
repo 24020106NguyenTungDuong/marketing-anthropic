@@ -101,8 +101,8 @@ Dùng cùng [kịch bản 21 trang](01-bai-trinh-bay.md) và [bảng dữ liệu
 ## Nhịp tập nói
 
 - Trang 1–3 kết thúc ở 04:20. Đặt câu hỏi và giới thiệu lý thuyết.
-- Trang 4–7 kết thúc ở 10:20. Phân tích quảng cáo, dữ liệu và PR.
-- Trang 8–12 kết thúc ở 17:45. Chuyển sang quyết định mua của tổ chức.
-- Trang 13–16 kết thúc ở 22:40. Công cụ thành công nhất, vai trò, nhất quán và độ phù hợp.
-- Trang 17–21 kết thúc ở 29:55. Công cụ chủ đạo, đánh giá, đo lường, kết luận và bài học.
+- Trang 4–7 kết thúc ở 10:25. Phân tích quảng cáo, dữ liệu và PR.
+- Trang 8–12 kết thúc ở 17:55. Chuyển sang quyết định mua của tổ chức.
+- Trang 13–16 kết thúc ở 22:50. Công cụ thành công nhất, vai trò, nhất quán và độ phù hợp.
+- Trang 17–21 kết thúc ở 30:00. Công cụ chủ đạo, đánh giá, đo lường, kết luận và bài học.
 - Nếu chỉ có 25 phút kể cả hỏi đáp, rút khoảng 5 phút từ phần đóng vai và các câu hỏi phụ ở trang 2, 3, 5, 6, 9, 12 và 17. Giữ nguyên trang 13, 14, 16, 18, 20 vì trả lời trực tiếp đề bài.
