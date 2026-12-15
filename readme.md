@@ -18,13 +18,13 @@ Mở [bài trình chiếu](http://127.0.0.1:8000/) và [kịch bản để đọ
 
 - Dùng ← và → để lùi hoặc tiến từng ý. Nhấn R để về đầu trang hiện tại.
 - Nhấn N trên máy trình bày để mở cửa sổ riêng. Dùng chế độ mở rộng màn hình, chuyển cửa sổ này sang màn hình cá nhân rồi mới nhấn “Hiện lời thoại”. Nhấn Esc để ẩn. Dùng F ở cửa sổ trình chiếu để bật hoặc tắt toàn màn hình.
-- Bấm số trang để mở mục lục. Mở trang 17 để tra cứu tài liệu tham khảo.
+- Bấm tên UET hoặc Anthropic ở góc trên bên trái, hoặc nhấn M để mở mục lục. Mở trang 17 để tra cứu tài liệu tham khảo.
 - Ở trang 1, bấm → sau lời chào để phát phim trong khung trình chiếu với âm lượng trình phát 100%. Nếu trình duyệt chặn tự phát, bấm “Phát có tiếng”. Phụ đề thoại tiếng Việt chạy theo phim. Phim cần Internet. Nhấn Esc hoặc dấu × để về trang chiếu. Bản dịch đầy đủ có trong mục Lời thoại, trang 1.
 - Ở cuối trang 16, bấm Claude để trở về đầu hoặc nhấn → để xem nguồn và phép tính. Câu hỏi dự phòng chỉ có ở phần riêng, trang 18.
 
 ## Chia sẻ với lớp
 
-Bản công khai có nút **Lời thoại** và phím N để mở phần nói theo từng trang. Tệp `dist/loi-thoai.html` chỉ chứa lời nói và phụ đề phim. Chỉ chia sẻ thư mục `dist`. Thư mục `content` chứa kịch bản và ghi chú của nhóm. Máy chủ `serve.py` chỉ chạy trên máy cá nhân và cung cấp thêm kịch bản qua đường dẫn cục bộ. Cửa sổ riêng giúp tránh chiếu nhầm, không phải mật khẩu.
+Bản công khai có liên kết lời thoại trong mục lục và phím N để mở phần nói theo từng trang. Tệp `dist/loi-thoai.html` chỉ chứa lời nói và phụ đề phim. Chỉ chia sẻ thư mục `dist`. Thư mục `content` chứa kịch bản và ghi chú của nhóm. Máy chủ `serve.py` chỉ chạy trên máy cá nhân và cung cấp thêm kịch bản qua đường dẫn cục bộ. Cửa sổ riêng giúp tránh chiếu nhầm, không phải mật khẩu.
 
 ## Cập nhật
 

@@ -179,7 +179,7 @@ function playBeatMedia(){
    v.play().catch(()=>{v.controls=true});
  }
 }
-function syncBeat(i,total){
+function syncBeat(i){
  stopMedia();currentBeat=i;syncPresenter();
  const s=slides[pos],token=++generation;
  if(pos===0&&i===2)showFilmContext();
@@ -188,13 +188,6 @@ function syncBeat(i,total){
  $('chapter').textContent=s.section;
  $('deck').dataset.beat=i;
  if(pos===0)$('openingTitle').textContent=i===2?'Chính sách xúc tiến hỗn hợp':'Bạn nhớ gì sau đoạn phim?';
- $('speech').href='loi-thoai.html#'+(pos+1);
- $('beat').textContent='Ý '+(i+1)+' / '+total;
- $('prev').disabled=!pos&&!i;
- $('next').disabled=pos===slides.length-1&&i===total-1;
- $('progress').style.width=(pos+(i+1)/total)*100/slides.length+'%';
- for(const el of stage.querySelectorAll('[data-reveal]'))el.style.visibility=+el.dataset.reveal<=i?'visible':'hidden';
- for(const el of stage.querySelectorAll('[data-select]'))el.classList.toggle('selected',+el.dataset.select===i);
  if($('focusLabel'))loopTyping($('focusLabel'),s.labels[i],token);
  for(const p of stage.querySelectorAll('.reply')){
   const n=+p.closest('.turn').dataset.reveal;
@@ -208,7 +201,6 @@ function advance(dir){if(!claudeModel.move(dir))go(pos+dir,dir<0)}
 function render(last=false){
  stopMedia();
  const s=slides[pos],h=headings[pos];
- $('count').textContent=String(pos+1).padStart(2,'0')+' / '+slides.length;
  $('deck').className=s.theme;
  $('deck').dataset.page=pos+1;
  stage.innerHTML=`<section>${pos&&pos!==15?'<div class="prompt">claude ❯ <span id="focusLabel"></span>▍</div>':''}${h?`<div class="heading">${pos===16?spot(0):''}<h1>${h[0]}</h1></div>${h[1]?'<p class="lead">'+h[1]+'</p>':''}`:''}<div class="main">${body()}</div></section>`;
@@ -230,6 +222,7 @@ stage.onclick=e=>{
  const target=e.target.closest('.row,.turn,[data-select],.result');
  if(target)claudeModel.select(Number(target.dataset.select??target.querySelector('[data-step]').dataset.step));
 };
+function openSpeech(){window.open('loi-thoai.html#'+(pos+1),'_blank','noopener')}
 // Chỉ gửi số trang và vị trí hiện tại, không nạp lời thoại vào cửa sổ trình chiếu.
 let presenter;
 const localPresentation=location.protocol==='file:'||['localhost','127.0.0.1'].includes(location.hostname);
@@ -237,7 +230,7 @@ function syncPresenter(){
  if(presenter&&!presenter.closed)presenter.postMessage({type:'slide',slide:pos+1,beat:currentBeat},location.protocol==='file:'?'*':location.origin)
 }
 function openPresenter(){
- if(!localPresentation){$('speech').click();return}
+ if(!localPresentation){openSpeech();return}
  if(presenter&&!presenter.closed){syncPresenter();return}
  const path=location.protocol==='file:'?'../content/loi-thoai.html':'loi-thoai.html';
  presenter=window.open(path+'#'+(pos+1)+'.'+currentBeat,'_blank','popup,width=780,height=850');
@@ -246,15 +239,14 @@ window.addEventListener('message',e=>{
  if(!presenter||e.source!==presenter||e.origin!==location.origin)return;
  if(e.data?.type==='advance'&&[1,-1].includes(e.data.direction)&&!panel.open)advance(e.data.direction)
 });
-$('prev').onclick=()=>advance(-1);$('next').onclick=()=>advance(1);
-$('count').onclick=()=>show('Mục lục',slides.map((s,i)=>'<button class="jump" data-go="'+i+'">'+String(i+1).padStart(2,'0')+' · '+s.title+'</button>').join(''));
+$('brand').onclick=()=>show('Mục lục',`<p><a target="_blank" rel="noopener" href="loi-thoai.html#${pos+1}">Đọc lời thoại trang này</a></p>`+slides.map((s,i)=>'<button class="jump" data-go="'+i+'">'+String(i+1).padStart(2,'0')+' · '+s.title+'</button>').join(''));
 $('body').onclick=e=>{const b=e.target.closest('[data-go]');if(b){panel.close();go(+b.dataset.go)}};
-$('close').onclick=()=>panel.close();$('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{show('Toàn màn hình','<p>Chọn chế độ toàn màn hình trong trình đơn của trình duyệt.</p>')}};
+$('close').onclick=()=>panel.close();async function toggleFullscreen(){try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{show('Toàn màn hình','<p>Chọn chế độ toàn màn hình trong trình đơn của trình duyệt.</p>')}};
 document.onkeydown=e=>{if(panel.open||e.target.closest?.("input,textarea,select,[contenteditable]")||e.altKey||e.metaKey||e.ctrlKey)return;const key=e.key.toLowerCase();
  if(stage.querySelector('#movie iframe')){
   if(key==='escape'){stopMedia();return}
   if(key===' '){e.preventDefault();const w=$('movie').querySelector('iframe').contentWindow;w.postMessage({method:'getPaused'},'https://player.vimeo.com');return}
  }
- if(['arrowright','pagedown'].includes(key)||(key===' '&&!e.target.closest('button,a'))){e.preventDefault();if(!e.repeat)advance(1)}else if(['arrowleft','pageup'].includes(key)){e.preventDefault();if(!e.repeat)advance(-1)}else if(key==='r')claudeModel.reset();else if(key==='f')$('full').click();else if(key==='n'&&!e.repeat)openPresenter()};
+ if(['arrowright','pagedown'].includes(key)||(key===' '&&!e.target.closest('button,a'))){e.preventDefault();if(!e.repeat)advance(1)}else if(['arrowleft','pageup'].includes(key)){e.preventDefault();if(!e.repeat)advance(-1)}else if(key==='r')claudeModel.reset();else if(key==='f')toggleFullscreen();else if(key==='m')$('brand').click();else if(key==='n'&&!e.repeat)openPresenter()};
 let touch;stage.ontouchstart=e=>{touch=e.touches.length===1?e.touches[0]:null};stage.ontouchend=e=>{if(!touch)return;const dx=e.changedTouches[0].clientX-touch.clientX,dy=e.changedTouches[0].clientY-touch.clientY;if(Math.abs(dx)>65&&Math.abs(dx)>Math.abs(dy)*1.6)advance(dx<0?1:-1);touch=null};
 window.onhashchange=()=>{pos=hashIndex();render()};render();
