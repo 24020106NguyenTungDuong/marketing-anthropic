@@ -309,3 +309,11 @@ dialog a,dialog b{color:var(--red)}
 .row.verdict{margin-top:2.4vh;background:var(--fill);border:0;border-left:4px solid var(--red);padding:1.4vh .9em}
 .row.verdict b{font-size:1.25em}
 .row.verdict p{color:var(--ink)}
+[data-page="19"] .vgroup+.vgroup{margin-top:2.4vh}
+[data-page="19"] .vrow{display:grid;gap:1.2vw;align-items:stretch}
+[data-page="19"] .vrow.c2{grid-template-columns:1fr 1fr}
+[data-page="19"] .vrow.c3{grid-template-columns:repeat(3,1fr)}
+[data-page="19"] .vrow .vcard{margin-top:0;align-items:flex-start;padding:1.2vh .8em}
+[data-page="19"] .vrow.c3 .vcard .vis{width:4.2vw}[data-page="19"] .heading~.main{margin-top:2vh}[data-page="19"] .colhead{margin-bottom:.3em}
+[data-page="19"] .vrow.c2 .vcard .vis{width:9vw}
+@media(max-width:780px){[data-page="19"] .vrow.c2,[data-page="19"] .vrow.c3{grid-template-columns:1fr}}

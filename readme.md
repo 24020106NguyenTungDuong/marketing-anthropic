@@ -1,6 +1,6 @@
 # Chính sách xúc tiến hỗn hợp của Anthropic đối với Claude
 
-Bài trình bày gồm 21 trang chính trong khoảng 28,5 phút và hai trang phụ lục. Dành thêm 2 phút để trả lời câu hỏi.
+Bài trình bày gồm 21 trang chính trong khoảng 30 phút và hai trang phụ lục. Dành thêm 2 phút để trả lời câu hỏi.
 
 ## Mở bài trình chiếu
 
@@ -28,7 +28,7 @@ Bản công khai có liên kết lời thoại trong mục lục và phím N đ�
 
 ## Cập nhật
 
-Chỉnh lời thoại trong `content/01-bai-trinh-bay.md`, tư liệu trong `content/02-tu-lieu.md`, số liệu trong `content/03-du-lieu.csv`, phụ đề trong `content/05-loi-phim.json`. Chạy `python3 content/build.py` với Python 3.10 trở lên để tạo lại `dist/content.js`, `dist/loi-thoai.html` và `content/loi-thoai.html`. Khi thay đổi số đoạn, cập nhật số đoạn cho từng ý trong `specs` và kiểm tra điểm dừng tương ứng trong `dist/deck.js`.
+Chỉnh lời thoại trong `content/01-bai-trinh-bay.md`, tư liệu trong `content/02-tu-lieu.md`, số liệu trong `content/03-du-lieu.csv`, phụ đề trong `content/05-loi-phim.json`. Câu hỏi dự kiến và gợi ý trả lời nằm trong `content/06-cau-hoi-du-kien.md`, được đưa vào cuối kịch bản riêng của người trình bày, không có trong bản công khai. Chạy `python3 content/build.py` với Python 3.10 trở lên để tạo lại `dist/content.js`, `dist/loi-thoai.html` và `content/loi-thoai.html`. Khi thay đổi số đoạn, cập nhật số đoạn cho từng ý trong `specs` và kiểm tra điểm dừng tương ứng trong `dist/deck.js`.
 
 Các trang web, ảnh chụp và phim gốc giữ ngôn ngữ của đơn vị phát hành. Lời dẫn, phần diễn giải, biểu đồ và thảo luận dùng tiếng Việt.
 

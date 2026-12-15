@@ -1,6 +1,6 @@
 # Chính sách xúc tiến hỗn hợp của Anthropic đối với Claude
 
-Bản nội dung cho bài trình chiếu web bằng tiếng Việt. Trang 13, 14, 16, 19 và 20 bổ sung để trả lời đủ từng mục của đề. Mỗi mục có phần **Trên màn hình**, **Lời nói** và chỉ dẫn riêng cho nhóm. Mã T, A và G dẫn tới [tư liệu và nguồn](02-tu-lieu.md). Dành khoảng 28,5 phút cho 21 trang, tính cả đoạn phim, phần đóng vai và các lượt trao đổi ngắn. Dành thêm 2 phút cho câu hỏi. Các mốc thời gian dùng để tập nói.
+Bản nội dung cho bài trình chiếu web bằng tiếng Việt. Trang 13, 14, 16, 19 và 20 bổ sung để trả lời đủ từng mục của đề. Mỗi mục có phần **Trên màn hình**, **Lời nói** và chỉ dẫn riêng cho nhóm. Mã T, A và G dẫn tới [tư liệu và nguồn](02-tu-lieu.md). Dành khoảng 30 phút cho 21 trang, tính cả đoạn phim, phần đóng vai và các lượt trao đổi ngắn. Dành thêm 2 phút cho câu hỏi. Các mốc thời gian dùng để tập nói.
 
 **Luận điểm của nhóm.** Công cụ chủ đạo thay đổi theo trở ngại của người mua. Quảng cáo và PR cùng giải thích điểm khác biệt của Claude với công chúng. Trong tổ chức, người dùng có thể chủ động thuyết phục đồng nghiệp trước khi nhân viên bán hàng tham gia. Nhóm ưu tiên tư vấn cá nhân ở khâu giải quyết yêu cầu riêng để đi đến hợp đồng phức tạp. Quảng cáo là công cụ thành công nhất về thu hút chú ý, còn bán hàng cá nhân là công cụ chủ đạo ở bước quyết định mua. Đây là đánh giá về sự phù hợp, chưa phải xếp hạng hiệu quả kinh doanh.
 
@@ -401,7 +401,7 @@ Tình huống giả định. Mười trường cùng hỏi về quyền truy c�
 
 Bạn ưu tiên mục tiêu nào?
 
-*[Ý cuối]* **Công cụ chủ đạo: bán hàng cá nhân.** Tổ chức có nhiều bên duyệt và yêu cầu riêng. Theo bản cáo bạch 11/2026, một phần lớn doanh thu đến từ khách hàng doanh nghiệp và hãng đang mở rộng đội bán hàng trực tiếp.
+*[Ý cuối]* **Công cụ chủ đạo: bán hàng cá nhân.** Tổ chức có nhiều bên duyệt và yêu cầu riêng. Anthropic tự công bố trong bản cáo bạch 11/2026: một phần lớn doanh thu đến từ khách hàng doanh nghiệp, hãng đang mở rộng đội bán hàng trực tiếp.
 
 **Lời nói**
 
@@ -443,7 +443,7 @@ Theo nhóm em, chi tiết đôi lót giày vừa là điểm hay, vừa là rủ
 
 **Tư liệu** T1 mục 2.1, A4–A6, bảng đo trong hồ sơ tư liệu. Các chỉ số trong bảng là đề xuất.
 
-## 19 · Anthropic phối hợp tốt và chưa tốt ở đâu? · 1:15
+## 19 · Anthropic phối hợp tốt và chưa tốt ở đâu? · 1:30
 
 **Trên màn hình**
 
@@ -455,7 +455,8 @@ Theo nhóm em, chi tiết đôi lót giày vừa là điểm hay, vừa là rủ
 **Chưa tốt**
 
 - Ghi nhớ còn thấp: 11%. Nên cho tên Claude xuất hiện sớm hơn, rồi đo lại
-- Lời hứa dễ bị chất vấn. Nên đo chung một bộ chỉ số, công khai bằng chứng kiểm chứng được
+- Lời hứa dễ bị chất vấn. Nên đo chung một bộ chỉ số, công khai bằng chứng
+- Ưu đãi lệch kênh trực tuyến: hết suất cho phòng nghiên cứu máy tính, AI, kỹ thuật, chỉ ghi trong phần hỏi đáp. Nên báo hết suất cạnh nút đăng ký, gợi ý gói Team
 
 **Lời nói**
 
@@ -465,9 +466,11 @@ Từ những chỉ số đó, nhóm em đánh giá sự phối hợp. Điểm t�
 
 Điểm chưa tốt thứ nhất là ghi nhớ còn thấp. Phim được giải thưởng nhưng chỉ 11% người nhớ đã thấy quảng cáo Claude trong Super Bowl. Nhóm đề xuất cho tên Claude xuất hiện sớm hơn rồi đo lại.
 
-Điểm chưa tốt thứ hai là lời hứa dễ bị chất vấn. Đối thủ đã phản hồi, và dữ liệu công khai chưa tách được tác động của từng công cụ lên doanh số. Muốn cải thiện, hãng cần đo chung một bộ chỉ số và công khai bằng chứng để người ngoài kiểm tra. Từ những điểm này, nhóm xin kết luận.
+Điểm chưa tốt thứ hai là lời hứa dễ bị chất vấn. Đối thủ đã phản hồi, và dữ liệu công khai chưa tách được tác động của từng công cụ lên doanh số. Muốn cải thiện, hãng cần đo chung một bộ chỉ số và công khai bằng chứng để người ngoài kiểm tra.
 
-**Tư liệu** A2, A3, A4, A7, A13, A14. Nhận định tốt và chưa tốt là đánh giá của nhóm dựa trên nguồn công khai, không dựa trên dữ liệu nội bộ.
+Điểm chưa tốt thứ ba là ưu đãi chưa khớp với kênh trực tuyến. Bản tin, hội thảo và Claude Code thu hút đúng giới kỹ thuật. Nhưng trang ưu đãi cho nhà khoa học ghi đã hết suất cho phòng nghiên cứu khoa học máy tính, AI, khoa học dữ liệu và kỹ thuật, và dòng này chỉ nằm trong phần hỏi đáp. Một phòng nghiên cứu ở UET đọc phần giới thiệu sẽ kỳ vọng sai. Nhóm đề xuất báo hết suất ngay cạnh nút đăng ký và gợi ý gói Team hoặc đội bán hàng cho các nhóm này. Từ những điểm này, nhóm xin kết luận.
+
+**Tư liệu** A2, A3, A4, A7, A10, A11, A13, A14. Thông báo hết suất đọc trên trang chương trình ngày 15/12/2026, trang đổi liên tục nên mở lại trước khi nói. Nhận định tốt và chưa tốt là đánh giá của nhóm dựa trên nguồn công khai, không dựa trên dữ liệu nội bộ.
 
 ## 20 · Kết luận và bài học · 1:00
 

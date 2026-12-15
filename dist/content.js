@@ -299,13 +299,15 @@ const slides = [
       "A4",
       "A7",
       "A13",
-      "A14"
+      "A14",
+      "A11"
     ],
     "labels": [
       "Nhất quán lời hứa",
       "Truyền miệng nội bộ",
       "Ghi nhớ còn thấp",
-      "Rủi ro lời hứa"
+      "Rủi ro lời hứa",
+      "Ưu đãi lệch kênh"
     ]
   },
   {

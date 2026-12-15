@@ -37,7 +37,7 @@ specs=[
 ('Độ phù hợp','green','A3 A7 A8 A10 A16','1 1 1','Sản phẩm|Khách hàng|Định vị'),
 ('Công cụ chủ đạo','dark','T1 A8 A10 A12 A13','2 1 1 1','Bạn chọn cách nào?|Hướng dẫn chung|Tư vấn riêng|Công cụ chủ đạo'),
 ('Đánh giá hiệu quả','green','T1 A4 A5 A6','1 1 1 1','Đo đúng hành động|Ghi nhớ|So sánh hai phiên bản|Lợi nhuận'),
-('Làm tốt và chưa tốt','rose','A2 A3 A4 A7 A13 A14','1 1 1 1','Nhất quán lời hứa|Truyền miệng nội bộ|Ghi nhớ còn thấp|Rủi ro lời hứa'),
+('Làm tốt và chưa tốt','rose','A2 A3 A4 A7 A13 A14 A11','1 1 1 1 1','Nhất quán lời hứa|Truyền miệng nội bộ|Ghi nhớ còn thấp|Rủi ro lời hứa|Ưu đãi lệch kênh'),
 ('Kết luận và bài học','lilac','T1','1 1 1 1','Tóm tắt|Chọn công cụ|Một lời hứa|Đo đúng mục tiêu'),
 ('Kết luận','dark','T1 A14','1 1 2','Kể lại trải nghiệm|Tài sản thương hiệu|Cảm ơn và trao đổi')]
 slides=[]
@@ -94,7 +94,7 @@ public_sources={
 }
 public_links={k:[v[0],public_sources[k],v[2]] for k,v in sources.items()}
 (dist/'content.js').write_text(''.join('const '+k+' = '+json.dumps(v,ensure_ascii=False,indent=2)+';\n' for k,v in [('slides',public_slides),('sources',public_links),('charts',charts),('filmCues',film_cues)]))
-html='''<h1>Chính sách xúc tiến hỗn hợp của Anthropic đối với Claude</h1><p>21 trang · 28,5 phút trình bày và 2 phút hỏi đáp. Hai trang phụ lục dùng khi cần. Mỗi lần bấm → chuyển sang một ý. Phần trong ngoặc vuông là chỉ dẫn cho người nói.</p><button onclick="window.print()">In kịch bản</button><nav><ol>'''
+html='''<h1>Chính sách xúc tiến hỗn hợp của Anthropic đối với Claude</h1><p>21 trang · 30 phút trình bày và 2 phút hỏi đáp. Hai trang phụ lục dùng khi cần. Mỗi lần bấm → chuyển sang một ý. Phần trong ngoặc vuông là chỉ dẫn cho người nói.</p><button onclick="window.print()">In kịch bản</button><nav><ol>'''
 html+=''.join(f'<li><a href="#{i}">{s["title"]}</a></li>' for i,s in enumerate(slides,1))+'</ol></nav>'
 for i,s in enumerate(slides,1):
     html+=f'<section id="{i}"><small>{i:02} · {s["section"]} · {s["time"]}</small><h2>{s["title"]}</h2>'
@@ -111,6 +111,16 @@ for start,_,who,line in film_cues:
 html+='<h2>Nguồn và phạm vi sử dụng</h2>'
 for key,(name,desc,urls) in sources.items():
     html+=f'<article><h3>{name}</h3><p>{escape(desc)}</p>'+''.join(f'<a href="{u}">Tài liệu {i}</a> ' for i,u in enumerate(urls,1))+'</article>'
+# Câu hỏi dự kiến chỉ nằm trong kịch bản riêng của người trình bày.
+html+='<h2 id="hoi-dap">Câu hỏi dự kiến</h2>'
+for line in (root/'06-cau-hoi-du-kien.md').read_text(encoding='utf-8').split('\n')[2:]:
+    line=line.strip()
+    if not line or line.startswith('Dùng cho') or line.startswith('Nguyên tắc'):continue
+    link=lambda t:re.sub(r'\[([^]]+)\]\([^)]+\)',r'\1',t)
+    if line.startswith('## '):html+=f'<h3>{escape(line[3:])}</h3>'
+    elif m:=re.fullmatch(r'\*\*(.+)\*\*',line):html+=f'<p><b>{escape(m[1])}</b></p>'
+    elif m:=re.fullmatch(r'\*(.+)\*',line):html+=f'<p><small>{escape(m[1])}</small></p>'
+    else:html+=f'<p>{escape(link(line).lstrip("- "))}</p>'
 (root/'loi-thoai.html').write_text((root/'presenter.html').read_text().replace('%%SCRIPT%%',html))
 
 # Bản dành cho người đọc chỉ chứa lời nói, không kèm chỉ dẫn sân khấu hay đáp án dự phòng.
