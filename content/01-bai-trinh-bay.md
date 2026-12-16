@@ -137,7 +137,7 @@ Lượt tải Claude ước tính tại Mỹ trên iOS và Android
 - 05–07/02/2026 có 112.000 lượt
 - 08–10/02/2026 có 148.000 lượt
 
-Tăng khoảng 32% giữa hai khoảng ba ngày.
+Tăng khoảng 32% giữa hai khoảng ba ngày. Chưa đủ số liệu để nói là nhờ quảng cáo: Opus 4.6 ra mắt 05/02, phim đã lên mạng từ trước trận đấu.
 
 Nguồn Appfigures qua TechCrunch. Super Bowl diễn ra ngày 08/02.
 
@@ -151,9 +151,9 @@ Nếu em viết “Quảng cáo Super Bowl mang về thêm 36 nghìn lượt t�
 
 *[Chờ câu trả lời. Nếu cần, gợi ý “Cùng tuần đó, Anthropic còn ra mắt sản phẩm nào?”]*
 
-Lấy 36 nghìn chia cho 112 nghìn, mình tính được mức tăng khoảng 32%. Nhưng ngay ngày 5 tháng 2, Anthropic đã ra mắt mô hình Opus 4.6. Đoạn phim cũng đã lên mạng từ trước trận đấu. Người dùng có thể tải Claude vì một trong hai lý do, hoặc cả hai.
+Lấy 36 nghìn chia cho 112 nghìn, mình tính được mức tăng khoảng 32%. Vậy có phải nhờ quảng cáo không? Với số liệu công khai hiện có, nhóm em chưa trả lời được. Ngày 5 tháng 2 Anthropic ra mắt Opus 4.6, và phim đã lên mạng từ trước trận đấu, nên không tách được phần tăng nào là do quảng cáo.
 
-Vì vậy, câu nhóm em có thể bảo vệ là “Lượt tải Claude tại Mỹ tăng khoảng 32% quanh ngày Super Bowl”. Còn để biết hãng thực sự hứa điều gì, mình quay lại bài công bố của Anthropic.
+Vì vậy, nhóm em chỉ khẳng định: lượt tải Claude tại Mỹ tăng khoảng 32% quanh ngày Super Bowl. Lượt tải cũng chưa cho biết người tải hiểu Claude hứa điều gì. Lời hứa ấy nằm trong bài công bố của Anthropic.
 
 **Tư liệu** G2, A2, A5–A6. Hai khoảng đều có thể đã tiếp xúc chiến dịch.
 

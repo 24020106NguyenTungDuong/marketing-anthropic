@@ -71,7 +71,7 @@ function plot(g){
    return `<div class="barrow" data-select="${n}" data-reveal="${n}"><div class="barhead"><b>${label}</b><strong>${num(d.value)}${g?' lượt':'%'}</strong></div><div class="track"><div style="width:${100*d.value/max}%">${marker}</div></div></div>`
  }).join('');
  const ask=g?'':`<div class="ask"><small>Cách hỏi của Ipsos</small><p>Đưa <b>danh sách các hãng</b>. Hỏi hãng nào mà họ <b>nhớ đã thấy quảng cáo trong Super Bowl</b>.</p><p class="not">Không hỏi: đã từng xem quảng cáo của hãng này chưa, hay có biết hãng này không.</p></div>`;
- return split(ask+`<div class="bars">${bars}</div>`,`<div class="result" data-reveal="${data.length}">${spot(data.length)}<div class="number">${g?'+'+Math.round(100*diff/data[0].value)+'%':diff}</div><b>${g?'Tăng khoảng '+num(diff)+' lượt tải':'điểm phần trăm giữa Gemini và Claude'}</b><p>${g?'Opus 4.6 ra mắt ngày 05/02. Chưa thể tách riêng tác động của quảng cáo.':'Đây mới là nhớ đã thấy quảng cáo. Chưa chắc họ nhớ đúng lời hứa của Claude.'}</p></div>`)
+ return split(ask+`<div class="bars">${bars}</div>`,`<div class="result" data-reveal="${data.length}">${spot(data.length)}<div class="number">${g?'+'+Math.round(100*diff/data[0].value)+'%':diff}</div><b>${g?'Tăng khoảng '+num(diff)+' lượt tải':'điểm phần trăm giữa Gemini và Claude'}</b><p>${g?'Chưa đủ số liệu để nói là nhờ quảng cáo: Opus 4.6 ra mắt 05/02, phim đã lên mạng từ trước trận đấu.':'Đây mới là nhớ đã thấy quảng cáo. Chưa chắc họ nhớ đúng lời hứa của Claude.'}</p></div>`)
 }
 function body(){
  switch(pos){
