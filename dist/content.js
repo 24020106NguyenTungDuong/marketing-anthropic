@@ -337,7 +337,7 @@ const slides = [
     ],
     "labels": [
       "Bạn chọn gì?",
-      "Đáp án C"
+      "Đáp án B"
     ]
   },
   {
@@ -363,7 +363,7 @@ const slides = [
     ],
     "labels": [
       "Bạn chọn gì?",
-      "Đáp án B"
+      "Đáp án C"
     ]
   },
   {

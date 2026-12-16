@@ -39,9 +39,9 @@ specs=[
 ('Đánh giá hiệu quả','green','T1 A4 A5 A6','1 1 1 1','Đo đúng hành động|Ghi nhớ|So sánh hai phiên bản|Lợi nhuận'),
 ('Làm tốt và chưa tốt','rose','A2 A3 A4 A7 A13 A14 A11','1 1 1 1 1','Nhất quán lời hứa|Truyền miệng nội bộ|Ghi nhớ còn thấp|Rủi ro lời hứa|Ưu đãi lệch kênh'),
 ('Kết luận và bài học','lilac','T1','1 1 1 1','Tóm tắt|Chọn công cụ|Một lời hứa|Đo đúng mục tiêu'),
-('Trắc nghiệm · Câu 1/3','green','A4','1 1','Bạn chọn gì?|Đáp án C'),
+('Trắc nghiệm · Câu 1/3','green','A4','1 1','Bạn chọn gì?|Đáp án B'),
 ('Trắc nghiệm · Câu 2/3','rose','T1 A8','1 1','Bạn chọn gì?|Đáp án D'),
-('Trắc nghiệm · Câu 3/3','lilac','A5 A6','1 1','Bạn chọn gì?|Đáp án B'),
+('Trắc nghiệm · Câu 3/3','lilac','A5 A6','1 1','Bạn chọn gì?|Đáp án C'),
 ('Kết luận','dark','T1 A14','1 1 2','Rủ bạn thử|Tài sản thương hiệu|Cảm ơn và trao đổi')]
 slides=[]
 for i,(piece,(section,theme,refs,sizes,labels)) in enumerate(zip(script,specs,strict=True)):

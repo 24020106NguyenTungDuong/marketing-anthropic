@@ -510,20 +510,22 @@ Bài học ba: đo từng công cụ theo đúng mục tiêu. Số người nh�
 
 Câu hỏi 1/3. Khảo sát Ipsos cho kết quả 11% với Claude. Con số này đo điều gì?
 
-- A. Thị phần của Claude tại Mỹ
-- B. Tỷ lệ người Mỹ biết đến Claude
-- C. Tỷ lệ người nhớ đã thấy quảng cáo Claude trong Super Bowl, khi được đưa danh sách hãng (đúng)
-- D. Tỷ lệ người tải Claude sau khi xem phim
+- A. Tỷ lệ người tự kể ra tên Claude khi không được gợi ý tên hãng
+- B. Tỷ lệ người nhớ đã thấy quảng cáo Claude khi có danh sách hãng (đúng)
+- C. Tỷ lệ người nhớ đúng lời hứa không chèn quảng cáo của Claude
+- D. Tỷ lệ người xem phim rồi tải Claude trong ba ngày sau trận
 
-*[Bấm →]* Claude nhảy vào đáp án C. Giải thích: Ipsos hỏi hôm sau trận đấu và đưa danh sách hãng. Đây không phải thị phần hay mức độ biết đến nói chung (trang 5).
+*[Bấm →]* Claude nhảy vào đáp án B. Giải thích: Ipsos đưa danh sách hãng rồi hỏi nhớ đã thấy quảng cáo của hãng nào: đây là ghi nhớ có gợi ý. A và C là cách đo nhóm đề xuất ở trang 18, chưa có số liệu. Khảo sát không đo lượt tải (trang 5).
+
+Bốn phương án dài gần bằng nhau. Mỗi phương án nhiễu dùng một dữ kiện có trong bài: A là cách hỏi không gợi ý nhóm đề xuất ở trang 18, C là chỉ số nhớ đúng lời hứa ở trang 5 và 18, D trộn khảo sát với lượt tải ở trang 6.
 
 **Lời nói**
 
 Giờ nhóm em mời cả lớp trả lời nhanh ba câu hỏi. Câu một: con số 11% trong khảo sát của Ipsos đo điều gì? Các bạn giơ tay theo đáp án A, B, C hoặc D nhé. *[Đợi vài giây.]*
 
-Đáp án là C. Ipsos hỏi hôm sau trận đấu, đưa danh sách hãng và hỏi người tiêu dùng nhớ đã thấy quảng cáo của hãng nào. Đây không phải thị phần, cũng không phải tỷ lệ người biết đến Claude.
+Đáp án là B. Ipsos đưa danh sách hãng rồi hỏi người tiêu dùng nhớ đã thấy quảng cáo của hãng nào, nên đây là ghi nhớ có gợi ý. Phương án A và C là hai cách đo nhóm đề xuất ở trang 18, hiện chưa có số liệu. Phương án D sai vì khảo sát này không đo lượt tải.
 
-**Tư liệu** A4. Nếu nhiều bạn chọn B, nhắc lại cụm “khi được đưa danh sách hãng” ở trang 5.
+**Tư liệu** A4. Nếu nhiều bạn chọn A, nhắc lại cụm “khi được đưa danh sách hãng” ở trang 5: có gợi ý thì dễ nhớ ra hơn tự kể.
 
 ## 22 · Trắc nghiệm 2: Công cụ nào hợp với khách hàng tổ chức? · 0:40
 
@@ -552,20 +554,22 @@ Câu hai: theo bài giảng, công cụ nào được dùng phổ biến khi hư
 
 Câu hỏi 3/3. Lượt tải Claude tại Mỹ tăng khoảng 32% quanh Super Bowl. Kết luận nào đúng?
 
-- A. Quảng cáo mang về thêm 36.000 lượt tải
-- B. Lượt tải tăng, nhưng chưa tách được phần do quảng cáo (đúng)
-- C. Quảng cáo không có tác dụng
-- D. Opus 4.6 là nguyên nhân duy nhất
+- A. Quảng cáo Super Bowl mang về khoảng 36.000 lượt tải tại Mỹ
+- B. Toàn cầu chỉ tăng 15%, nên phần tăng ở Mỹ chắc chắn nhờ quảng cáo
+- C. Lượt tải tại Mỹ tăng khoảng 32%, chưa tách được phần do quảng cáo (đúng)
+- D. Opus 4.6 ra mắt ngày 05/02 nên là nguyên nhân chính của mức tăng
 
-*[Bấm →]* Claude nhảy vào đáp án B. Giải thích: Opus 4.6 ra mắt 05/02 và phim đã lên mạng từ trước. Muốn biết phần do quảng cáo, cần so với nhóm không xem phim (trang 6, 18).
+*[Bấm →]* Claude nhảy vào đáp án C. Giải thích: A quy hết mức tăng cho quảng cáo. B và D dùng dữ kiện thật nhưng chọn một nguyên nhân khi chưa có nhóm đối chứng. Số liệu công khai chỉ cho khẳng định mức tăng (trang 6, 13).
+
+Bốn phương án dài gần bằng nhau, đều dùng số liệu thật trong bài: 36.000 lượt (trang 6), toàn cầu +15% (trang 13), Opus 4.6 ngày 05/02 (trang 6, 7). Phương án sai vì cách suy luận, không phải vì số liệu sai.
 
 **Lời nói**
 
 Câu cuối: lượt tải Claude tại Mỹ tăng khoảng 32% quanh Super Bowl. Kết luận nào đúng? *[Đợi vài giây.]*
 
-Đáp án là B. Opus 4.6 ra mắt ngày 5 tháng 2 và phim đã lên mạng từ trước, nên với số liệu công khai, chưa tách được phần tăng do quảng cáo. Đáp án C và D cũng sai vì chưa có số liệu nào chứng minh. Muốn biết, cần so với một nhóm không xem phim.
+Đáp án là C. Phương án A quy toàn bộ 36 nghìn lượt cho quảng cáo. Phương án B và D đều dùng dữ kiện thật, mức tăng toàn cầu 15% và ngày ra mắt Opus 4.6, nhưng lại chọn một nguyên nhân khi chưa có nhóm đối chứng. Với số liệu công khai, nhóm chỉ khẳng định được mức tăng.
 
-**Tư liệu** A5, A6. Câu hỏi nhắc lại cách đọc số liệu ở trang 6 và cách đo ở trang 18.
+**Tư liệu** A5, A6. Câu hỏi nhắc lại cách đọc số liệu ở trang 6 và cách đo ở trang 18. Nếu nhiều bạn chọn B, giải thích thêm: số toàn cầu đã gồm cả Mỹ, và Opus 4.6 cũng ra cùng tuần, nên chênh lệch 32% và 15% chỉ là dấu hiệu, chưa phải bằng chứng.
 
 ## 24 · Bạn sẽ giới thiệu Claude với bạn bè thế nào? · 1:15
 
