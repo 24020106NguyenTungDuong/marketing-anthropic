@@ -1,6 +1,6 @@
 # Chính sách xúc tiến hỗn hợp của Anthropic đối với Claude
 
-Bản nội dung cho bài trình chiếu web bằng tiếng Việt. Trang 13, 14, 16, 19 và 20 bổ sung để trả lời đủ từng mục của đề. Mỗi mục có phần **Trên màn hình**, **Lời nói** và chỉ dẫn riêng cho nhóm. Mã T, A và G dẫn tới [tư liệu và nguồn](02-tu-lieu.md). Dành khoảng 31 phút cho 21 trang, tính cả đoạn phim, phần đóng vai và các lượt trao đổi ngắn. Dành thêm 2 phút cho câu hỏi. Các mốc thời gian dùng để tập nói.
+Bản nội dung cho bài trình chiếu web bằng tiếng Việt. Trang 13, 14, 16, 19 và 20 bổ sung để trả lời đủ từng mục của đề. Mỗi mục có phần **Trên màn hình**, **Lời nói** và chỉ dẫn riêng cho nhóm. Mã T, A và G dẫn tới [tư liệu và nguồn](02-tu-lieu.md). Dành khoảng 33 phút cho 24 trang, tính cả đoạn phim, phần đóng vai và các lượt trao đổi ngắn. Dành thêm 2 phút cho câu hỏi. Các mốc thời gian dùng để tập nói.
 
 **Luận điểm của nhóm.** Công cụ chủ đạo thay đổi theo trở ngại của người mua. Quảng cáo và PR cùng giải thích điểm khác biệt của Claude với công chúng. Trong tổ chức, người dùng có thể chủ động thuyết phục đồng nghiệp trước khi nhân viên bán hàng tham gia. Nhóm ưu tiên tư vấn cá nhân ở khâu giải quyết yêu cầu riêng để đi đến hợp đồng phức tạp. Quảng cáo là công cụ thành công nhất về thu hút chú ý, còn bán hàng cá nhân là công cụ chủ đạo ở bước quyết định mua. Đây là đánh giá về sự phù hợp, chưa phải xếp hạng hiệu quả kinh doanh.
 
@@ -504,7 +504,70 @@ Bài học ba: đo từng công cụ theo đúng mục tiêu. Số người nh�
 
 **Tư liệu** Tổng hợp từ các trang 3–19. Vai trò từng công cụ theo trang 14. Kết luận dựa trên nguồn công khai. Chưa phải xếp hạng hiệu quả kinh doanh.
 
-## 21 · Bạn sẽ giới thiệu Claude với bạn bè thế nào? · 1:15
+## 21 · Trắc nghiệm 1: Con số 11% đo điều gì? · 0:40
+
+**Trên màn hình**
+
+Câu hỏi 1/3. Khảo sát Ipsos cho kết quả 11% với Claude. Con số này đo điều gì?
+
+- A. Thị phần của Claude tại Mỹ
+- B. Tỷ lệ người Mỹ biết đến Claude
+- C. Tỷ lệ người nhớ đã thấy quảng cáo Claude trong Super Bowl, khi được đưa danh sách hãng (đúng)
+- D. Tỷ lệ người tải Claude sau khi xem phim
+
+*[Bấm →]* Claude nhảy vào đáp án C. Giải thích: Ipsos hỏi hôm sau trận đấu và đưa danh sách hãng. Đây không phải thị phần hay mức độ biết đến nói chung (trang 5).
+
+**Lời nói**
+
+Giờ nhóm em mời cả lớp trả lời nhanh ba câu hỏi. Câu một: con số 11% trong khảo sát của Ipsos đo điều gì? Các bạn giơ tay theo đáp án A, B, C hoặc D nhé. *[Đợi vài giây.]*
+
+Đáp án là C. Ipsos hỏi hôm sau trận đấu, đưa danh sách hãng và hỏi người tiêu dùng nhớ đã thấy quảng cáo của hãng nào. Đây không phải thị phần, cũng không phải tỷ lệ người biết đến Claude.
+
+**Tư liệu** A4. Nếu nhiều bạn chọn B, nhắc lại cụm “khi được đưa danh sách hãng” ở trang 5.
+
+## 22 · Trắc nghiệm 2: Công cụ nào hợp với khách hàng tổ chức? · 0:40
+
+**Trên màn hình**
+
+Câu hỏi 2/3. Theo bài giảng, công cụ nào được dùng phổ biến khi hướng tới khách hàng tổ chức?
+
+- A. Quảng cáo
+- B. Quan hệ công chúng
+- C. Kích thích tiêu thụ
+- D. Bán hàng cá nhân (đúng)
+
+*[Bấm →]* Claude nhảy vào đáp án D. Giải thích: đặc điểm thứ tư của bán hàng cá nhân trong bài giảng. Anthropic dành đội bán hàng cho thương vụ phức tạp như từ 500 ghế (trang 9, 17).
+
+**Lời nói**
+
+Câu hai: theo bài giảng, công cụ nào được dùng phổ biến khi hướng tới khách hàng tổ chức? *[Đợi vài giây.]*
+
+Đáp án là D, bán hàng cá nhân. Đây là đặc điểm thứ tư trong bài giảng, cũng là lý do nhóm chọn bán hàng cá nhân làm công cụ chủ đạo. Anthropic dành đội bán hàng cho thương vụ phức tạp như triển khai từ 500 ghế.
+
+**Tư liệu** T1 mục 2.4, A8.
+
+## 23 · Trắc nghiệm 3: Lượt tải tăng 32%, kết luận nào đúng? · 0:40
+
+**Trên màn hình**
+
+Câu hỏi 3/3. Lượt tải Claude tại Mỹ tăng khoảng 32% quanh Super Bowl. Kết luận nào đúng?
+
+- A. Quảng cáo mang về thêm 36.000 lượt tải
+- B. Lượt tải tăng, nhưng chưa tách được phần do quảng cáo (đúng)
+- C. Quảng cáo không có tác dụng
+- D. Opus 4.6 là nguyên nhân duy nhất
+
+*[Bấm →]* Claude nhảy vào đáp án B. Giải thích: Opus 4.6 ra mắt 05/02 và phim đã lên mạng từ trước. Muốn biết phần do quảng cáo, cần so với nhóm không xem phim (trang 6, 18).
+
+**Lời nói**
+
+Câu cuối: lượt tải Claude tại Mỹ tăng khoảng 32% quanh Super Bowl. Kết luận nào đúng? *[Đợi vài giây.]*
+
+Đáp án là B. Opus 4.6 ra mắt ngày 5 tháng 2 và phim đã lên mạng từ trước, nên với số liệu công khai, chưa tách được phần tăng do quảng cáo. Đáp án C và D cũng sai vì chưa có số liệu nào chứng minh. Muốn biết, cần so với một nhóm không xem phim.
+
+**Tư liệu** A5, A6. Câu hỏi nhắc lại cách đọc số liệu ở trang 6 và cách đo ở trang 18.
+
+## 24 · Bạn sẽ giới thiệu Claude với bạn bè thế nào? · 1:15
 
 **Trên màn hình**
 
@@ -527,6 +590,6 @@ Nhóm em cảm ơn cô và các bạn đã lắng nghe. Chúng em xin mời cô 
 
 ## Phụ lục sau phần nói
 
-**22 · Tài liệu tham khảo.** Dùng danh mục T1–T2 và A1–A20 trong [hồ sơ tư liệu](02-tu-lieu.md). Giữ liên kết của từng trang để có thể mở đúng bằng chứng khi được hỏi.
+**25 · Tài liệu tham khảo.** Dùng danh mục T1–T2 và A1–A20 trong [hồ sơ tư liệu](02-tu-lieu.md). Giữ liên kết của từng trang để có thể mở đúng bằng chứng khi được hỏi.
 
-**23 · Cách đọc số liệu.** Dùng G1–G2. Câu hỏi và câu trả lời dự phòng chỉ nằm trong lời thoại riêng của người trình bày.
+**26 · Cách đọc số liệu.** Dùng G1–G2. Câu hỏi và câu trả lời dự phòng chỉ nằm trong lời thoại riêng của người trình bày.

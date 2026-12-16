@@ -29,4 +29,4 @@
 | 3b | Làm tốt / chưa tốt trong phối hợp | 19 |
 | 3c | Cách đánh giá hiệu quả xúc tiến | 18 |
 | 4a | Kết luận | 20 |
-| 4b | Bài học về lựa chọn và phối hợp công cụ | 20, 21 |
+| 4b | Bài học về lựa chọn và phối hợp công cụ | 20, 24 (ôn lại qua trắc nghiệm 21–23) |

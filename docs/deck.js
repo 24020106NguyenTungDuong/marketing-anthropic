@@ -50,6 +50,7 @@ const colhead=(icon,cls,text)=>`<div class="colhead"><span class="ico ${cls}">${
 const thumb=(file,cls='')=>`<span class="thumb ${cls}"><img src="media/${file}" alt=""></span>`;
 const jstage=(n,first,step,file,tool,text)=>`<div class="stage" data-select="${n}" data-reveal="${n}">${first?spot(n):'<i class="ph"></i>'}<small>${step}</small>${thumb(file)}<b>${tool}</b><span class="t">${text}</span></div>`;
 const vcard=(i,visual,title,text,fix='')=>`<div class="vcard" data-reveal="${i}">${spot(i)}<div class="vis">${visual}</div><div><b>${title}</b><p>${text}</p>${fix?`<p class="fix"><em>Nên</em> ${fix}</p>`:''}</div></div>`;
+const quiz=(opts,right,why)=>`<div class="quiz">${opts.map((t,i)=>`<div class="opt${i===right?' right':''}" data-select="${i===right?1:-1}"><i>${'ABCD'[i]}</i><span>${t}</span>${i===right?spot(1):'<em class="ph"></em>'}</div>`).join('')}</div><div class="why" data-reveal="1"><b>Đáp án ${'ABCD'[right]}.</b> ${why}</div>`;
 const groups=[
  ['Bài giảng','T1 T2','3, 4, 8, 12, 14','Chương 9 và năm quyết định quảng cáo.'],
  ['Phim và cam kết','V1 A1 A2 A3 A17','1, 4, 7, 15','Câu chuyện đôi lót giày và phản hồi của báo chí.'],
@@ -94,9 +95,12 @@ function body(){
  case 17:return tiles([['people','Bán hàng cá nhân','Tỷ lệ ký hợp đồng sau tư vấn',0],['mail','Trực tiếp và trực tuyến','Tỷ lệ đặt hẹn và tham dự',0],['tag','Kích thích tiêu thụ','Tỷ lệ nộp đơn trong 14 ngày kể từ lời mời',0],['ad','Quảng cáo','Tỷ lệ nhớ đúng thương hiệu và lời hứa',1],['pr','PR','Tỷ lệ hiểu đúng cam kết, trước và sau',1]])+split(row(2,'Thử hai bản phim','Chỉ thay lúc tên Claude xuất hiện.'),row(3,'Đo lợi nhuận tăng thêm','So với nhóm đối chứng, trừ chi phí.'));
  case 18:return `<div class="vgroup">`+colhead('check','good','Làm tốt')+`<div class="vrow c2">`+vcard(0,thumb('cam-ket.webp'),'Lời hứa nhất quán','Phim và bài công bố cùng một cam kết.')+vcard(1,thumb('ky-su.png'),'Tận dụng truyền miệng','Hơn 200 kỹ sư tự xin dùng Claude Code. Anthropic đăng lại thành nghiên cứu tình huống.')+`</div></div><div class="vgroup">`+colhead('alert','bad','Chưa tốt')+`<div class="vrow c3">`+vcard(2,'<strong class="big">11%</strong>','Ghi nhớ thấp nhất nhóm','11% nhớ đã thấy quảng cáo Claude. Chưa đủ số liệu để biết nguyên nhân.','Thử bản cho tên Claude xuất hiện sớm hơn, rồi đo lại.')+vcard(3,'<span class="ico bad">'+I.alert+'</span>','Lời hứa dễ bị chất vấn','Đối thủ phản hồi. Chưa tách được tác động từng công cụ.','Đo chung một bộ chỉ số, công khai bằng chứng.')+vcard(4,'<span class="ico bad">'+I.tag+'</span>','Ưu đãi lệch kênh trực tuyến','Hết suất cho phòng nghiên cứu máy tính, AI, kỹ thuật. Chỉ ghi trong phần hỏi đáp.','Báo hết suất cạnh nút đăng ký, gợi ý gói Team.')+`</div></div>`;
  case 19:return `<div class="recap" data-reveal="0">${[['ad','Quảng cáo','Nhớ lời hứa',1],['pr','PR','Tin lời hứa'],['mail','Trực tiếp và trực tuyến','Nhận phản hồi'],['tag','Kích thích tiêu thụ','Dùng thử sớm'],['people','Bán hàng cá nhân','Chốt hợp đồng',1]].map(([ic,n,t,hl])=>`<div class="chip${hl?' hl':''}"><span class="ico">${I[ic]}</span><b>${n}</b><span class="t">${t}</span></div>`).join('')}</div>`+row(0,'Kết luận','Quảng cáo thành công nhất về thu hút chú ý. Bán hàng cá nhân chủ đạo ở bước quyết định mua.')+tiles([['target','Bài học 1','Chọn công cụ theo trở ngại của người mua',1],['link','Bài học 2','Phối hợp bằng một lời hứa nhất quán',2],['chart','Bài học 3','Đo theo đúng mục tiêu',3]],3);
- case 20:return split('<h1>Bạn sẽ giới thiệu Claude với bạn bè thế nào?</h1>'+row(0,'Rủ bạn thử trên một việc thật','Một đoạn mã, một bài cần đọc, một câu hỏi đang cần giải.')+row(1,'Kể điều bạn ấy tự kiểm chứng được','Claude gợi ý gì, kết quả ra sao. Lời giới thiệu như vậy góp phần tạo tài sản thương hiệu.'),`<div class="bye">${spot(2)}<h2 data-reveal="2">Cảm ơn cô và các bạn!</h2></div>`);
- case 21:return `<div class="library">${groups.map(([name,ids,pages,desc],i)=>`<button data-group="${i}"><small>Trang ${pages}</small><b>${name}</b><p>${desc}</p><u>Xem nguồn ↗</u></button>`).join('')}</div>`;
- case 22:return row(0,'33% − 11% = 22 điểm phần trăm','Chênh lệch giữa Gemini và Claude trong khảo sát của Ipsos: tỷ lệ nhớ đã thấy quảng cáo của hãng trong Super Bowl LX, hỏi hôm sau và có danh sách hãng.')+row(1,'(148.000 − 112.000) / 112.000 ≈ 32%','Lượt tải Claude trên iOS và Android tại Mỹ từ 08–10/02 so với 05–07/02/2026, theo ước tính của Appfigures.')+row(2,'Hai con số trả lời hai câu hỏi khác nhau','Khảo sát đo mức độ ghi nhớ. Lượt tải cho thấy hành vi thay đổi, nhưng chưa xác định được nguyên nhân.');
+ case 20:return quiz(['Thị phần của Claude tại Mỹ','Tỷ lệ người Mỹ biết đến Claude','Tỷ lệ người nhớ đã thấy quảng cáo Claude trong Super Bowl, khi được đưa danh sách hãng','Tỷ lệ người tải Claude sau khi xem phim'],2,'Ipsos hỏi hôm sau trận đấu và đưa danh sách hãng. Đây không phải thị phần hay mức độ biết đến nói chung (trang 5).');
+ case 21:return quiz(['Quảng cáo','Quan hệ công chúng','Kích thích tiêu thụ','Bán hàng cá nhân'],3,'Bài giảng: bán hàng cá nhân phổ biến khi hướng tới khách hàng tổ chức. Anthropic dành đội bán hàng cho thương vụ phức tạp như từ 500 ghế (trang 9, 17).');
+ case 22:return quiz(['Quảng cáo mang về thêm 36.000 lượt tải','Lượt tải tăng, nhưng chưa tách được phần do quảng cáo','Quảng cáo không có tác dụng','Opus 4.6 là nguyên nhân duy nhất'],1,'Opus 4.6 ra mắt 05/02 và phim đã lên mạng từ trước. Muốn biết phần do quảng cáo, cần so với nhóm không xem phim (trang 6, 18).');
+ case 23:return split('<h1>Bạn sẽ giới thiệu Claude với bạn bè thế nào?</h1>'+row(0,'Rủ bạn thử trên một việc thật','Một đoạn mã, một bài cần đọc, một câu hỏi đang cần giải.')+row(1,'Kể điều bạn ấy tự kiểm chứng được','Claude gợi ý gì, kết quả ra sao. Lời giới thiệu như vậy góp phần tạo tài sản thương hiệu.'),`<div class="bye">${spot(2)}<h2 data-reveal="2">Cảm ơn cô và các bạn!</h2></div>`);
+ case 24:return `<div class="library">${groups.map(([name,ids,pages,desc],i)=>`<button data-group="${i}"><small>Trang ${pages}</small><b>${name}</b><p>${desc}</p><u>Xem nguồn ↗</u></button>`).join('')}</div>`;
+ case 25:return row(0,'33% − 11% = 22 điểm phần trăm','Chênh lệch giữa Gemini và Claude trong khảo sát của Ipsos: tỷ lệ nhớ đã thấy quảng cáo của hãng trong Super Bowl LX, hỏi hôm sau và có danh sách hãng.')+row(1,'(148.000 − 112.000) / 112.000 ≈ 32%','Lượt tải Claude trên iOS và Android tại Mỹ từ 08–10/02 so với 05–07/02/2026, theo ước tính của Appfigures.')+row(2,'Hai con số trả lời hai câu hỏi khác nhau','Khảo sát đo mức độ ghi nhớ. Lượt tải cho thấy hành vi thay đổi, nhưng chưa xác định được nguyên nhân.');
  }
 }
 const headings=[
@@ -117,6 +121,9 @@ const headings=[
  ['Mỗi công cụ cần một cách đo riêng','Đặt mục tiêu → chọn chỉ số theo mục tiêu → so với nhóm đối chứng → trừ chi phí. Chỉ số do nhóm đề xuất.'],
  ['Anthropic phối hợp tốt và chưa tốt ở đâu?','Đánh giá của nhóm dựa trên nguồn công khai.'],
  ['Kết luận và bài học','Cách chọn và phối hợp công cụ xúc tiến hỗn hợp.'],
+ ['Con số 11% đo điều gì?','Câu hỏi 1/3 · Giơ tay chọn A, B, C hoặc D.'],
+ ['Theo bài giảng, công cụ nào phổ biến khi hướng tới khách hàng tổ chức?','Câu hỏi 2/3 · Giơ tay chọn A, B, C hoặc D.'],
+ ['Lượt tải Claude tại Mỹ tăng 32% quanh Super Bowl. Kết luận nào đúng?','Câu hỏi 3/3 · Giơ tay chọn A, B, C hoặc D.'],
  null,['Tài liệu tham khảo',''],['Cách đọc số liệu','']
 ];
 function showFilmContext(){
@@ -242,7 +249,7 @@ function render(last=false){
  const s=slides[pos],h=headings[pos];
  $('deck').className=s.theme;
  $('deck').dataset.page=pos+1;
- stage.innerHTML=`<section>${pos&&pos!==20?'<div class="prompt">claude ❯ <span id="focusLabel"></span>▍</div>':''}${h?`<div class="heading">${pos===21?spot(0):''}<h1>${h[0]}</h1></div>${h[1]?'<p class="lead">'+h[1]+'</p>':''}`:''}<div class="main">${body()}</div></section>`;
+ stage.innerHTML=`<section>${pos&&pos!==23?'<div class="prompt">claude ❯ <span id="focusLabel"></span>▍</div>':''}${h?`<div class="heading">${[20,21,22,24].includes(pos)?spot(0):''}<h1>${h[0]}</h1></div>${h[1]?'<p class="lead">'+h[1]+'</p>':''}`:''}<div class="main">${body()}</div></section>`;
  if($('playFilm')){ $('playFilm').onclick=film; $('exitFilm').onclick=stopMedia; }
  claudeModel.setSlide(pos,last)
 }

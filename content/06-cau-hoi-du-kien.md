@@ -1,6 +1,6 @@
 # Câu hỏi có thể được hỏi và gợi ý trả lời
 
-Dùng cho phần hỏi đáp sau trang 21. Câu hỏi xếp theo bốn phần của [đề bài](tham-khao/de-bai.md), sau đó là câu hỏi về số liệu và phương pháp. Mỗi câu có trang để mở lại và mã nguồn trong [hồ sơ tư liệu](02-tu-lieu.md). Trả lời trong khoảng 30 giây: nói kết luận trước, dẫn chứng sau, rồi nêu giới hạn nếu có.
+Dùng cho phần hỏi đáp sau trang 24. Câu hỏi xếp theo bốn phần của [đề bài](tham-khao/de-bai.md), sau đó là câu hỏi về số liệu và phương pháp. Mỗi câu có trang để mở lại và mã nguồn trong [hồ sơ tư liệu](02-tu-lieu.md). Trả lời trong khoảng 30 giây: nói kết luận trước, dẫn chứng sau, rồi nêu giới hạn nếu có.
 
 Nguyên tắc chung khi trả lời:
 
@@ -60,7 +60,7 @@ Nhóm xếp vào hoạt động cộng đồng, gần với PR, không phải ma
 
 **11. Hợp tác với Accenture có phải bán hàng cá nhân?**
 Chưa đủ căn cứ. Thông báo ngày 09/12/2025 mô tả khách hàng thử nguyên mẫu qua đối tác. Theo Chương 8, Accenture đóng vai trò trung gian. Phải thấy nhân viên Anthropic trao đổi nhu cầu riêng với người mua để chào bán thì mới xếp vào bán hàng cá nhân theo Chương 9.
-*Phụ lục 23 · A9*
+*Phụ lục 26 · A9*
 
 ## Phần 2 · Vai trò, mục tiêu, phối hợp và độ phù hợp
 
@@ -132,7 +132,7 @@ Một doanh nghiệp phần mềm bán cho cả cá nhân và tổ chức có th
 
 **27. 11% là tỷ lệ gì?**
 Là tỷ lệ người được hỏi nhớ đã thấy quảng cáo Claude trong Super Bowl LX. Ipsos hỏi hôm sau trận đấu, ngày 09/02/2026, và đưa danh sách hãng để chọn. Đây không phải tỷ lệ người biết Claude, cũng không phải thị phần.
-*Trang 5, 23 · A4*
+*Trang 5, 26 · A4*
 
 **28. Vì sao so Claude với Gemini, ChatGPT và Copilot?**
 Đây là bốn trợ lý AI có trong bảng nhóm công ty công nghệ của Ipsos. Nhóm chọn bốn hãng này vì cùng loại sản phẩm, không phải vì họ đứng đầu bảng. Không cộng bốn tỷ lệ thành 100%, vì một người có thể nhớ nhiều quảng cáo.
@@ -140,7 +140,7 @@ Là tỷ lệ người được hỏi nhớ đã thấy quảng cáo Claude tron
 
 **29. Nguồn của nhóm có độc lập không?**
 Có hai loại. Nguồn bên ngoài gồm khảo sát Ipsos, ước tính Appfigures qua TechCrunch, Cannes Lions và báo chí. Nguồn do Anthropic tự công bố gồm bài cam kết, nghiên cứu tình huống Money Forward, điều khoản ưu đãi và bản cáo bạch. Nhóm dùng nguồn tự công bố để mô tả hãng đã làm gì, không dùng để chứng minh hiệu quả.
-*Trang 22 · hồ sơ tư liệu*
+*Trang 25 · hồ sơ tư liệu*
 
 **30. Super Bowl chỉ chiếu ở Mỹ. Chiến dịch này liên quan gì đến người dùng Việt Nam?**
 Phim có trên YouTube nên người ở nơi khác vẫn xem và chia sẻ được, nhưng số liệu của nhóm chỉ đo tại Mỹ. TechCrunch nêu lượt tải toàn cầu tăng 15%, thấp hơn mức 32% tại Mỹ. Nhóm không suy rộng kết quả sang Việt Nam.

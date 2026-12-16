@@ -1,6 +1,6 @@
 # Hồ sơ tư liệu thuyết trình về Claude
 
-Dùng cùng [kịch bản 21 trang](01-bai-trinh-bay.md) và [bảng dữ liệu hai biểu đồ](03-du-lieu.csv). Phạm vi là các hoạt động có nguồn công khai trong giai đoạn 2025–2026. Các tình huống UET, lời thoại giữa người mua và nhân viên, mục tiêu suy luận, thử nghiệm và chỉ số đề xuất đều do nhóm xây dựng.
+Dùng cùng [kịch bản 24 trang](01-bai-trinh-bay.md) và [bảng dữ liệu hai biểu đồ](03-du-lieu.csv). Phạm vi là các hoạt động có nguồn công khai trong giai đoạn 2025–2026. Các tình huống UET, lời thoại giữa người mua và nhân viên, mục tiêu suy luận, thử nghiệm và chỉ số đề xuất đều do nhóm xây dựng.
 
 ## Đối chiếu với tài liệu Tuần 14
 
@@ -13,11 +13,11 @@ Dùng cùng [kịch bản 21 trang](01-bai-trinh-bay.md) và [bảng dữ liệu
 | 2.4. Bán hàng cá nhân | 9–10, 17 | Trang 9 dùng trang Liên hệ bán hàng (tự mua hay gặp đội bán hàng) rồi một hội thoại ngắn để thể hiện giao tiếp hai chiều, cá nhân hóa, quan hệ dài hạn và nhược điểm. |
 | Marketing trực tiếp, sơ đồ cuối bài | 11–12 | Đúng thứ tự đối tượng, mục tiêu, thử nghiệm chào hàng, đánh giá. Phân biệt phản hồi và đơn hàng. |
 | Marketing trực tuyến | 11–12, 14 | Website và email là hai ví dụ cụ thể. Đối chiếu với quảng cáo, khuyến mại trực tuyến và cộng đồng web. |
-| Chương 8, 1.2. Kênh phân phối | 23, dự phòng | Xác định vai trò trung gian trước khi quy một hoạt động cho xúc tiến. |
+| Chương 8, 1.2. Kênh phân phối | 26, dự phòng | Xác định vai trò trung gian trước khi quy một hoạt động cho xúc tiến. |
 
 **Lưu ý khi dẫn lý thuyết.** Tài liệu ghi “5 quyết định” nhưng phần văn bản chỉ triển khai rõ các mục 2, 4 và 5. Nhóm dùng Mission và Message để hoàn thiện khung phân tích ở trang 4. Hai mục này là phần bổ sung theo T2. Bài giảng đặt marketing trực tiếp và trực tuyến cạnh nhau. Nhóm gộp thành một phần để trình bày năm nhóm công cụ theo đề cương, vẫn giải thích riêng hai khái niệm.
 
-## Danh mục nguồn cho trang 22
+## Danh mục nguồn cho trang 25
 
 - **T1**. [Tuan 14.docx](</Users/chiminhnguyen/Downloads/Tuan 14.docx>), Chương 9 và Chương 8 mục 1.2. Các định nghĩa theo Vũ Huy Thông và Phạm Thị Huyền (2023), marketing trực tuyến theo Trương Đình Chiến (2023), dẫn lại qua tài liệu học. Sơ đồ marketing trực tiếp nằm trong ảnh cuối của tệp.
 - **T2**. IGNOU, [Media and Advertising, Unit 7](https://www.egyankosh.ac.in/bitstream/123456789/79425/3/Unit-7.pdf#page=10), hình 7.5 về năm quyết định quảng cáo. Dùng bổ sung cho T1 ở trang 4.
@@ -29,7 +29,7 @@ Dùng cùng [kịch bản 21 trang](01-bai-trinh-bay.md) và [bảng dữ liệu
 - **A6**. Anthropic, [Introducing Claude Opus 4.6](https://www.anthropic.com/news/claude-opus-4-6), 05/02/2026. Xác nhận một sự kiện khác có thể ảnh hưởng lượt tải. Dùng trang 6, 13.
 - **A7**. Anthropic, [Claude Team plan for scientists, điều khoản ưu đãi](https://assets.claude.com/b3ac6131d93238f575e0f80bccf0a8c3ce8d3442.pdf), hiệu lực 27/08/2026, mục 1–5. [Trang giới thiệu](https://claude.com/science) cung cấp bối cảnh. Mức 0 USD chỉ áp dụng cho phí tài khoản Standard theo điều khoản. Cần đủ điều kiện, ở khu vực áp dụng và có phương thức thanh toán. Mục 5 ghi rõ thư chấp thuận, thông báo qua email trước khi hết hạn và tự gia hạn theo giá khi đó nếu không hủy. Chi phí sử dụng vượt hạn mức tính riêng. Dùng trang 8, 15, 16. Đã đối chiếu lại: PDF điều khoản mục 1–5 và [trang chương trình](https://claude.com/programs/team-plan-for-scientists). Giá thường 20 USD mỗi ghế Standard mỗi tháng (ghế Premium 100 USD, ưu đãi 15 USD) lấy từ trang chương trình, còn điều khoản chỉ nêu giá ưu đãi. “Đăng ký” là nộp đơn và xác minh: trưởng nhóm nghiên cứu (PI) xác nhận nơi công tác và mô tả nghiên cứu, thường duyệt trong 5–7 ngày làm việc (trang chương trình). Điều khoản: cần tài khoản Anthropic, khu vực áp dụng, phương thức thanh toán hợp lệ, mỗi nhóm một gói, 1–25 ghế, đợt đầu 10.000 nhà khoa học qua xác minh, chương trình có thể đóng bất cứ lúc nào, 90 ngày không dùng có thể mất ưu đãi. Đọc lại ngày 15/12/2026: mục hỏi đáp “Who is eligible to apply?” có ghi chú giá ưu đãi “has reached capacity” cho phòng nghiên cứu Computer Science, AI/ML, Data Science and Informatics, và Software, Computer and Electrical Engineering. Phần giới thiệu vẫn viết 10.000 nhà khoa học “can now get Claude at no cost to start”. Trang này đổi liên tục, nên kiểm tra lại trước khi nói ra. Dùng thêm cho trang 19.
 - **A8**. Claude, [Contact sales](https://claude.com/contact-sales), mục giao dịch phức tạp. Đã đọc lại: trang chia hai đường. Tự mua gói Enterprise bằng thẻ, hoặc chat với Claude để nhận báo giá. Đội bán hàng “chỉ hỗ trợ thương vụ phức tạp, như triển khai từ 500 ghế và hợp đồng BAA” (chữ “như” là ví dụ, không phải ngưỡng cứng). Trang không có biểu mẫu và không nói bước tiếp theo sau khi liên hệ. Không chứng minh kết quả tư vấn. Trang thay đổi, nên kiểm tra lại trước khi nói. Dùng trang 9, 16, 17.
-- **A9**. Anthropic, [Hợp tác với Accenture](https://www.anthropic.com/news/anthropic-accenture-partnership), 09/12/2025. Tìm đoạn *Accenture Innovation Hubs* về thử nguyên mẫu trước triển khai. Dự phòng trang 23 khi hỏi về Chương 8.
+- **A9**. Anthropic, [Hợp tác với Accenture](https://www.anthropic.com/news/anthropic-accenture-partnership), 09/12/2025. Tìm đoạn *Accenture Innovation Hubs* về thử nguyên mẫu trước triển khai. Dự phòng trang 26 khi hỏi về Chương 8.
 - **A10**. Claude, [Enterprise Readiness: A CISO’s Guide to Deploying Claude](https://claude.com/resources/webinars/enterprise-readiness-a-cisos-guide-to-deploying-claude). Nội dung hội thảo và biểu mẫu xem lại. Dùng trang 11, 16, gợi ý cho tình huống giả định ở trang 12 và 17.
 - **A11**. Claude, [Developer newsletter](https://claude.com/newsletter/developers). Ô nhập email, tần suất hằng tháng và quyền hủy. Dùng trang 11.
 
@@ -56,7 +56,7 @@ Dùng cùng [kịch bản 21 trang](01-bai-trinh-bay.md) và [bảng dữ liệu
 | 10 | A14, dòng thời gian thử nhóm nhỏ, chia sẻ, hơn 200 yêu cầu, triển khai tháng 7, tập huấn tháng 8 | Đếm yêu cầu truy cập. Không vẽ biểu đồ doanh thu hay tỷ lệ chuyển đổi. |
 | 15 | A1 và A3 cho người dùng cá nhân. A7 mục 5 cho phòng nghiên cứu. | So sánh lời hứa ban đầu với thông tin tiếp theo dành cho cùng đối tượng. Điều khoản mô tả thư dự kiến, chưa có thư thực nhận. |
 
-## Dữ liệu cho trang 23 và hai biểu đồ chính
+## Dữ liệu cho trang 26 và hai biểu đồ chính
 
 **G1, trang 5.** Biểu đồ thanh ngang, đơn vị %, gốc 0. Dùng bốn dòng G1 trong CSV. Chú thích “Khảo sát Ipsos Digital FastFacts ngày sau Super Bowl LX, có gợi ý tên trong nhóm công nghệ”. Đã đối chiếu lại với PDF: báo cáo mô tả việc hỏi người tiêu dùng hôm sau trận đấu hãng nào họ nhớ đã thấy quảng cáo (“which brand(s) they remembered seeing ads for”), rồi đo theo cách có gợi ý trong nhóm công nghệ. Báo cáo không in nguyên văn câu hỏi, nên slide chỉ diễn giải, không đặt trong ngoặc kép. Đây là bốn thương hiệu trợ lý AI được chọn để so sánh, không phải bốn vị trí đầu. Không cộng tỷ lệ thành 100%. Không gán cỡ mẫu của nghiên cứu Creative Spark hoặc khảo sát nhà tiếp thị trong cùng báo cáo cho bảng này. Khoảng cách Gemini và Claude là 33 − 11 = 22 điểm phần trăm.
 
@@ -104,5 +104,6 @@ Dùng cùng [kịch bản 21 trang](01-bai-trinh-bay.md) và [bảng dữ liệu
 - Trang 4–7 kết thúc ở 10:35. Phân tích quảng cáo, dữ liệu và PR.
 - Trang 8–12 kết thúc ở 18:20. Chuyển sang quyết định mua của tổ chức.
 - Trang 13–16 kết thúc ở 23:30. Công cụ thành công nhất, vai trò, nhất quán và độ phù hợp.
-- Trang 17–21 kết thúc ở 30:55. Công cụ chủ đạo, đánh giá, đo lường, kết luận và bài học.
+- Trang 17–20 kết thúc ở 29:40. Công cụ chủ đạo, đánh giá, đo lường, kết luận và bài học.
+- Trang 21–24 kết thúc ở 32:55. Ba câu trắc nghiệm với lớp và lời cảm ơn.
 - Nếu chỉ có 25 phút kể cả hỏi đáp, rút khoảng 5 phút từ phần đóng vai và các câu hỏi phụ ở trang 2, 3, 5, 6, 9, 12 và 17. Giữ nguyên trang 13, 14, 16, 18, 20 vì trả lời trực tiếp đề bài.

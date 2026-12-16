@@ -5,7 +5,7 @@ from html import escape
 
 root = Path(__file__).resolve().parent
 dist = root.parent / 'dist'
-script = (root/'01-bai-trinh-bay.md').read_text().split('\n## ')[1:22]
+script = (root/'01-bai-trinh-bay.md').read_text().split('\n## ')[1:25]
 guide = (root/'02-tu-lieu.md').read_text()
 names = ['Tuần 14','Năm quyết định','Mother London','TechCrunch','Cam kết của Claude','Ipsos','Appfigures','Opus 4.6','Điều khoản','Tư vấn','Accenture','Hội thảo','Bản tin','Tuyển dụng','Hồ sơ doanh nghiệp','Money Forward','Cannes Lions','Quản trị Anthropic','Trợ giúp OpenAI','Hội thảo trực tuyến','Claude Academy','Chương trình sinh viên']
 sources = {}
@@ -39,6 +39,9 @@ specs=[
 ('Đánh giá hiệu quả','green','T1 A4 A5 A6','1 1 1 1','Đo đúng hành động|Ghi nhớ|So sánh hai phiên bản|Lợi nhuận'),
 ('Làm tốt và chưa tốt','rose','A2 A3 A4 A7 A13 A14 A11','1 1 1 1 1','Nhất quán lời hứa|Truyền miệng nội bộ|Ghi nhớ còn thấp|Rủi ro lời hứa|Ưu đãi lệch kênh'),
 ('Kết luận và bài học','lilac','T1','1 1 1 1','Tóm tắt|Chọn công cụ|Một lời hứa|Đo đúng mục tiêu'),
+('Trắc nghiệm · Câu 1/3','green','A4','1 1','Bạn chọn gì?|Đáp án C'),
+('Trắc nghiệm · Câu 2/3','rose','T1 A8','1 1','Bạn chọn gì?|Đáp án D'),
+('Trắc nghiệm · Câu 3/3','lilac','A5 A6','1 1','Bạn chọn gì?|Đáp án B'),
 ('Kết luận','dark','T1 A14','1 1 2','Rủ bạn thử|Tài sản thương hiệu|Cảm ơn và trao đổi')]
 slides=[]
 for i,(piece,(section,theme,refs,sizes,labels)) in enumerate(zip(script,specs,strict=True)):
@@ -94,7 +97,7 @@ public_sources={
 }
 public_links={k:[v[0],public_sources[k],v[2]] for k,v in sources.items()}
 (dist/'content.js').write_text(''.join('const '+k+' = '+json.dumps(v,ensure_ascii=False,indent=2)+';\n' for k,v in [('slides',public_slides),('sources',public_links),('charts',charts),('filmCues',film_cues)]))
-html='''<h1>Chính sách xúc tiến hỗn hợp của Anthropic đối với Claude</h1><p>21 trang · 31 phút trình bày và 2 phút hỏi đáp. Hai trang phụ lục dùng khi cần. Mỗi lần bấm → chuyển sang một ý. Phần trong ngoặc vuông là chỉ dẫn cho người nói.</p><button onclick="window.print()">In kịch bản</button><nav><ol>'''
+html='''<h1>Chính sách xúc tiến hỗn hợp của Anthropic đối với Claude</h1><p>24 trang · 33 phút trình bày và 2 phút hỏi đáp. Hai trang phụ lục dùng khi cần. Mỗi lần bấm → chuyển sang một ý. Phần trong ngoặc vuông là chỉ dẫn cho người nói.</p><button onclick="window.print()">In kịch bản</button><nav><ol>'''
 html+=''.join(f'<li><a href="#{i}">{s["title"]}</a></li>' for i,s in enumerate(slides,1))+'</ol></nav>'
 for i,s in enumerate(slides,1):
     html+=f'<section id="{i}"><small>{i:02} · {s["section"]} · {s["time"]}</small><h2>{s["title"]}</h2>'
@@ -146,9 +149,9 @@ reading.append('</ol></nav>')
 for i,s in enumerate(slides,1):
     reading.append(f'<section id="{i}"><div><small>{i:02} · {escape(s["section"])}</small><a href="index.html#{i}">Xem trang {i}</a></div><h2>{escape(s["title"])}</h2>')
     lines=[spoken(beat) for beat in s['beats']]
-    if i==22:
+    if i==25:
         lines=['Các nguồn chính gồm bài giảng Tuần 14, tài liệu của Anthropic, khảo sát của Ipsos và số liệu Appfigures do TechCrunch đăng tải. Các tình huống tại UET là ví dụ giả định của nhóm.']
-    if i==23:
+    if i==26:
         lines=lines[:2]+['Khảo sát và số lượt tải phản ánh hai khía cạnh khác nhau. Các số liệu này chưa cho biết riêng quảng cáo đã mang lại bao nhiêu lượt tải.']
     for j,line in enumerate(lines):
         if i==1 and j==1:

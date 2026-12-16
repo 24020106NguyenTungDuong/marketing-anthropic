@@ -11,7 +11,7 @@ shutil.copytree(src, out)
 
 stamp = datetime.now().strftime('%d/%m %H:%M')
 META = ('<meta name="claude:search" content="Bài trình bày tiếng Việt về chính sách xúc tiến hỗn hợp của Anthropic đối với Claude, '
-        'gồm 21 trang chính và lời thoại đi kèm. Người xem bấm mũi tên để chuyển từng ý, mở mục lục để nhảy trang và đọc lời thoại. '
+        'gồm 24 trang chính, ba câu trắc nghiệm và lời thoại đi kèm. Người xem bấm mũi tên để chuyển từng ý, mở mục lục để nhảy trang và đọc lời thoại. '
         'Giao diện nền sáng kiểu dòng lệnh với nhân vật Claude nhảy theo từng ý. Đây là bản nháp để nhóm nhận xét.">')
 
 def patch(path, fn):

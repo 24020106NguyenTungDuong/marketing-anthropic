@@ -329,6 +329,44 @@ const slides = [
     ]
   },
   {
+    "title": "Trắc nghiệm 1: Con số 11% đo điều gì?",
+    "section": "Trắc nghiệm · Câu 1/3",
+    "theme": "green",
+    "refs": [
+      "A4"
+    ],
+    "labels": [
+      "Bạn chọn gì?",
+      "Đáp án C"
+    ]
+  },
+  {
+    "title": "Trắc nghiệm 2: Công cụ nào hợp với khách hàng tổ chức?",
+    "section": "Trắc nghiệm · Câu 2/3",
+    "theme": "rose",
+    "refs": [
+      "T1",
+      "A8"
+    ],
+    "labels": [
+      "Bạn chọn gì?",
+      "Đáp án D"
+    ]
+  },
+  {
+    "title": "Trắc nghiệm 3: Lượt tải tăng 32%, kết luận nào đúng?",
+    "section": "Trắc nghiệm · Câu 3/3",
+    "theme": "lilac",
+    "refs": [
+      "A5",
+      "A6"
+    ],
+    "labels": [
+      "Bạn chọn gì?",
+      "Đáp án B"
+    ]
+  },
+  {
     "title": "Bạn sẽ giới thiệu Claude với bạn bè thế nào?",
     "section": "Kết luận",
     "theme": "dark",
