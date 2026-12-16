@@ -94,7 +94,7 @@ public_sources={
 }
 public_links={k:[v[0],public_sources[k],v[2]] for k,v in sources.items()}
 (dist/'content.js').write_text(''.join('const '+k+' = '+json.dumps(v,ensure_ascii=False,indent=2)+';\n' for k,v in [('slides',public_slides),('sources',public_links),('charts',charts),('filmCues',film_cues)]))
-html='''<h1>Chính sách xúc tiến hỗn hợp của Anthropic đối với Claude</h1><p>21 trang · 30 phút trình bày và 2 phút hỏi đáp. Hai trang phụ lục dùng khi cần. Mỗi lần bấm → chuyển sang một ý. Phần trong ngoặc vuông là chỉ dẫn cho người nói.</p><button onclick="window.print()">In kịch bản</button><nav><ol>'''
+html='''<h1>Chính sách xúc tiến hỗn hợp của Anthropic đối với Claude</h1><p>21 trang · 31 phút trình bày và 2 phút hỏi đáp. Hai trang phụ lục dùng khi cần. Mỗi lần bấm → chuyển sang một ý. Phần trong ngoặc vuông là chỉ dẫn cho người nói.</p><button onclick="window.print()">In kịch bản</button><nav><ol>'''
 html+=''.join(f'<li><a href="#{i}">{s["title"]}</a></li>' for i,s in enumerate(slides,1))+'</ol></nav>'
 for i,s in enumerate(slides,1):
     html+=f'<section id="{i}"><small>{i:02} · {s["section"]} · {s["time"]}</small><h2>{s["title"]}</h2>'

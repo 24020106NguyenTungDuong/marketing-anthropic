@@ -1,6 +1,6 @@
 # Chính sách xúc tiến hỗn hợp của Anthropic đối với Claude
 
-Bản nội dung cho bài trình chiếu web bằng tiếng Việt. Trang 13, 14, 16, 19 và 20 bổ sung để trả lời đủ từng mục của đề. Mỗi mục có phần **Trên màn hình**, **Lời nói** và chỉ dẫn riêng cho nhóm. Mã T, A và G dẫn tới [tư liệu và nguồn](02-tu-lieu.md). Dành khoảng 30 phút cho 21 trang, tính cả đoạn phim, phần đóng vai và các lượt trao đổi ngắn. Dành thêm 2 phút cho câu hỏi. Các mốc thời gian dùng để tập nói.
+Bản nội dung cho bài trình chiếu web bằng tiếng Việt. Trang 13, 14, 16, 19 và 20 bổ sung để trả lời đủ từng mục của đề. Mỗi mục có phần **Trên màn hình**, **Lời nói** và chỉ dẫn riêng cho nhóm. Mã T, A và G dẫn tới [tư liệu và nguồn](02-tu-lieu.md). Dành khoảng 31 phút cho 21 trang, tính cả đoạn phim, phần đóng vai và các lượt trao đổi ngắn. Dành thêm 2 phút cho câu hỏi. Các mốc thời gian dùng để tập nói.
 
 **Luận điểm của nhóm.** Công cụ chủ đạo thay đổi theo trở ngại của người mua. Quảng cáo và PR cùng giải thích điểm khác biệt của Claude với công chúng. Trong tổ chức, người dùng có thể chủ động thuyết phục đồng nghiệp trước khi nhân viên bán hàng tham gia. Nhóm ưu tiên tư vấn cá nhân ở khâu giải quyết yêu cầu riêng để đi đến hợp đồng phức tạp. Quảng cáo là công cụ thành công nhất về thu hút chú ý, còn bán hàng cá nhân là công cụ chủ đạo ở bước quyết định mua. Đây là đánh giá về sự phù hợp, chưa phải xếp hạng hiệu quả kinh doanh.
 
@@ -78,7 +78,7 @@ Cuối buổi, nhóm em sẽ chọn ra công cụ thành công nhất, công c�
 
 **Tư liệu** T1 mục 1.1–1.2 và 2. Trang 11 phân biệt trực tiếp và trực tuyến. Các vai trò nêu trên gắn với ví dụ Claude.
 
-## 04 · Vì sao Anthropic chọn Super Bowl? · 1:35
+## 04 · Vì sao Anthropic chọn Super Bowl? · 1:40
 
 **Trên màn hình**
 
@@ -98,7 +98,7 @@ Nếu có một khoản tiền cố định, các bạn sẽ chọn cho thật n
 
 Thông điệp của phim nằm ở khoảnh khắc người tư vấn bỗng quay sang bán hàng. Đến đây, mình bắt đầu tự hỏi lời khuyên ấy có thực sự vì mình không. Super Bowl giúp hãng tiếp cận đông khán giả Mỹ cùng lúc, còn YouTube cho phép xem lại và chia sẻ.
 
-Đến quyết định cuối cùng là đo hiệu quả. Nếu sáng hôm sau người ta chỉ nhớ đôi lót giày thì sao?
+Đến quyết định cuối cùng là đo hiệu quả. Có hai câu hỏi có số liệu công khai: người xem có nhớ đã thấy quảng cáo Claude không, và lượt tải có thay đổi không. Còn người xem nhớ đôi lót giày hay nhớ lời hứa thì chưa có ai công bố số liệu.
 
 **Tư liệu** T1 mục 2.1, T2, A1–A3. Mục tiêu và bài toán ngân sách là phân tích của nhóm.
 
@@ -157,7 +157,7 @@ Vì vậy, nhóm em chỉ khẳng định: lượt tải Claude tại Mỹ tăng
 
 **Tư liệu** G2, A2, A5–A6. Hai khoảng đều có thể đã tiếp xúc chiến dịch.
 
-## 07 · Quảng cáo cho Claude khác gì quảng cáo trong Claude? · 1:50
+## 07 · Quảng cáo cho Claude khác gì quảng cáo trong Claude? · 1:55
 
 **Trên màn hình**
 
@@ -175,13 +175,13 @@ Bài giảng nêu năm chức năng của PR, nhóm em tìm được dẫn chứ
 
 Thứ hai là quảng bá sản phẩm. Ngày 5 tháng 2, Anthropic công bố mô hình Opus 4.6 trên trang tin của hãng. Đây chính là sự kiện cùng tuần mà mình vừa nhắc khi xét lượt tải.
 
-Thứ ba là quan hệ báo chí. Báo chí có căn cứ để kiểm tra xem công ty có giữ lời hay không, nhưng cũng có thể đặt câu hỏi ngược lại. TechCrunch đăng cả phản hồi của OpenAI. Trang trợ giúp của OpenAI mô tả quảng cáo trong ChatGPT hiện ở khung riêng bên dưới câu trả lời, có nhãn, và OpenAI khẳng định nhà quảng cáo không tác động được vào nội dung câu trả lời. Hiện chỉ gói Free và Go có thể thấy. Đây là mô tả của chính OpenAI. Nếu người xem tưởng đối thủ thực sự trả lời như nhân vật trong phim, câu chuyện sẽ chuyển sang việc Anthropic mô tả đối thủ có công bằng hay không.
+Thứ ba là quan hệ báo chí. Báo chí có căn cứ để kiểm tra xem công ty có giữ lời hay không, nhưng cũng có thể đặt câu hỏi ngược lại. TechCrunch đăng cả phản hồi của OpenAI. Trang trợ giúp của OpenAI mô tả quảng cáo trong ChatGPT hiện ở khung riêng bên dưới câu trả lời, có nhãn, và OpenAI khẳng định nhà quảng cáo không tác động được vào nội dung câu trả lời. Hiện chỉ gói Free và Go có thể thấy. Đây là mô tả của chính OpenAI. Nếu người xem tưởng đối thủ thực sự trả lời như nhân vật trong phim, câu chuyện sẽ chuyển sang việc Anthropic mô tả đối thủ có công bằng hay không. Nhóm em chưa có số liệu người xem đã hiểu phim theo cách nào.
 
 Giờ giả sử em đã yên tâm dùng thử. Bạn cùng nhóm vẫn đang đợi em trả lời câu hỏi về chi phí.
 
 **Tư liệu** T1 mục 2.2, A2–A3, A6, A16–A17. Tách phát ngôn của hãng khỏi đánh giá độc lập. Hai chức năng còn lại trong bài giảng là vận động hành lang và tư vấn ban lãnh đạo: nhóm chưa có nguồn nên không nói tới. Nếu được hỏi, trả lời đúng như vậy.
 
-## 08 · Nếu giá là 0 đô, vì sao phải đăng ký sớm? · 1:40
+## 08 · Nếu giá là 0 đô, vì sao phải đăng ký sớm? · 1:50
 
 **Trên màn hình**
 
@@ -200,7 +200,7 @@ Nếu hôm nay miễn phí, tuần sau vẫn miễn phí thì mình có lý do g
 
 Bước hai là hình thức, ở đây là giảm giá. Giá thường của một ghế Standard là 20 đô mỗi tháng, còn theo ưu đãi, ghế này 0 đô trong 12 tháng.
 
-Bước ba là chương trình, tức ai được nhận và nhận thế nào. Trưởng nhóm nghiên cứu ở trường đại học hoặc viện phi lợi nhuận nộp đơn xác minh, Anthropic xét trong khoảng năm đến bảy ngày làm việc. Nhóm đồ án của sinh viên không mặc nhiên được hưởng. Đợt đầu chỉ có 10 nghìn suất, mỗi gói từ 1 đến 25 ghế, và chương trình có thể đóng bất cứ lúc nào. Chính giới hạn suất khiến người ta muốn đăng ký ngay. Hết 12 tháng, gói tự tiếp tục theo giá lúc đó nếu không hủy.
+Bước ba là chương trình, tức ai được nhận và nhận thế nào. Trưởng nhóm nghiên cứu ở trường đại học hoặc viện phi lợi nhuận nộp đơn xác minh, Anthropic xét trong khoảng năm đến bảy ngày làm việc. Nhóm đồ án của sinh viên không mặc nhiên được hưởng. Đợt đầu chỉ có 10 nghìn suất, mỗi gói từ 1 đến 25 ghế, và chương trình có thể đóng bất cứ lúc nào. Về lý thuyết, giới hạn suất tạo lý do đăng ký ngay. Trang chương trình ghi đã hết suất cho một số ngành như khoa học máy tính, nhưng Anthropic không công bố bao nhiêu nhóm đã đăng ký, nên nhóm em chưa đánh giá được hiệu quả thực tế. Hết 12 tháng, gói tự tiếp tục theo giá lúc đó nếu không hủy.
 
 Bước bốn là đo lường. Nếu mục tiêu là khuyến khích đăng ký sớm, nhóm em đề xuất gửi lời mời cho các phòng nghiên cứu đủ điều kiện, rồi đo bao nhiêu phần trăm trong số được mời nộp đơn trong 14 ngày kể từ khi nhận lời mời. Hiện chương trình chỉ nhận đơn trực tiếp, nên lời mời là đề xuất của nhóm. Còn nếu trường muốn mua 600 tài khoản, chỉ biết giá đã đủ chưa?
 
@@ -229,7 +229,7 @@ Giờ nhìn lại trường trong tình huống của mình, muốn mua 600 tài
 
 **Tư liệu** T1 mục 2.4, A8, A12. Hai đường mua và mốc 500 ghế lấy từ trang Liên hệ bán hàng. Chữ “như” nghĩa là ví dụ, không phải ngưỡng cứng. Hội thoại về chuyển khoa do nhóm viết. Tin tuyển dụng cho biết nhiệm vụ, không xác nhận cuộc gặp cụ thể.
 
-## 10 · Điều gì khiến hơn 200 kỹ sư xin dùng Claude Code? · 1:15
+## 10 · Điều gì khiến hơn 200 kỹ sư xin dùng Claude Code? · 1:20
 
 **Trên màn hình**
 
@@ -237,7 +237,7 @@ Theo nghiên cứu tình huống Money Forward của Anthropic
 
 - Một nhóm nhỏ chia sẻ cách dùng Claude Code để rà soát mã.
 - Hơn 200 kỹ sư ngoài nhóm thử xin quyền truy cập.
-- Tháng 7 công ty triển khai rộng. Tháng 8 mới có buổi tập huấn cùng Anthropic. Đây là truyền miệng nội bộ, chưa phải chào bán.
+- Tháng 7 công ty triển khai rộng. Tháng 8 mới có buổi tập huấn cùng Anthropic. Đây là truyền miệng nội bộ. Trang gốc không nói ai bán hợp đồng.
 
 **Lời nói**
 
@@ -247,7 +247,7 @@ Theo nghiên cứu tình huống Money Forward của Anthropic
 
 Ở đây mình đếm người xin dùng, chưa đếm hợp đồng. Và các bạn để ý thứ tự nhé. Tháng 7 công ty đã triển khai rộng, đến tháng 8 mới có buổi tập huấn cùng Anthropic.
 
-Vậy là trước cả buổi tập huấn, đồng nghiệp đã có thể thuyết phục nhau dùng thử. Người của Anthropic chỉ xuất hiện ở bước sau. Theo cách hiểu của nhóm, đó là hỗ trợ triển khai, vì trang gốc không nói họ đã chào bán. Nếu những người quan tâm muốn tìm hiểu thêm, Anthropic có thể giữ liên lạc với họ bằng cách nào?
+Vậy là trước cả buổi tập huấn, đồng nghiệp đã có thể thuyết phục nhau dùng thử. Trang gốc chỉ nhắc Anthropic ở buổi tập huấn tháng 8, không nói ai đã bán hợp đồng hay đội bán hàng có tham gia trước đó không. Với số liệu này, nhóm em chỉ khẳng định được vai trò của truyền miệng, chưa nói được vai trò của bán hàng cá nhân. Nếu những người quan tâm muốn tìm hiểu thêm, Anthropic có thể giữ liên lạc với họ bằng cách nào?
 
 **Tư liệu** A13–A14. Claude Code là công cụ hỗ trợ lập trình. Chia sẻ giữa đồng nghiệp là truyền miệng nội bộ. Chưa có bằng chứng về cuộc chào bán trong trường hợp này.
 
@@ -305,13 +305,13 @@ Sau 14 ngày, ở mỗi nhóm mình lấy số trường đặt lịch chia cho 
 
 **Tư liệu** T1 sơ đồ cuối Chương 9, A10. Tiêu đề, thời hạn và phép thử là đề xuất. Không có kết quả giả định.
 
-## 13 · Quảng cáo là công cụ thành công nhất · 1:15
+## 13 · Quảng cáo là công cụ thành công nhất · 1:25
 
 **Trên màn hình**
 
 Quảng cáo: có mục tiêu để đối chiếu, kết quả do bên ngoài công bố
 
-- Hạng 41 lên hạng 7 trên App Store Mỹ. Lượt tải tại Mỹ +32%
+- Hạng 41 lên hạng 7 trên App Store Mỹ, lượt tải Mỹ +32%. Tăng cùng lúc, chưa tách được phần do quảng cáo
 - Film Grand Prix tại Cannes Lions 2026, trao cho hai phim của Claude. Tên hai phim chỉ đọc trong lời nói
 - Chỉ 11% nhớ đã thấy quảng cáo Claude trong Super Bowl
 
@@ -319,11 +319,11 @@ Quảng cáo: có mục tiêu để đối chiếu, kết quả do bên ngoài c
 
 Nhóm em chọn quảng cáo theo hai tiêu chí: có mục tiêu để đối chiếu và có kết quả do bên ngoài công bố. Mục tiêu là điều nhóm suy ra ở trang 4, Anthropic không công bố chỉ tiêu cụ thể.
 
-Theo TechCrunch ngày 13 tháng 2, ứng dụng Claude từ hạng 41 lên hạng 7 trên App Store Mỹ, cao nhất từ trước đến nay. Lượt tải ở Mỹ tăng khoảng 32%, còn toàn cầu tăng 15%.
+Theo TechCrunch ngày 13 tháng 2, ứng dụng Claude từ hạng 41 lên hạng 7 trên App Store Mỹ, cao nhất từ trước đến nay. Lượt tải ở Mỹ tăng khoảng 32%, còn toàn cầu tăng 15%. Như trang 6, hai số này tăng cùng lúc với quảng cáo nhưng chưa tách được phần do quảng cáo.
 
 Ngày 26 tháng 6, Cannes Lions trao Film Grand Prix, giải cao nhất của hạng mục phim, cho hai phim của Claude. Một là “Can I Get a Six Pack Quickly?”, chính là phim mình xem lúc đầu. Phim kia là “How Can I Communicate Better With My Mom?”.
 
-Nhưng chỉ 11% người được hỏi nhớ đã thấy quảng cáo Claude trong Super Bowl. Opus 4.6 ra mắt ngày 5 tháng 2, cùng tuần, và nhóm em chưa thấy số liệu doanh thu hay lợi nhuận được công bố. Vì vậy đây là thành công về thu hút chú ý.
+Còn số đo trực tiếp quảng cáo thì chỉ 11% người được hỏi nhớ đã thấy quảng cáo Claude trong Super Bowl. Nhóm em cũng chưa thấy số liệu doanh thu hay lợi nhuận được công bố. Vì vậy nhóm chỉ nói quảng cáo thành công về thu hút chú ý: đây là công cụ có nhiều kết quả công khai nhất và được giới sáng tạo đánh giá cao. Chưa đủ số liệu để nói nó mang lại khách hàng trả tiền.
 
 **Tư liệu** A1, A2, A4, A5, A6, A15. Chọn công cụ theo tiêu chí của nhóm. Không suy ra quảng cáo tạo ra lượt tải vì Opus 4.6 ra mắt cùng tuần và ChatGPT cũng bật quảng cáo tuần đó (theo TechCrunch). Giải thưởng là đánh giá của ngành, không phải kết quả bán hàng. Một giải Grand Prix trao cho hai phim, tên theo Cannes Lions và Adweek. Chưa xem phim thứ hai nên không mô tả nội dung. Không gọi tên chiến dịch khi nói về giải.
 
@@ -378,7 +378,7 @@ Vậy khi nào có thể giải thích chung cho nhiều người, khi nào cầ
 
 **Tư liệu** T1 mục 1.1–1.2, A1–A3, A7 mục 5. Thư xác nhận có chức năng dịch vụ và duy trì quan hệ. Không coi mọi email giao dịch là lời chào bán.
 
-## 16 · Ba đặc điểm quyết định công cụ nào phù hợp · 1:10
+## 16 · Ba đặc điểm quyết định công cụ nào phù hợp · 1:15
 
 **Trên màn hình**
 
@@ -392,7 +392,7 @@ Mỗi nhóm khách hàng đi với một công cụ: sinh viên xem phim và t�
 
 Câu trả lời tùy vào ba yếu tố. Trước hết là sản phẩm. Claude phải thử mới biết có hợp, và tổ chức còn phải tính chuyện tích hợp, quản lý tài khoản. Vì vậy Anthropic có ưu đãi để thử, hội thảo kỹ thuật và kênh tư vấn riêng.
 
-Thứ hai là khách hàng. Sinh viên chỉ cần xem phim và tải thử. Nhóm nghiên cứu quan tâm giá. Trường và doanh nghiệp có nhiều bên duyệt, nên cần người ngồi lại với từng bên.
+Thứ hai là khách hàng. Đây là phân tích của nhóm, chưa có khảo sát đi kèm. Sinh viên chỉ cần xem phim và tải thử. Nhóm nghiên cứu quan tâm giá. Trường và doanh nghiệp có nhiều bên duyệt, nên cần người ngồi lại với từng bên.
 
 Thứ ba là định vị. Anthropic hứa Claude là không gian để suy nghĩ, không chèn quảng cáo. Phim và bài công bố nói lời hứa đó, còn mô hình công ty lợi ích công cộng và chính sách an toàn công khai giúp người ngoài kiểm tra. Với ba đặc điểm ấy, công cụ nào nên giữ vai trò chủ đạo? Mình thử một tình huống.
 
@@ -425,7 +425,7 @@ Vì thế, với một tổ chức phải cân nhắc nhiều bên, nhóm em ch�
 
 **Tư liệu** T1 mục 2.4 (đặc điểm thứ tư: dùng phổ biến khi hướng tới khách hàng tổ chức) và câu hỏi cuối mục, A8, A10, A12, A13 mục 1.1.33 và 1.1.35. Cùng tài liệu ghi Claude đến nay lan rộng chủ yếu nhờ người dùng tự giới thiệu, không nhờ một đội bán hàng lớn, nên nói “chủ đạo ở bước quyết định mua”, không nói “chủ đạo ở mọi chặng”. Mười trường và giới hạn thời gian do nhóm đặt ra để thảo luận. Buổi hướng dẫn chung trong ví dụ là truyền thông một tới nhiều, chưa có tư vấn riêng.
 
-## 18 · Mỗi công cụ cần một cách đo riêng · 1:40
+## 18 · Mỗi công cụ cần một cách đo riêng · 1:45
 
 **Trên màn hình**
 
@@ -445,24 +445,24 @@ Chưa thể nói vậy. Mười trường đến nghe và một trường đồn
 
 Quảng cáo cũng vậy. Mình có 11% nhớ đã thấy quảng cáo Claude trong Super Bowl, khi được đưa danh sách hãng. Mình cũng biết lượt tải tăng khoảng 32%. Nhưng đến giờ vẫn chưa biết bao nhiêu người nhớ đúng cả tên Claude lẫn lời hứa của hãng. Với PR, mình hỏi cùng một câu trước và sau khi bài công bố ra: Claude cam kết điều gì về quảng cáo?
 
-Theo nhóm em, chi tiết đôi lót giày vừa là điểm hay, vừa là rủi ro của phim. Người xem có thể nhớ rất lâu cảnh đó mà quên mất tên Claude. Nhóm đề xuất thử hai phiên bản, một bản cho tên Claude xuất hiện sớm hơn. Hôm sau, mình hỏi người xem tự kể lại mà không gợi ý.
+Theo nhóm em, chi tiết đôi lót giày vừa là điểm hay, vừa là rủi ro của phim. Người xem có thể nhớ rất lâu cảnh đó mà quên mất tên Claude. Hiện chưa có số liệu để biết điều này có xảy ra hay không, nên nhóm đề xuất thử hai phiên bản, một bản cho tên Claude xuất hiện sớm hơn. Hôm sau, mình hỏi người xem tự kể lại mà không gợi ý.
 
 Để đo lợi nhuận, nhóm sẽ so sánh thêm với một nhóm được chọn ngẫu nhiên không xem phim. Từ phần doanh thu tăng thêm, mình trừ chi phí phục vụ khách hàng và chi phí quảng cáo. Với dữ liệu công khai hiện có, nhóm em chưa đủ cơ sở kết luận công cụ nào sinh lời nhiều nhất.
 
 **Tư liệu** T1 mục 2.1, A4–A6, bảng đo trong hồ sơ tư liệu. Các chỉ số trong bảng là đề xuất.
 
-## 19 · Anthropic phối hợp tốt và chưa tốt ở đâu? · 1:30
+## 19 · Anthropic phối hợp tốt và chưa tốt ở đâu? · 1:40
 
 **Trên màn hình**
 
 **Làm tốt**
 
 - Lời hứa nhất quán: phim và bài công bố cùng một cam kết
-- Tận dụng truyền miệng: hơn 200 kỹ sư tự xin dùng Claude Code
+- Tận dụng truyền miệng: hơn 200 kỹ sư tự xin dùng Claude Code, Anthropic đăng lại thành nghiên cứu tình huống
 
 **Chưa tốt**
 
-- Ghi nhớ còn thấp: 11%. Nên cho tên Claude xuất hiện sớm hơn, rồi đo lại
+- Ghi nhớ thấp nhất nhóm: 11%. Chưa đủ số liệu để biết nguyên nhân. Nên thử bản cho tên Claude xuất hiện sớm hơn, rồi đo lại
 - Lời hứa dễ bị chất vấn. Nên đo chung một bộ chỉ số, công khai bằng chứng
 - Ưu đãi lệch kênh trực tuyến: hết suất cho phòng nghiên cứu máy tính, AI, kỹ thuật, chỉ ghi trong phần hỏi đáp. Nên báo hết suất cạnh nút đăng ký, gợi ý gói Team
 
@@ -470,13 +470,13 @@ Theo nhóm em, chi tiết đôi lót giày vừa là điểm hay, vừa là rủ
 
 Từ những chỉ số đó, nhóm em đánh giá sự phối hợp. Điểm tốt thứ nhất là lời hứa nhất quán. Bài công bố ra bốn ngày trước trận đấu và nhắc lại đúng cam kết trong phim. Với phòng nghiên cứu, điều khoản nêu rõ giá và điều kiện gia hạn.
 
-Điểm tốt thứ hai là tận dụng truyền miệng. Ở Money Forward, hơn 200 kỹ sư tự xin dùng Claude Code, nên đội bán hàng đến sau với những người đã quan tâm.
+Điểm tốt thứ hai là tận dụng truyền miệng. Ở Money Forward, hơn 200 kỹ sư tự xin dùng Claude Code, và Anthropic đăng lại câu chuyện này thành nghiên cứu tình huống. Bản cáo bạch cũng mô tả người dùng nội bộ là người giới thiệu Claude trong tổ chức.
 
-Điểm chưa tốt thứ nhất là ghi nhớ còn thấp. Phim được giải thưởng nhưng chỉ 11% người nhớ đã thấy quảng cáo Claude trong Super Bowl. Nhóm đề xuất cho tên Claude xuất hiện sớm hơn rồi đo lại.
+Điểm chưa tốt thứ nhất là ghi nhớ thấp nhất trong bốn hãng. Phim được giải thưởng nhưng chỉ 11% người nhớ đã thấy quảng cáo Claude trong Super Bowl. Chưa đủ số liệu để biết vì sao: có thể do cách dựng phim, số lần phát, hoặc Claude vốn ít người biết hơn. Nhóm đề xuất thử một bản cho tên Claude xuất hiện sớm hơn rồi đo lại để kiểm tra.
 
 Điểm chưa tốt thứ hai là lời hứa dễ bị chất vấn. Đối thủ đã phản hồi, và dữ liệu công khai chưa tách được tác động của từng công cụ lên doanh số. Muốn cải thiện, hãng cần đo chung một bộ chỉ số và công khai bằng chứng để người ngoài kiểm tra.
 
-Điểm chưa tốt thứ ba là ưu đãi chưa khớp với kênh trực tuyến. Bản tin, hội thảo và Claude Code thu hút đúng giới kỹ thuật. Nhưng trang ưu đãi cho nhà khoa học ghi đã hết suất cho phòng nghiên cứu khoa học máy tính, AI, khoa học dữ liệu và kỹ thuật, và dòng này chỉ nằm trong phần hỏi đáp. Một phòng nghiên cứu ở UET đọc phần giới thiệu sẽ kỳ vọng sai. Nhóm đề xuất báo hết suất ngay cạnh nút đăng ký và gợi ý gói Team hoặc đội bán hàng cho các nhóm này. Từ những điểm này, nhóm xin kết luận.
+Điểm chưa tốt thứ ba là ưu đãi chưa khớp với kênh trực tuyến. Bản tin, hội thảo và Claude Code thu hút đúng giới kỹ thuật. Nhưng trang ưu đãi cho nhà khoa học ghi đã hết suất cho phòng nghiên cứu khoa học máy tính, AI, khoa học dữ liệu và kỹ thuật, và dòng này chỉ nằm trong phần hỏi đáp. Một phòng nghiên cứu ở UET chỉ đọc phần giới thiệu có thể kỳ vọng sai. Nhóm đề xuất báo hết suất ngay cạnh nút đăng ký và gợi ý gói Team hoặc đội bán hàng cho các nhóm này. Từ những điểm này, nhóm xin kết luận.
 
 **Tư liệu** A2, A3, A4, A7, A10, A11, A13, A14. Thông báo hết suất đọc trên trang chương trình ngày 15/12/2026, trang đổi liên tục nên mở lại trước khi nói. Nhận định tốt và chưa tốt là đánh giá của nhóm dựa trên nguồn công khai, không dựa trên dữ liệu nội bộ.
 

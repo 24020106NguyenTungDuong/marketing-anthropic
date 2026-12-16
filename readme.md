@@ -1,6 +1,6 @@
 # Chính sách xúc tiến hỗn hợp của Anthropic đối với Claude
 
-Bài trình bày gồm 21 trang chính trong khoảng 30 phút và hai trang phụ lục. Dành thêm 2 phút để trả lời câu hỏi.
+Bài trình bày gồm 21 trang chính trong khoảng 31 phút và hai trang phụ lục. Dành thêm 2 phút để trả lời câu hỏi.
 
 ## Mở bài trình chiếu
 

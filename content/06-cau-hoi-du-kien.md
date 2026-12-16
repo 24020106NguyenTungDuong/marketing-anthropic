@@ -47,7 +47,7 @@ Không mặc nhiên. Người nộp đơn phải là trưởng nhóm nghiên c�
 *Trang 8, 19 · A7*
 
 **8. Money Forward là bán hàng cá nhân hay truyền miệng?**
-Giai đoạn đầu là truyền miệng nội bộ: một nhóm kỹ sư chia sẻ kết quả, rồi hơn 200 kỹ sư khác xin quyền truy cập. Anthropic chỉ xuất hiện sau đó: tháng 7 công ty triển khai rộng, tháng 8 mới có buổi tập huấn cùng Anthropic. Trang gốc không nói Anthropic đã chào bán, nên nhóm gọi đây là hỗ trợ triển khai. Ví dụ bán hàng cá nhân của nhóm là trang Liên hệ bán hàng ở trang 9.
+Giai đoạn đầu là truyền miệng nội bộ: một nhóm kỹ sư chia sẻ kết quả, rồi hơn 200 kỹ sư khác xin quyền truy cập. Trang gốc chỉ nhắc Anthropic ở buổi tập huấn tháng 8, sau khi công ty triển khai rộng vào tháng 7. Trang không nói ai đã bán hợp đồng hay đội bán hàng có tham gia trước đó không, nên nhóm chỉ khẳng định được vai trò của truyền miệng. Ví dụ bán hàng cá nhân của nhóm là trang Liên hệ bán hàng ở trang 9.
 *Trang 10 · A14*
 
 **9. Bản tin cho lập trình viên là marketing trực tiếp hay trực tuyến?**
