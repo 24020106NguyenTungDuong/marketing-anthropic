@@ -16,7 +16,7 @@ Mở [bài trình chiếu](http://127.0.0.1:8000/) và [kịch bản để đọ
 
 ## Điều khiển
 
-- Dùng ← và → để lùi hoặc tiến từng ý. Nhấn R để về đầu trang hiện tại.
+- Dùng ← và → (hoặc ↑ ↓, hay cuộn chuột) để lùi hoặc tiến từng ý. Nhấn R để về đầu trang hiện tại.
 - Nhấn N trên máy trình bày để mở cửa sổ riêng. Dùng chế độ mở rộng màn hình, chuyển cửa sổ này sang màn hình cá nhân rồi mới nhấn “Hiện lời thoại”. Nhấn Esc để ẩn. Dùng F ở cửa sổ trình chiếu để bật hoặc tắt toàn màn hình.
 - Bấm tên UET hoặc Anthropic ở góc trên bên trái, hoặc nhấn M để mở mục lục. Mở trang 25 để tra cứu tài liệu tham khảo.
 - Ở trang 1, bấm → sau lời chào để phát phim trong khung trình chiếu với âm lượng trình phát 100%. Nếu trình duyệt chặn tự phát, bấm “Phát có tiếng”. Phụ đề thoại tiếng Việt chạy theo phim. Phim cần Internet. Nhấn Esc hoặc dấu × để về trang chiếu. Bản dịch đầy đủ có trong mục Lời thoại, trang 1.

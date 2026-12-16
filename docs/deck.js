@@ -277,6 +277,20 @@ document.onkeydown=e=>{if(panel.open||e.target.closest?.("input,textarea,select,
   if(key==='escape'){stopMedia();return}
   if(key===' '){e.preventDefault();const w=$('movie').querySelector('iframe').contentWindow;w.postMessage({method:'getPaused'},'https://player.vimeo.com');return}
  }
- if(['arrowright','pagedown'].includes(key)||(key===' '&&!e.target.closest('button,a'))){e.preventDefault();if(!e.repeat)advance(1)}else if(['arrowleft','pageup'].includes(key)){e.preventDefault();if(!e.repeat)advance(-1)}else if(key==='r')claudeModel.reset();else if(key==='f')toggleFullscreen();else if(key==='m')$('brand').click();};
+ if(['arrowright','arrowdown','pagedown'].includes(key)||(key===' '&&!e.target.closest('button,a'))){e.preventDefault();if(!e.repeat)advance(1)}else if(['arrowleft','arrowup','pageup'].includes(key)){e.preventDefault();if(!e.repeat)advance(-1)}else if(key==='r')claudeModel.reset();else if(key==='f')toggleFullscreen();else if(key==='m')$('brand').click();};
+// Cuộn chuột: mỗi lần cuộn đi một bước như phím mũi tên. Một cú vuốt bàn di chuột hay cuộn liền tay chỉ tính một bước. Nếu cửa sổ nhỏ làm trang tràn thì cuộn hết trang trước.
+let wheelSum=0,wheelBusy=false,wheelIdle;
+const canScroll=(el,d)=>{for(;el&&el!==document.body;el=el.parentElement){const o=getComputedStyle(el).overflowY;if(/auto|scroll/.test(o)&&el.scrollHeight>el.clientHeight+1&&(d>0?el.scrollTop+el.clientHeight<el.scrollHeight-1:el.scrollTop>0))return true}const r=document.scrollingElement;return d>0?r.scrollTop+innerHeight<r.scrollHeight-1:r.scrollTop>0};
+window.addEventListener('wheel',e=>{
+ if(panel.open||e.ctrlKey)return;
+ const d=(Math.abs(e.deltaY)>=Math.abs(e.deltaX)?e.deltaY:e.deltaX)*(e.deltaMode===1?40:e.deltaMode===2?innerHeight:1);
+ if(!d||canScroll(e.target,d))return;
+ e.preventDefault();
+ clearTimeout(wheelIdle);wheelIdle=setTimeout(()=>{wheelBusy=false;wheelSum=0},180);
+ if(wheelBusy)return;
+ if(Math.sign(d)!==Math.sign(wheelSum))wheelSum=0;
+ wheelSum+=d;
+ if(Math.abs(wheelSum)>=40){wheelBusy=true;wheelSum=0;advance(d>0?1:-1)}
+},{passive:false});
 let touch;stage.ontouchstart=e=>{touch=e.touches.length===1?e.touches[0]:null};stage.ontouchend=e=>{if(!touch)return;const dx=e.changedTouches[0].clientX-touch.clientX,dy=e.changedTouches[0].clientY-touch.clientY;if(Math.abs(dx)>65&&Math.abs(dx)>Math.abs(dy)*1.6)advance(dx<0?1:-1);touch=null};
 window.onhashchange=()=>{pos=hashIndex();render()};render();
